@@ -1,0 +1,369 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "かわの ある ちず",
+  "created": "2026-12-07T15:53:45.849Z",
+  "modified": "2026-12-07T15:53:45.851Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254,
+  "duplex": true
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 2.6850340000000017,
+     "text": "かわの ある ちず",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    }
+   ]
+  },
+  {
+   "id": "SL2",
+   "name": "表",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#c2410c",
+   "objects": [
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       0,
+       45
+      ],
+      [
+       165.4466,
+       45
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s2"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       0,
+       135
+      ],
+      [
+       165.4466,
+       135
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s3"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       60,
+       45
+      ],
+      [
+       60,
+       59
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s4"
+    },
+    {
+     "type": "marker",
+     "x": 130,
+     "y": 45,
+     "shape": "square",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 1.7
+     },
+     "id": "s5"
+    },
+    {
+     "type": "marker",
+     "x": 100,
+     "y": 135,
+     "shape": "circle",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 1.7
+     },
+     "id": "s6"
+    },
+    {
+     "type": "braille",
+     "x": 37.5988,
+     "y": 157.5,
+     "text": "かわ（うらから うつ）",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s7"
+    },
+    {
+     "type": "marker",
+     "x": 15,
+     "y": 180,
+     "shape": "square",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s8"
+    },
+    {
+     "type": "braille",
+     "x": 37.5988,
+     "y": 177.5,
+     "text": "えき",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s9"
+    },
+    {
+     "type": "marker",
+     "x": 15,
+     "y": 192,
+     "shape": "circle",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s10"
+    },
+    {
+     "type": "braille",
+     "x": 37.5988,
+     "y": 189.5,
+     "text": "がっこう",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s11"
+    }
+   ]
+  },
+  {
+   "id": "SL3",
+   "name": "裏（川）",
+   "visible": true,
+   "locked": false,
+   "side": "back",
+   "color": "#15803d",
+   "objects": [
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       0,
+       67
+      ],
+      [
+       40,
+       71
+      ],
+      [
+       80,
+       83
+      ],
+      [
+       120,
+       91
+      ],
+      [
+       165.4466,
+       95
+      ],
+      [
+       165.4466,
+       115
+      ],
+      [
+       120,
+       111
+      ],
+      [
+       80,
+       103
+      ],
+      [
+       40,
+       91
+      ],
+      [
+       0,
+       87
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hex",
+       "spacing": 10.0166,
+       "pitch": 10.0166,
+       "angle": 0,
+       "dot": "L",
+       "inset": 1.5,
+       "role": "backDots"
+      },
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s12"
+    },
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 152,
+     "w": 30,
+     "h": 16,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hex",
+       "spacing": 10.0166,
+       "pitch": 10.0166,
+       "angle": 0,
+       "dot": "L",
+       "inset": 1.5,
+       "role": "backDots"
+      },
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s13"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 裏点の使い方の例：川の面を裏から打つ地図（裏点使用モード）。\n// 裏から打った点は、表から触るとへこみになる。表の道・記号・点字と触り分けたい面（川・池・海など）に向く。\n// 裏には、川の岸（第2輪郭線）と、川の面（面の用途「裏の大点の面」：大点を約 1 cm の三角格子）だけを置く。\n// 点字・道・記号は表に置き、裏の点は表の点から離す（点図の検査で確かめられる）。edlprt の両面の地図（ポルト）と同じ考え方。\n// 裏点のもう一つの使い道、グラフの凹線方眼は examples/chart.tzs（方眼・補助線を「凹線方眼（裏）」に）。\n//\n//   node bin/tenzoo.mjs examples/duplex.tzs -o river.esa   → river-front.esa（表）と river-back.esa（裏、左右反転）\n//   表を打ち、紙を左右に裏返して差し直してから、裏を打つ。位置は examples/duplex-align.tzs の図で合わせておく。\n\npaper('B5', { duplex: true })\ntitle('かわの ある ちず')\n\nfunction main () {\n  const a = drawArea()\n  const L = a.x; const R = a.x + a.w\n  const gap = dotsToMm(22) // 点字と線の間\n  // 川：左上から右下へ流れる帯（表から見た向きで描く）\n  const north = [[L, 187], [40, 183], [80, 171], [120, 163], [R, 159]]\n  const south = [[R, 139], [120, 143], [80, 151], [40, 163], [L, 167]]\n  const river = polygon([...north, ...south], { role: 'outline2', fill: 'backDots' })\n  // 道（表）：川の北と南を、川から離して走る。駅と学校の記号\n  const road1 = polyline([[L, 209], [R, 209]], { role: 'outline1' })\n  const road2 = polyline([[L, 119], [R, 119]], { role: 'outline1' })\n  const road3 = polyline([[60, 209], [60, 195]], { role: 'outline1' }) // 川の手前で止まる道\n  const station = marker('square', 130, 209, { dot: 'L', clear: 1.7 })\n  const school = marker('circle', 100, 119, { dot: 'L', clear: 1.7 })\n  // 凡例：見本（川の見本は裏）と名前（表）\n  const top = 102 // 凡例の上の端\n  const sample = rect(L, top - 16, 30, 16, { role: 'outline2', fill: 'backDots' }) // x, y は左下の角\n  const legend = [\n    braille('かわ（うらから うつ）', L + 30 + gap, top - 8 + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど\n    marker('square', L + 15, top - 28, { dot: 'L' }), braille('えき', L + 30 + gap, top - 28 + 2.5),\n    marker('circle', L + 15, top - 40, { dot: 'L' }), braille('がっこう', L + 30 + gap, top - 40 + 2.5)\n  ]\n  return [\n    braille('かわの ある ちず', cellPos(1, 1)),\n    layer('表', [road1, road2, road3, station, school, ...legend]),\n    layer('裏（川）', [river, sample], { side: 'back' })\n  ]\n}\n",
+  "params": {}
+ }
+}

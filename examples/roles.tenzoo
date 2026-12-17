@@ -1,0 +1,781 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "せんの ようと",
+  "created": "2026-12-07T15:53:45.879Z",
+  "modified": "2026-12-07T15:53:45.881Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 13.089540749999998,
+     "text": "せんの ようと",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 43.92706821874998,
+     "text": "りんかく1",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s2"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       46.10706821874999
+      ],
+      [
+       75.5688,
+       46.10706821874999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s3"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       52.10706821874999
+      ],
+      [
+       107.5688,
+       40.10706821874999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s4"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 46.10706821874999,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s5"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 68.34409615624998,
+     "text": "りんかく2",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s6"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       70.52409615624998
+      ],
+      [
+       75.5688,
+       70.52409615624998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s7"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       76.52409615624998
+      ],
+      [
+       107.5688,
+       64.52409615624998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s8"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 70.52409615624998,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s9"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 92.76112409375,
+     "text": "やじるし",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s10"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       94.94112409375
+      ],
+      [
+       75.5688,
+       94.94112409375
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "arrowStrong",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724
+     },
+     "id": "s11"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       100.94112409375
+      ],
+      [
+       107.5688,
+       88.94112409375
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "arrowStrong",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724
+     },
+     "id": "s12"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 94.94112409375,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "arrowStrong",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724
+     },
+     "id": "s13"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 117.17815203125,
+     "text": "ほじょ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s14"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       119.35815203125
+      ],
+      [
+       75.5688,
+       119.35815203125
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s15"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       125.35815203125
+      ],
+      [
+       107.5688,
+       113.35815203125
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s16"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 119.35815203125,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s17"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 141.59517996875,
+     "text": "かくれ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s18"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       143.77517996875
+      ],
+      [
+       75.5688,
+       143.77517996875
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 3.7994,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "hidden",
+      "spacingDiagonal": 3.454,
+      "spacingCurve": 3.454
+     },
+     "id": "s19"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       149.77517996875
+      ],
+      [
+       107.5688,
+       137.77517996875
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 3.7994,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "hidden",
+      "spacingDiagonal": 3.454,
+      "spacingCurve": 3.454
+     },
+     "id": "s20"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 143.77517996875,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 3.7994,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "hidden",
+      "spacingDiagonal": 3.454,
+      "spacingCurve": 3.454
+     },
+     "id": "s21"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 166.01220790624998,
+     "text": "ぐらふ3",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s22"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       168.19220790625
+      ],
+      [
+       75.5688,
+       168.19220790625
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 4.1448,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "graph3",
+      "spacingDiagonal": 3.7994,
+      "spacingCurve": 3.7994
+     },
+     "id": "s23"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       174.19220790625
+      ],
+      [
+       107.5688,
+       162.19220790625
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 4.1448,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "graph3",
+      "spacingDiagonal": 3.7994,
+      "spacingCurve": 3.7994
+     },
+     "id": "s24"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 168.19220790625,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 4.1448,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "graph3",
+      "spacingDiagonal": 3.7994,
+      "spacingCurve": 3.7994
+     },
+     "id": "s25"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 190.42923584375,
+     "text": "にじゅー1",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s26"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       192.60923584375
+      ],
+      [
+       75.5688,
+       192.60923584375
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double1",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816,
+      "width": 3.454
+     },
+     "id": "s27"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       198.60923584375
+      ],
+      [
+       107.5688,
+       186.60923584375
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double1",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816,
+      "width": 3.454
+     },
+     "id": "s28"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 192.60923584375,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double1",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816,
+      "width": 3.454
+     },
+     "id": "s29"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 214.84626378125,
+     "text": "にじゅー2",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s30"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.568799999999996,
+       217.02626378125
+      ],
+      [
+       75.5688,
+       217.02626378125
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double2",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724,
+      "width": 4.1448
+     },
+     "id": "s31"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       85.5688,
+       223.02626378125
+      ],
+      [
+       107.5688,
+       211.02626378125
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double2",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724,
+      "width": 4.1448
+     },
+     "id": "s32"
+    },
+    {
+     "type": "ellipse",
+     "cx": 127.5688,
+     "cy": 217.02626378125,
+     "rx": 9,
+     "ry": 9,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2.4178,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double2",
+      "spacingDiagonal": 2.0724,
+      "spacingCurve": 2.0724,
+      "width": 4.1448
+     },
+     "id": "s33"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 線の用途（role）の見本：用途を選ぶと、点の大きさと間隔が『まねて覚える点図入門』の標準の値になる。\n// 1 行に 1 つの用途。左に名前の点字、続けて横線・斜めの線・円を、その用途で描く。\n// 斜めの線と円は、縦・横より 1 ドット詰めて打たれる（tighten: false にすると詰めない）。\n//   rect(..., { role: 'outline1' })   … 第1輪郭線（中点・縦横 6／斜め 5／曲線 5 ドット）\n//   style({ role: 'aux' })            … これから描く線をすべて補助線に\n//   dotsToMm(22)                      … 22 ドットを mm に（1 ドット 0.3454 mm）\n\npaper('B5')\ntitle('せんの ようと')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'tighten', type: 'checkbox', checked: true, caption: '斜め・曲線を 1 ドット詰める' }\n  ]\n}\n\nconst ROWS = [\n  ['outline1', 'りんかく1'],\n  ['outline2', 'りんかく2'],\n  ['arrowStrong', 'やじるし'],\n  ['aux', 'ほじょ'],\n  ['hidden', 'かくれ'],\n  ['graph3', 'ぐらふ3'],\n  ['double1', 'にじゅー1'],\n  ['double2', 'にじゅー2']\n]\n\nfunction main (p) {\n  const a = drawArea()\n  const top = cellPos(1, 4)[1]            // 題（2 行目）の下から\n  const rowH = (top - a.y) / ROWS.length  // a.y は点を打てる範囲の下の端（y は上が正）\n  const gap = dotsToMm(22)                // 文字と線の間：22 ドット（本の標準）\n  const labelW = Math.max(...ROWS.map(r => brailleSize(r[1]).width))\n  const x0 = a.x + labelW + gap           // 線を描き始める位置（点字の列をそろえる）\n  const out = [braille('せんの ようと', cellPos(3, 2))]\n  for (const [i, [role, name]] of ROWS.entries()) {\n    const y = top - i * rowH - rowH / 2   // この行の線の高さ（上から下へ並べる）\n    const opts = { role, tighten: p.tighten }\n    const shapes = [\n      line(x0, y, x0 + 40, y, opts),                         // 横\n      line(x0 + 50, y - 6, x0 + 72, y + 6, opts),            // 斜め\n      circle(x0 + 92, y, Math.min(9, rowH / 2 - 3), opts)    // 円\n    ]\n    // 点字は、1 の点の行が線より少し上になるように置く（点字の高さの半分だけ上げる）\n    out.push(braille(name, a.x, y + brailleSize(name).height / 2), ...shapes)\n    print(`${name}：点 ${measureDots(shapes).count} 個`)\n  }\n  const [[, , ], [x1]] = measureBoundingBox(out)\n  assert(x1 <= a.x + a.w, '右にはみ出しています')\n  return out\n}\n",
+  "params": {
+   "tighten": true
+  }
+ }
+}

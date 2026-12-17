@@ -1,0 +1,29 @@
+// 変数・計算・ループ・条件分岐で模様を描く。
+// パラメータ（getParameterDefinitions）は、アプリでは入力欄になり、コマンドでは -p n=8 のように指定する。
+
+paper('B5')
+title('ループの模様')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'n', type: 'int', initial: 12, min: 3, max: 36, caption: '花びらの数' },
+    { name: 'r', type: 'float', initial: 45, min: 10, max: 80, step: 1, caption: '大きさ（mm）' },
+    { name: 'alternate', type: 'checkbox', checked: true, caption: '1 つおきに大点にする' }
+  ]
+}
+
+function main (p) {
+  const center = [drawArea().cx, 134]                   // 点を打てる範囲の左右の中央、下から 134 mm
+  const shapes = []
+  for (let i = 0; i < p.n; i++) {
+    const angle = 360 * i / p.n
+    const c = polar(p.r / 2, angle, center)              // 中心から angle 度の向きに r/2 離れた点
+    const big = p.alternate && i % 2 === 0
+    shapes.push(circle(c, p.r / 2, { dot: big ? 'L' : 'S', spacing: big ? 3 : 2 }))
+  }
+  // 外側の枠：正 n 角形。n が 12 より多いときは円にする
+  shapes.push(p.n > 12 ? circle(center, p.r + 6) : regularPolygon(center, p.r + 6, p.n))
+  shapes.push(marker('star', center))
+  print('円の数', p.n, '半径', p.r / 2)
+  return shapes
+}

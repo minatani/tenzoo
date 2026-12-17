@@ -1,0 +1,331 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "ループの模様",
+  "created": "2026-12-07T15:53:45.870Z",
+  "modified": "2026-12-07T15:53:45.873Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "ellipse",
+     "cx": 105.2233,
+     "cy": 120,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s1"
+    },
+    {
+     "type": "ellipse",
+     "cx": 102.20887158514986,
+     "cy": 108.75,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s2"
+    },
+    {
+     "type": "ellipse",
+     "cx": 93.9733,
+     "cy": 100.51442841485013,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s3"
+    },
+    {
+     "type": "ellipse",
+     "cx": 82.7233,
+     "cy": 97.5,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s4"
+    },
+    {
+     "type": "ellipse",
+     "cx": 71.4733,
+     "cy": 100.51442841485013,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s5"
+    },
+    {
+     "type": "ellipse",
+     "cx": 63.237728414850125,
+     "cy": 108.75,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s6"
+    },
+    {
+     "type": "ellipse",
+     "cx": 60.223299999999995,
+     "cy": 120,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s7"
+    },
+    {
+     "type": "ellipse",
+     "cx": 63.237728414850125,
+     "cy": 131.25,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s8"
+    },
+    {
+     "type": "ellipse",
+     "cx": 71.47329999999998,
+     "cy": 139.48557158514987,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s9"
+    },
+    {
+     "type": "ellipse",
+     "cx": 82.7233,
+     "cy": 142.5,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s10"
+    },
+    {
+     "type": "ellipse",
+     "cx": 93.9733,
+     "cy": 139.48557158514987,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 3,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s11"
+    },
+    {
+     "type": "ellipse",
+     "cx": 102.20887158514986,
+     "cy": 131.25,
+     "rx": 22.5,
+     "ry": 22.5,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s12"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       82.7233,
+       69
+      ],
+      [
+       57.22330000000001,
+       75.83270440699363
+      ],
+      [
+       38.55600440699362,
+       94.5
+      ],
+      [
+       31.723299999999995,
+       120
+      ],
+      [
+       38.55600440699363,
+       145.5
+      ],
+      [
+       57.22329999999997,
+       164.16729559300637
+      ],
+      [
+       82.72329999999998,
+       171
+      ],
+      [
+       108.2233,
+       164.16729559300637
+      ],
+      [
+       126.89059559300635,
+       145.50000000000003
+      ],
+      [
+       133.7233,
+       120
+      ],
+      [
+       126.8905955930064,
+       94.50000000000003
+      ],
+      [
+       108.22329999999998,
+       75.83270440699363
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s13"
+    },
+    {
+     "type": "marker",
+     "x": 82.7233,
+     "y": 120,
+     "shape": "star",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s14"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 変数・計算・ループ・条件分岐で模様を描く。\n// パラメータ（getParameterDefinitions）は、アプリでは入力欄になり、コマンドでは -p n=8 のように指定する。\n\npaper('B5')\ntitle('ループの模様')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'n', type: 'int', initial: 12, min: 3, max: 36, caption: '花びらの数' },\n    { name: 'r', type: 'float', initial: 45, min: 10, max: 80, step: 1, caption: '大きさ（mm）' },\n    { name: 'alternate', type: 'checkbox', checked: true, caption: '1 つおきに大点にする' }\n  ]\n}\n\nfunction main (p) {\n  const center = [drawArea().cx, 134]                   // 点を打てる範囲の左右の中央、下から 134 mm\n  const shapes = []\n  for (let i = 0; i < p.n; i++) {\n    const angle = 360 * i / p.n\n    const c = polar(p.r / 2, angle, center)              // 中心から angle 度の向きに r/2 離れた点\n    const big = p.alternate && i % 2 === 0\n    shapes.push(circle(c, p.r / 2, { dot: big ? 'L' : 'S', spacing: big ? 3 : 2 }))\n  }\n  // 外側の枠：正 n 角形。n が 12 より多いときは円にする\n  shapes.push(p.n > 12 ? circle(center, p.r + 6) : regularPolygon(center, p.r + 6, p.n))\n  shapes.push(marker('star', center))\n  print('円の数', p.n, '半径', p.r / 2)\n  return shapes\n}\n",
+  "params": {
+   "n": 12,
+   "r": 45,
+   "alternate": true
+  }
+ }
+}
