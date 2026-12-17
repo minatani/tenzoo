@@ -98,7 +98,7 @@ export const EXAMPLE_FIGURES = FULL ? ALL_EXAMPLE_FIGURES : Object.fromEntries(O
 
 // ---- 変更点（新しい順）。それより前は README とコミットの履歴を見てください
 const ALL_CHANGES = [
-  { version: '0.1.1', items: [] }
+  { version: '0.1.2', items: [] }
 ]
 // ESA721 だけの版（js/edition.js）の変更点：これまでの履歴は入れない（tools/make-public.mjs は ALL_CHANGES を空にする）。版の番号は同じ
 const PUBLIC_CHANGES = [

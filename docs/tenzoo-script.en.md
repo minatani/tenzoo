@@ -615,7 +615,7 @@ graph line) clears the axis dots where it crosses them (a 1.7 mm clearing margin
 line and 17 dots from braille.
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['1くみ', '2くみ'] }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'] }))
 ```
 
 ```js

@@ -4,7 +4,7 @@
 
 // (1) 描画環境：用紙と題名（ファイルの上から順に実行される）
 paper('B5')
-title('ちょっかく さんかっけい')
+title('ちょっかく 3かくけい')
 
 // (2) パラメータ：アプリでは入力欄になり、コマンドでは -p base=120 のように変えられる
 function getParameterDefinitions () {
@@ -40,7 +40,7 @@ function main (p) {
 
   // 返したものが図になる（配列は入れ子にしてよい）
   return [
-    braille('ちょっかく さんかっけい', cellPos(1, 1)),
+    braille('ちょっかく 3かくけい', cellPos(1, 1)),
     triangle,
     mark,
     labels

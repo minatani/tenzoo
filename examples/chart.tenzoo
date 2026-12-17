@@ -3,9 +3,10 @@
  "version": 2,
  "meta": {
   "title": "ぐらふの れい",
-  "created": "2026-12-07T15:53:45.839Z",
-  "modified": "2026-12-07T15:53:45.845Z",
-  "app": "tenzoo"
+  "created": "2026-12-17T17:42:14.534Z",
+  "modified": "2026-12-17T17:42:14.535Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.2"
  },
  "page": {
   "paper": "EB5",
@@ -96,7 +97,7 @@
      "type": "braille",
      "x": 17.5988,
      "y": 35.452847500000004,
-     "text": "1くみ",
+     "text": "ひとくみ",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -139,7 +140,7 @@
      "type": "braille",
      "x": 17.5988,
      "y": 45.812847500000004,
-     "text": "2くみ",
+     "text": "ふたくみ",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -1346,7 +1347,7 @@
     ],
     "series": [
      {
-      "name": "1くみ",
+      "name": "ひとくみ",
       "values": [
        12,
        7,
@@ -1355,7 +1356,7 @@
       ]
      },
      {
-      "name": "2くみ",
+      "name": "ふたくみ",
       "values": [
        8,
        10,
@@ -1367,13 +1368,13 @@
     "title": "すきな くだもの",
     "yLabel": "にん",
     "guide": "hlines",
-    "sig": "1visn4e:49"
+    "sig": "lhwie5:49"
    }
   }
  ],
  "script": {
   "language": "tenzoo-script-2",
-  "source": "// グラフの例：棒グラフ・折れ線グラフ・散布図・円グラフ（barChart・lineChart・scatterChart・pieChart）。\n// 目盛りの幅（軸の点の間隔の倍数）、目盛り点（軸から 6 ドット）、数字の右ぞろえ、点字と線の間（22 ドット前後）、\n// 円グラフの区切り（12 時から時計回り）は、関数が『まねて覚える点図入門』の決まりで決める。\n// 方眼・補助線（guide）は、グラフの種類ごとのおすすめが既定。散布図に格子点方眼（'grid'）を選ぶと、\n// データの点と見分けられなくなるので「注意」が出る（パラメータで試せる）。\n\npaper('B5')\ntitle('ぐらふの れい')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'kind', type: 'choice', values: ['bar', 'line', 'scatter', 'pie', 'function'], captions: ['棒グラフ', '折れ線グラフ', '散布図', '円グラフ', '関数のグラフ'], initial: 'bar', caption: 'グラフの種類' },\n    { name: 'guide', type: 'choice', values: ['auto', 'none', 'grid', 'hlines', 'vlines', 'both', 'back'], captions: ['おすすめ（種類ごと）', 'なし', '格子点方眼', '横の補助線', '縦の補助線', '縦と横の補助線', '凹線方眼（裏）'], initial: 'auto', caption: '方眼・補助線' }\n  ]\n}\n\nfunction main (p) {\n  if (p.guide === 'back') duplex() // 凹線方眼は裏から打つので、裏点使用モード（ESA721 では紙を裏返して裏も打つ）\n  const opts = p.guide === 'auto' ? {} : { guide: p.guide }\n  let chart\n  if (p.kind === 'bar') {\n    // 2 系列：凡例と、系列ごとに違う領域記号が付く\n    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['1くみ', '2くみ'], yLabel: 'にん', ...opts })\n  } else if (p.kind === 'line') {\n    chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })\n  } else if (p.kind === 'scatter') {\n    // 目盛りは、データの少し手前（120・20 など）から始まる\n    chart = scatterChart([[120, 25], [125, 27], [130, 30], [135, 31], [140, 36], [128, 26]], { title: 'しんちょーと たいじゅー', ticks: 4, ...opts })\n  } else if (p.kind === 'function') {\n    // 関数のグラフ（本の第4章）：「x」「y」「O」は線から 22 ドット。目盛りの数字は両端だけ\n    chart = functionChart('2x - 1', { title: 'いちじ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4, ...opts })\n  } else {\n    chart = pieChart({ とほ: 35, じてんしゃ: 25, ばす: 20, でんしゃ: 20 }, { title: 'つーがくの しかた', ...opts }) // 狭い扇形（約 55° 未満）は、中心の近くで区切り線の点が近くなる\n  }\n  print(`点 ${measureDots(chart).count} 個`)\n  return [braille('ぐらふの れい', cellPos(3, 2)), chart]\n}\n",
+  "source": "// グラフの例：棒グラフ・折れ線グラフ・散布図・円グラフ（barChart・lineChart・scatterChart・pieChart）。\n// 目盛りの幅（軸の点の間隔の倍数）、目盛り点（軸から 6 ドット）、数字の右ぞろえ、点字と線の間（22 ドット前後）、\n// 円グラフの区切り（12 時から時計回り）は、関数が『まねて覚える点図入門』の決まりで決める。\n// 方眼・補助線（guide）は、グラフの種類ごとのおすすめが既定。散布図に格子点方眼（'grid'）を選ぶと、\n// データの点と見分けられなくなるので「注意」が出る（パラメータで試せる）。\n\npaper('B5')\ntitle('ぐらふの れい')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'kind', type: 'choice', values: ['bar', 'line', 'scatter', 'pie', 'function'], captions: ['棒グラフ', '折れ線グラフ', '散布図', '円グラフ', '関数のグラフ'], initial: 'bar', caption: 'グラフの種類' },\n    { name: 'guide', type: 'choice', values: ['auto', 'none', 'grid', 'hlines', 'vlines', 'both', 'back'], captions: ['おすすめ（種類ごと）', 'なし', '格子点方眼', '横の補助線', '縦の補助線', '縦と横の補助線', '凹線方眼（裏）'], initial: 'auto', caption: '方眼・補助線' }\n  ]\n}\n\nfunction main (p) {\n  if (p.guide === 'back') duplex() // 凹線方眼は裏から打つので、裏点使用モード（ESA721 では紙を裏返して裏も打つ）\n  const opts = p.guide === 'auto' ? {} : { guide: p.guide }\n  let chart\n  if (p.kind === 'bar') {\n    // 2 系列：凡例と、系列ごとに違う領域記号が付く\n    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })\n  } else if (p.kind === 'line') {\n    chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })\n  } else if (p.kind === 'scatter') {\n    // 目盛りは、データの少し手前（120・20 など）から始まる\n    chart = scatterChart([[120, 25], [125, 27], [130, 30], [135, 31], [140, 36], [128, 26]], { title: 'しんちょーと たいじゅー', ticks: 4, ...opts })\n  } else if (p.kind === 'function') {\n    // 関数のグラフ（本の第4章）：「x」「y」「O」は線から 22 ドット。目盛りの数字は両端だけ\n    chart = functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4, ...opts })\n  } else {\n    chart = pieChart({ とほ: 35, じてんしゃ: 25, ばす: 20, でんしゃ: 20 }, { title: 'つーがくの しかた', ...opts }) // 狭い扇形（約 55° 未満）は、中心の近くで区切り線の点が近くなる\n  }\n  print(`点 ${measureDots(chart).count} 個`)\n  return [braille('ぐらふの れい', cellPos(3, 2)), chart]\n}\n",
   "params": {
    "kind": "bar",
    "guide": "auto"

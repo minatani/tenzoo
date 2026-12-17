@@ -167,7 +167,7 @@ draw(fig)
 ```js
 // (1) 描画環境
 paper('B5')
-title('ちょっかく さんかっけい')
+title('ちょっかく 3かくけい')
 
 // (2) パラメータ
 function getParameterDefinitions () {
@@ -198,7 +198,7 @@ function main (p) {
 
   print(`斜辺 ${dist(B, C).toFixed(1)} mm`)
   return [
-    braille('ちょっかく さんかっけい', cellPos(1, 1)),
+    braille('ちょっかく 3かくけい', cellPos(1, 1)),
     triangle,
     mark,
     [label('あ', 'left'), label('い', 'right'), label('う', 'top')]

@@ -20,7 +20,7 @@ function main (p) {
   let chart
   if (p.kind === 'bar') {
     // 2 系列：凡例と、系列ごとに違う領域記号が付く
-    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['1くみ', '2くみ'], yLabel: 'にん', ...opts })
+    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })
   } else if (p.kind === 'line') {
     chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })
   } else if (p.kind === 'scatter') {
@@ -28,7 +28,7 @@ function main (p) {
     chart = scatterChart([[120, 25], [125, 27], [130, 30], [135, 31], [140, 36], [128, 26]], { title: 'しんちょーと たいじゅー', ticks: 4, ...opts })
   } else if (p.kind === 'function') {
     // 関数のグラフ（本の第4章）：「x」「y」「O」は線から 22 ドット。目盛りの数字は両端だけ
-    chart = functionChart('2x - 1', { title: 'いちじ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4, ...opts })
+    chart = functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4, ...opts })
   } else {
     chart = pieChart({ とほ: 35, じてんしゃ: 25, ばす: 20, でんしゃ: 20 }, { title: 'つーがくの しかた', ...opts }) // 狭い扇形（約 55° 未満）は、中心の近くで区切り線の点が近くなる
   }

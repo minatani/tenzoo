@@ -88,27 +88,27 @@ out, and drawing can be done from the keyboard.
 For serious drawing it also has its own tactile graphics language based on JavaScript. See the
 [quick start](docs/tenzoo-script-quickstart.en.md), the [function reference](docs/tenzoo-script-reference.en.md) and the
 [specification](docs/tenzoo-script.en.md). Example scripts are in `examples/` and can also be opened from the app's
-script screen (J key).
+script screen.
 
 #### Opening a .tzs file and saving it as tactile graphics data
 
 ##### In the app
 
-1. **Open the .tzs**: menu → ファイル → 開く… (Ctrl+O) and choose the .tzs.
+1. **Open the .tzs**: menu → ファイル → 開く… and choose the .tzs.
    - The script runs at once and the figure is shown, with a message such as 「スクリプト『hello.tzs』を開きました。…
      レイヤ 1 枚、図形 6 個。図全体の点 313 個」.
    - If the script has an error, the script screen opens and shows where it is.
-   - A script with parameters can be run again with other values from the menu's スクリプト (J key).
+   - A script with parameters can be run again with other values from the menu's スクリプト.
 2. **Export to .tenzoo (finished data)**
-   1. Press **書き出し** (Export, Ctrl+E) at the top right.
+   1. Press **書き出し** (Export) at the top right.
    2. In 形式 (Format) choose **完成データ（.tenzoo）** (selected from the start).
    3. If needed, choose whether to include hidden layers and tracing images, or to merge the layers into one.
    4. Press **書き出す** (Export); the file is saved to the downloads folder.
 
-   Menu → ファイル → 名前を付けて保存… (Save As, Ctrl+Shift+S) also saves it; choose 完成データ（.tenzoo）. In Chrome or Edge
-   you can then pick the folder and file name, and later saves (Ctrl+S) write to that file.
+   Menu → ファイル → 名前を付けて保存… (Save As) also saves it; choose 完成データ（.tenzoo）. In Chrome or Edge
+   you can then pick the folder and file name, and later saves write to that file.
 3. **Export to .edl (Edel / ESA721)**
-   1. Press **書き出し** (Export, Ctrl+E) at the top right.
+   1. Press **書き出し** (Export) at the top right.
    2. In 形式 (Format) choose **エーデル（.edl）**.
    3. Press **書き出す** (Export); the file is saved to the downloads folder.
       - If some dots are too close together, a question appears: export as is, merge and export, or check them.

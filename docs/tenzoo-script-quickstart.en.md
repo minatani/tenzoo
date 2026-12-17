@@ -182,7 +182,7 @@ the vertex names in braille 22 dots from the lines. It passes the check without 
 ```js
 // (1) set up
 paper('B5')
-title('ちょっかく さんかっけい')
+title('ちょっかく 3かくけい')
 
 // (2) parameters
 function getParameterDefinitions () {
@@ -213,7 +213,7 @@ function main (p) {
 
   print(`hypotenuse ${dist(B, C).toFixed(1)} mm`)
   return [
-    braille('ちょっかく さんかっけい', cellPos(1, 1)),
+    braille('ちょっかく 3かくけい', cellPos(1, 1)),
     triangle,
     mark,
     [label('あ', 'left'), label('い', 'right'), label('う', 'top')]

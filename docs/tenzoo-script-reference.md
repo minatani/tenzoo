@@ -158,7 +158,7 @@ title(文字列)
 戻り値：なし
 
 ```js
-title('さんかっけい')
+title('3かくけい')
 draw(polygon([[40, 214], [120, 214], [80, 154]]))
 ```
 
@@ -216,7 +216,7 @@ cellLayout(種類)
 
 ```js
 cellLayout('double')
-draw(braille('いちぎょうめ\nにぎょうめ', cellPos(1, 1)))
+draw(braille('1ぎょーめ\n2ぎょーめ', cellPos(1, 1)))
 ```
 
 関連：[`cellPos`](#cellpos)
@@ -828,7 +828,7 @@ functionChart(f, opts?)
 戻り値：グループ
 
 ```js
-draw(functionChart('2x - 1', { title: 'いちじ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4 }))
+draw(functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4 }))
 ```
 
 ### グラフのオプション
@@ -869,7 +869,7 @@ barChart(data, opts?)
 戻り値：グループ
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['1くみ', '2くみ'], yLabel: 'にん' }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
 ```
 
 ### lineChart

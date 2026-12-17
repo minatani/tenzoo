@@ -3,9 +3,10 @@
  "version": 2,
  "meta": {
   "title": "せんの ようと",
-  "created": "2026-12-07T15:53:45.879Z",
-  "modified": "2026-12-07T15:53:45.881Z",
-  "app": "tenzoo"
+  "created": "2026-12-17T17:42:14.776Z",
+  "modified": "2026-12-17T17:42:14.777Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.2"
  },
  "page": {
   "paper": "EB5",
@@ -70,11 +71,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        46.10706821874999
       ],
       [
-       75.5688,
+       80.74879999999999,
        46.10706821874999
       ]
      ],
@@ -96,11 +97,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        52.10706821874999
       ],
       [
-       107.5688,
+       112.74879999999999,
        40.10706821874999
       ]
      ],
@@ -119,7 +120,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 46.10706821874999,
      "rx": 9,
      "ry": 9,
@@ -159,11 +160,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        70.52409615624998
       ],
       [
-       75.5688,
+       80.74879999999999,
        70.52409615624998
       ]
      ],
@@ -185,11 +186,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        76.52409615624998
       ],
       [
-       107.5688,
+       112.74879999999999,
        64.52409615624998
       ]
      ],
@@ -208,7 +209,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 70.52409615624998,
      "rx": 9,
      "ry": 9,
@@ -248,11 +249,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        94.94112409375
       ],
       [
-       75.5688,
+       80.74879999999999,
        94.94112409375
       ]
      ],
@@ -274,11 +275,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        100.94112409375
       ],
       [
-       107.5688,
+       112.74879999999999,
        88.94112409375
       ]
      ],
@@ -297,7 +298,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 94.94112409375,
      "rx": 9,
      "ry": 9,
@@ -337,11 +338,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        119.35815203125
       ],
       [
-       75.5688,
+       80.74879999999999,
        119.35815203125
       ]
      ],
@@ -363,11 +364,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        125.35815203125
       ],
       [
-       107.5688,
+       112.74879999999999,
        113.35815203125
       ]
      ],
@@ -386,7 +387,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 119.35815203125,
      "rx": 9,
      "ry": 9,
@@ -426,11 +427,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        143.77517996875
       ],
       [
-       75.5688,
+       80.74879999999999,
        143.77517996875
       ]
      ],
@@ -452,11 +453,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        149.77517996875
       ],
       [
-       107.5688,
+       112.74879999999999,
        137.77517996875
       ]
      ],
@@ -475,7 +476,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 143.77517996875,
      "rx": 9,
      "ry": 9,
@@ -515,11 +516,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        168.19220790625
       ],
       [
-       75.5688,
+       80.74879999999999,
        168.19220790625
       ]
      ],
@@ -541,11 +542,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        174.19220790625
       ],
       [
-       107.5688,
+       112.74879999999999,
        162.19220790625
       ]
      ],
@@ -564,7 +565,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 168.19220790625,
      "rx": 9,
      "ry": 9,
@@ -586,7 +587,7 @@
      "type": "braille",
      "x": 0,
      "y": 190.42923584375,
-     "text": "にじゅー1",
+     "text": "2じゅー1",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -604,11 +605,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        192.60923584375
       ],
       [
-       75.5688,
+       80.74879999999999,
        192.60923584375
       ]
      ],
@@ -631,11 +632,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        198.60923584375
       ],
       [
-       107.5688,
+       112.74879999999999,
        186.60923584375
       ]
      ],
@@ -655,7 +656,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 192.60923584375,
      "rx": 9,
      "ry": 9,
@@ -678,7 +679,7 @@
      "type": "braille",
      "x": 0,
      "y": 214.84626378125,
-     "text": "にじゅー2",
+     "text": "2じゅー2",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -696,11 +697,11 @@
      "closed": false,
      "points": [
       [
-       35.568799999999996,
+       40.748799999999996,
        217.02626378125
       ],
       [
-       75.5688,
+       80.74879999999999,
        217.02626378125
       ]
      ],
@@ -723,11 +724,11 @@
      "closed": false,
      "points": [
       [
-       85.5688,
+       90.74879999999999,
        223.02626378125
       ],
       [
-       107.5688,
+       112.74879999999999,
        211.02626378125
       ]
      ],
@@ -747,7 +748,7 @@
     },
     {
      "type": "ellipse",
-     "cx": 127.5688,
+     "cx": 132.7488,
      "cy": 217.02626378125,
      "rx": 9,
      "ry": 9,
@@ -773,7 +774,7 @@
  "groups": [],
  "script": {
   "language": "tenzoo-script-2",
-  "source": "// 線の用途（role）の見本：用途を選ぶと、点の大きさと間隔が『まねて覚える点図入門』の標準の値になる。\n// 1 行に 1 つの用途。左に名前の点字、続けて横線・斜めの線・円を、その用途で描く。\n// 斜めの線と円は、縦・横より 1 ドット詰めて打たれる（tighten: false にすると詰めない）。\n//   rect(..., { role: 'outline1' })   … 第1輪郭線（中点・縦横 6／斜め 5／曲線 5 ドット）\n//   style({ role: 'aux' })            … これから描く線をすべて補助線に\n//   dotsToMm(22)                      … 22 ドットを mm に（1 ドット 0.3454 mm）\n\npaper('B5')\ntitle('せんの ようと')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'tighten', type: 'checkbox', checked: true, caption: '斜め・曲線を 1 ドット詰める' }\n  ]\n}\n\nconst ROWS = [\n  ['outline1', 'りんかく1'],\n  ['outline2', 'りんかく2'],\n  ['arrowStrong', 'やじるし'],\n  ['aux', 'ほじょ'],\n  ['hidden', 'かくれ'],\n  ['graph3', 'ぐらふ3'],\n  ['double1', 'にじゅー1'],\n  ['double2', 'にじゅー2']\n]\n\nfunction main (p) {\n  const a = drawArea()\n  const top = cellPos(1, 4)[1]            // 題（2 行目）の下から\n  const rowH = (top - a.y) / ROWS.length  // a.y は点を打てる範囲の下の端（y は上が正）\n  const gap = dotsToMm(22)                // 文字と線の間：22 ドット（本の標準）\n  const labelW = Math.max(...ROWS.map(r => brailleSize(r[1]).width))\n  const x0 = a.x + labelW + gap           // 線を描き始める位置（点字の列をそろえる）\n  const out = [braille('せんの ようと', cellPos(3, 2))]\n  for (const [i, [role, name]] of ROWS.entries()) {\n    const y = top - i * rowH - rowH / 2   // この行の線の高さ（上から下へ並べる）\n    const opts = { role, tighten: p.tighten }\n    const shapes = [\n      line(x0, y, x0 + 40, y, opts),                         // 横\n      line(x0 + 50, y - 6, x0 + 72, y + 6, opts),            // 斜め\n      circle(x0 + 92, y, Math.min(9, rowH / 2 - 3), opts)    // 円\n    ]\n    // 点字は、1 の点の行が線より少し上になるように置く（点字の高さの半分だけ上げる）\n    out.push(braille(name, a.x, y + brailleSize(name).height / 2), ...shapes)\n    print(`${name}：点 ${measureDots(shapes).count} 個`)\n  }\n  const [[, , ], [x1]] = measureBoundingBox(out)\n  assert(x1 <= a.x + a.w, '右にはみ出しています')\n  return out\n}\n",
+  "source": "// 線の用途（role）の見本：用途を選ぶと、点の大きさと間隔が『まねて覚える点図入門』の標準の値になる。\n// 1 行に 1 つの用途。左に名前の点字、続けて横線・斜めの線・円を、その用途で描く。\n// 斜めの線と円は、縦・横より 1 ドット詰めて打たれる（tighten: false にすると詰めない）。\n//   rect(..., { role: 'outline1' })   … 第1輪郭線（中点・縦横 6／斜め 5／曲線 5 ドット）\n//   style({ role: 'aux' })            … これから描く線をすべて補助線に\n//   dotsToMm(22)                      … 22 ドットを mm に（1 ドット 0.3454 mm）\n\npaper('B5')\ntitle('せんの ようと')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'tighten', type: 'checkbox', checked: true, caption: '斜め・曲線を 1 ドット詰める' }\n  ]\n}\n\nconst ROWS = [\n  ['outline1', 'りんかく1'],\n  ['outline2', 'りんかく2'],\n  ['arrowStrong', 'やじるし'],\n  ['aux', 'ほじょ'],\n  ['hidden', 'かくれ'],\n  ['graph3', 'ぐらふ3'],\n  ['double1', '2じゅー1'],\n  ['double2', '2じゅー2']\n]\n\nfunction main (p) {\n  const a = drawArea()\n  const top = cellPos(1, 4)[1]            // 題（2 行目）の下から\n  const rowH = (top - a.y) / ROWS.length  // a.y は点を打てる範囲の下の端（y は上が正）\n  const gap = dotsToMm(22)                // 文字と線の間：22 ドット（本の標準）\n  const labelW = Math.max(...ROWS.map(r => brailleSize(r[1]).width))\n  const x0 = a.x + labelW + gap           // 線を描き始める位置（点字の列をそろえる）\n  const out = [braille('せんの ようと', cellPos(3, 2))]\n  for (const [i, [role, name]] of ROWS.entries()) {\n    const y = top - i * rowH - rowH / 2   // この行の線の高さ（上から下へ並べる）\n    const opts = { role, tighten: p.tighten }\n    const shapes = [\n      line(x0, y, x0 + 40, y, opts),                         // 横\n      line(x0 + 50, y - 6, x0 + 72, y + 6, opts),            // 斜め\n      circle(x0 + 92, y, Math.min(9, rowH / 2 - 3), opts)    // 円\n    ]\n    // 点字は、1 の点の行が線より少し上になるように置く（点字の高さの半分だけ上げる）\n    out.push(braille(name, a.x, y + brailleSize(name).height / 2), ...shapes)\n    print(`${name}：点 ${measureDots(shapes).count} 個`)\n  }\n  const [[, , ], [x1]] = measureBoundingBox(out)\n  assert(x1 <= a.x + a.w, '右にはみ出しています')\n  return out\n}\n",
   "params": {
    "tighten": true
   }

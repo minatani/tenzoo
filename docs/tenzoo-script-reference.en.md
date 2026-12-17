@@ -227,7 +227,7 @@ Returns: nothing
 
 ```js
 cellLayout('double')
-draw(braille('いちぎょうめ\nにぎょうめ', cellPos(1, 1)))
+draw(braille('1ぎょーめ\n2ぎょーめ', cellPos(1, 1)))
 ```
 
 See also: [`cellPos`](#cellpos)
@@ -851,7 +851,7 @@ functionChart(f, opts?)
 Returns: a group
 
 ```js
-draw(functionChart('2x - 1', { title: 'いちじ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4 }))
+draw(functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4 }))
 ```
 
 ### Chart options
@@ -893,7 +893,7 @@ barChart(data, opts?)
 Returns: a group
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['1くみ', '2くみ'], yLabel: 'にん' }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
 ```
 
 ### lineChart

@@ -57,7 +57,7 @@ function main (p) {
   row = row.map(i => ({ ...i, shape: translate([area.cx - ax, 159 - ay], i.shape) }))
 
   // 5. 面積を測って、図形の下に点字で書く（名前と、cm² の数）。点字は図形の中央にそろえる
-  const out = [braille('めんせきくらべ', cellPos(3, 2)), braille('すーじわ へいほーせんち', cellPos(3, 3))]
+  const out = [braille('めんせきくらべ', cellPos(3, 2)), braille('すーじわ へいほー せんち', cellPos(3, 3))]
   const bottom = Math.min(...row.map(i => measureBoundingBox(i.shape)[0][1])) // いちばん下の図形の下の端（y は上が正）
   for (const item of row) {
     const a = measureArea(item.shape) // mm²

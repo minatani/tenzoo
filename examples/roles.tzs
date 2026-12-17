@@ -21,8 +21,8 @@ const ROWS = [
   ['aux', 'ほじょ'],
   ['hidden', 'かくれ'],
   ['graph3', 'ぐらふ3'],
-  ['double1', 'にじゅー1'],
-  ['double2', 'にじゅー2']
+  ['double1', '2じゅー1'],
+  ['double2', '2じゅー2']
 ]
 
 function main (p) {
