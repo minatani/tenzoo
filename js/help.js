@@ -58,11 +58,10 @@ export const ALL_DOCS = [
   { key: 'file-menu', file: 'docs/tenzoo-file-menu.md', label: 'ファイルメニュー', en: 'File menu' },
   { key: 'import-menu', file: 'docs/tenzoo-import-menu.md', label: '取り込むメニュー', en: 'Import menu' },
   { key: 'help-menu', file: 'docs/tenzoo-help-menu.md', label: 'ヘルプメニュー', en: 'Help menu' },
-  { key: 'guidelines', file: 'docs/tenzoo-guidelines.md', label: '触図のガイドラインとの対応', en: 'Tactile graphics guidelines' },
   { key: 'web-serial', file: 'docs/tenzoo-web-serial.md', label: 'ウェブシリアルで ESA721 に送る', en: 'Sending to the ESA721 over Web Serial' }
 ]
 // ESA721 だけの版（js/edition.js）に入れる文書：使い方の説明だけ（開発の記録・この版にない機能の文書は入れない）。tools/make-public.mjs も、これだけを書き出す
-export const PUBLIC_DOCS = new Set(['quickstart', 'reference', 'script', 'file-menu', 'edit-menu', 'view-menu', 'insert-menu', 'figure-menu', 'import-menu', 'help-menu', 'guidelines', 'web-serial'])
+export const PUBLIC_DOCS = new Set(['quickstart', 'reference', 'script', 'file-menu', 'edit-menu', 'view-menu', 'insert-menu', 'figure-menu', 'import-menu', 'help-menu', 'web-serial'])
 export const DOC_LIST = FULL ? ALL_DOCS : ALL_DOCS.filter(d => PUBLIC_DOCS.has(d.key))
 /** help.html の表（キー → 文書）。英語版は「キー.en」 */
 export function helpDocs () {
@@ -98,7 +97,7 @@ export const EXAMPLE_FIGURES = FULL ? ALL_EXAMPLE_FIGURES : Object.fromEntries(O
 
 // ---- 変更点（新しい順）。それより前は README とコミットの履歴を見てください
 const ALL_CHANGES = [
-  { version: '0.1.2', items: [] }
+  { version: '0.1.3', items: [] }
 ]
 // ESA721 だけの版（js/edition.js）の変更点：これまでの履歴は入れない（tools/make-public.mjs は ALL_CHANGES を空にする）。版の番号は同じ
 const PUBLIC_CHANGES = [

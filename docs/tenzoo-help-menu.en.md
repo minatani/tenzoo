@@ -51,7 +51,6 @@ Opens tenzoo's documents in help.html (the document reader) in a new tab, in Jap
 
 - Script quick start, function reference and specification
 - The Edit, View, Insert, Figure and Help menus
-- Tactile graphics guidelines
 
 The table of documents help.html shows is now also in `js/help.js` (`DOC_LIST`), shared with the app. All documents are
 cached for offline use, so once opened they can be read without a network.

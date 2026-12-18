@@ -1,30 +1,30 @@
-# tenzoo — 誰もが、いつでもどこでも使えることを目指した点図アプリ
+# tenzoo — 誰でもいつでもどこでも使えることを目指した点図アプリ
 
 日本語 | [English](README.en.md)
 
 ## コンセプト
 
 tenzoo は、点字プリンタで打つ点図（触図）を作る、**インストール不要のウェブアプリ**です。
-もともとは私の研究室の中で使うために開発したものですが、試験的に公開します。
+私の研究室で使うために自作したものですが、試験的に公開します。
 
-- **いつでもどこでも**：Windows のパソコンに加えて、Mac、タブレットやスマートフォンでも使えることを想定して開発しています。
+- **いつでもどこでも**：Windows パソコンに加えて、Mac、タブレットやスマートフォンでも使えることを想定して開発しています。
   ブラウザで開くだけで使え、一度開けばオフラインでも動きます。図のデータはブラウザの中だけで扱い、サーバーには送りません。
-- **誰でも**：視覚障害者が使えるよう、スクリーンリーダ（画面読み上げソフト）での操作を考えて作っています。
-  あわせて、JavaScript に基づくスクリプト言語で点図を描くこともできます。
+- **誰でも**：視覚障害者が使えるよう、スクリーンリーダ（画面読み上げソフト）での操作に配慮しています。
+  あわせて、JavaScript に基づくスクリプト言語で点図を描くことができます。
 
-作図を助ける機能は、点図を使う当事者である私自身にとっての分かりやすさを第一に設計していますが、
+作図支援機能は、私自身にとって分かりやすい点図を作ることを第一に設計していますが、
 ESA721 での点図の作り方を詳しく示した
 『[まねて覚える点図入門―エーデルがひらく図形点訳の世界](https://d-kobo.jp/products/detail/5)』
 （長尾博・畑中滋美著、読書工房、2015 年）の内容を大いに参考にしています。
-このほか、次のガイドラインも考慮しています（取り入れた点は [触図のガイドラインとの対応](docs/tenzoo-guidelines.md) にまとめています）。
+このほか、次のガイドラインも考慮しています。
 
 - BANA（Braille Authority of North America）『[Guidelines and Standards for Tactile Graphics](https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics)』（2022 年版）
 - Round Table on Information Access for People with Print Disabilities『[Guidelines for Producing Accessible Graphics](https://printdisability.org/guidelines/)』（2022 年版）
 - Polly Edman『Tactile Graphics』（American Foundation for the Blind、1992 年）
 
-点図を作るソフトとしては、藤野稔寛先生が作られた「[エーデル](http://www7a.biglobe.ne.jp/~EDEL-plus/)」が広く使われています。
+点図を作るソフトとしては、藤野稔寛先生作の「[エーデル](http://www7a.biglobe.ne.jp/~EDEL-plus/)」が広く使われています。
 tenzoo もエーデルの機能から多くを学んでいますが、互換性は目指していません。
-ただし、エーデルのファイル（`.edl` など）を読み書きできるよう努めています。
+ただし、エーデルのファイル（`.edl` など）を読み書きできるようには努めています。
 
 ## 使い方
 
@@ -45,7 +45,7 @@ tenzoo もエーデルの機能から多くを学んでいますが、互換性�
    cd tenzoo
    ```
 
-2. このフォルダを HTTP で配信します。手元では次のようにします（Python 3 が要ります）。
+2. このフォルダを HTTP で配信します。手元では次のようにします（Python 3 が必要です）。
 
    ```bash
    python3 -m http.server 8080
@@ -65,11 +65,11 @@ tenzoo もエーデルの機能から多くを学んでいますが、互換性�
   線の用途（第1輪郭線・補助線など）を選ぶと、『まねて覚える点図入門』の標準の点の大きさと間隔になります。
 - **面を塗る機能**：格子点・千鳥・横線・斜線・れんがなど 19 種類の模様。
 - **作図の効率化**：レイヤ・グループ・部品など、一般的なペイントソフト・ドローソフトで使われている仕組みを取り入れています。
-- **チェック機能**：近すぎる点・密集した点・ESA721 で打てない所の点などを調べる点図の検査、文字と線の間の検査、触図のガイドラインの目安。
+- **チェック機能**：近すぎる点・密集した点・ESA721 で打てない所の点などを調べる点図の検査、文字と線の間の検査、触図のガイドラインの目安への対応。
 - **表現の幅を広げる機能**：点字用紙の横置き、分図（2 枚に分ける）、裏点使用モード（両面）を積極的にサポートしています。
 - **グラフ作成支援**：棒・折れ線・散布図・円グラフを、表から作るウィザード。
 - **ファイル**：tenzoo で点図を扱う基本のファイル形式は、独自の形式（`.tenzoo`・`.tenzooproj`）と、独自の点図記述言語のファイル（`.tzs`）です。
-  エーデルのファイル（`.edl`・`.ezi`・`.sebk` など）の読み書き、ESA721 にそのまま送れるデータ（`.esa`）や、
+  エーデルのファイルの読み書き、ESA721 にそのまま送れるデータ（`.esa`）や、
   確認用の SVG・PNG・PDF の書き出しにも対応しています。
 - **ESA721 での印刷**：パソコンの Chrome・Edge では、ウェブシリアルで ESA721 に直接送れます
   （メニューの「ファイル」→「ESA721 に送る…」。[説明](docs/tenzoo-web-serial.md)）。
@@ -81,10 +81,14 @@ tenzoo もエーデルの機能から多くを学んでいますが、互換性�
 tenzoo は、図形の説明や位置の読み上げ、キーボードでの描画など、
 スクリーンリーダでできるだけ操作できるように開発しています。
 
-あわせて、本格的な作図のために、JavaScript に基づく独自の点図記述言語を搭載しています。
+あわせて、本格的な作図のために、独自の点図記述言語を搭載しています。
+JavaScriptのDSLとして実装されており、
+変数代入、配列、条件分岐、ループといった構文や
+JavaScriptの豊富な関数資産が利用できます。
+この拡張性はセキュリティ上のリスクも意味します。信頼できない `.tzs` ファイルは実行しないでください。
 スクリプトの書き方は、[クイックスタート](docs/tenzoo-script-quickstart.md)・
 [関数リファレンス](docs/tenzoo-script-reference.md)・[仕様](docs/tenzoo-script.md) をご覧ください。
-見本のスクリプトが `examples/` にあり、アプリのスクリプトの画面からも開けます。
+見本のスクリプトが `examples/` にあり、アプリのスクリプトの画面（J キー）からも開けます。
 
 #### .tzs ファイルを読み込み、点図のデータとして保存する
 
@@ -95,7 +99,7 @@ tenzoo は、図形の説明や位置の読み上げ、キーボードでの描�
    - スクリプトに誤りがあると、スクリプトの画面が開き、誤りの場所が表示されます。
    - パラメータのあるスクリプトは、メニューの「スクリプト」で値を変えて実行し直せます。
 2. **.tenzoo に書き出す（完成データ）**
-   1. 右上の **「書き出し」**を押します。
+   1. **「書き出し」**を押します。
    2. 「形式」で **「完成データ（.tenzoo）」** を選びます（初めからこれが選ばれています）。
    3. 必要なら、隠したレイヤ・下絵を含めるか、レイヤを 1 枚にまとめるかを選びます。
    4. **「書き出す」** を押すと、ダウンロードのフォルダに保存されます。
@@ -115,7 +119,7 @@ tenzoo は、図形の説明や位置の読み上げ、キーボードでの描�
 
 ##### コマンドラインで変換する場合
 
-ブラウザを使わずに、まとめて変換することもできます（Node.js 20 以上。tenzoo のリポジトリのフォルダで実行します）。
+ブラウザを使わずに、まとめて変換することもできます（Node.js 20 以上が必要です。tenzoo のリポジトリのフォルダで実行します）。
 `.tzs`・`.tenzoo`・`.edl` の相互変換と、`.esa`・`.svg` への書き出しに対応しています。
 ただし、`.tenzoo` や `.edl` から `.tzs` に変換したものは、スクリプトとしての読みやすさや使い回しやすさが低くなりがちです。
 
@@ -141,22 +145,16 @@ node bin/tenzoo.mjs examples/*.tzs -t edl -d out
 - Windows・Mac のパソコン、タブレット、スマートフォンでの利用を想定して開発していますが、私が使える、ごく限られた環境でしかテストできていません。
   主なテスト環境は Windows 11 上の Chrome です。
 - Chrome や Edge で使える ESA721 への出力機能（ウェブシリアル）を実装していますが、まだ実機でテストできていません。
-  印刷できない場合は、一度 `.edl` で保存して、エーデルで印刷してください。
+  印刷できない場合は、一度エーデルのファイル形式で保存して、エーデルで印刷してください。
 - 両面印刷をするには、表と裏の位置が合うように、ESA721 のシートフィーダの位置を合わせておく必要があります。
-  テスト用のデータを印刷し、
-  左右の端でかぎ状になっている縦線が、表と裏で 1 本の直線になるように調整してください。
-  テスト用のデータは、そのまま印刷できるものを置いてあります。
-  - tenzoo で印刷する：[examples/duplex-align.tenzoo](examples/duplex-align.tenzoo)（点字用紙 B5）・[examples/duplex-align-a4.tenzoo](examples/duplex-align-a4.tenzoo)（A4）。
-    アプリでは、メニューの「ヘルプ」→「見本の図を開く…」→「裏点：表と裏の位置合わせ」でも B5 のものを開けます。
-  - エーデルで印刷する：表 [examples/duplex-align-front.edl](examples/duplex-align-front.edl) と裏 [examples/duplex-align-back.edl](examples/duplex-align-back.edl)（B5）、
-    表 [examples/duplex-align-a4-front.edl](examples/duplex-align-a4-front.edl) と裏 [examples/duplex-align-a4-back.edl](examples/duplex-align-a4-back.edl)（A4）。
-    表を打ったら、紙を左右に裏返して差し直し、裏を打ちます。
+  テスト用のデータ [examples/duplex-align.tenzoo](examples/duplex-align.tenzoo)（点字用紙 B5。A4 は [examples/duplex-align-a4.tenzoo](examples/duplex-align-a4.tenzoo)。アプリでは、メニューの「ヘルプ」→「見本の図を開く…」→「裏点：表と裏の位置合わせ」）を印刷し、
+  **左右の端でかぎ状になっている縦線が、表と裏で 1 本の直線になるように調整**してください。
+  エーデルで印刷するときは、表 [examples/duplex-align-front.edl](examples/duplex-align-front.edl) と裏 [examples/duplex-align-back.edl](examples/duplex-align-back.edl)（B5）、表 [examples/duplex-align-a4-front.edl](examples/duplex-align-a4-front.edl) と裏 [examples/duplex-align-a4-back.edl](examples/duplex-align-a4-back.edl)（A4）を使います。
   両面印刷を使うと点図の表現力は大きく向上するので、私は積極的に活用していますが、事前の調整や、そのたびの紙のはさみ直しなど、作業の負担も大きいです。
-- 6 点入力は、お使いのパソコンの環境（キーボードの種類など）によっては動作しない可能性があります。
-- スクリプト（`.tzs`）は JavaScript として実行されます。出どころの分からない `.tzs` ファイルは、とくにコマンドライン（`bin/tenzoo.mjs`）では実行しないでください。
+- 6 点入力は、お使いのパソコンの環境（キーボードの種類など）により動作しない可能性があります。
 - エーデル形式（.edl）の構造は、[tenji-editor](https://github.com/setsukashiraishi-hub/tenji-editor)（MIT License, Copyright (c) 2026 tenji-editor contributors）
   による実物ファイルの解析結果（tenji-editor の `js/formats.js` の説明）を参考にし、`js/io/edl.js` を独自に実装しました。
-- tenzoo の開発には、Anthropic Claude と Google Gemini を用いています。
+- プログラムの開発には、Anthropic Claude と Google Gemini を用いています。
 
 ## ライセンス
 
