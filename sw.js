@@ -1,5 +1,5 @@
 // オフライン用のサービスワーカー：アプリのファイルを保存しておき、ネットにつながらなくても起動できるようにする
-const VERSION = 'tenzoo-v0.1.3'
+const VERSION = 'tenzoo-v0.1.4'
 // 漢字の点訳：辞書（約 15MB）と本体（js/vendor/tenjite/）は、はじめて使ったときに読み込み、版が変わっても消さない
 const MODEL_CACHE = 'tenzoo-tenji-models'
 const KANJI_CODE_CACHE = 'tenzoo-tenji-code'

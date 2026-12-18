@@ -1,6 +1,6 @@
 {
   "name": "tenzoo",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "private": true,
   "description": "tenzoo — 点図（触図）を作るウェブアプリ",
   "type": "module",

@@ -10,12 +10,12 @@ I made it myself for use in my laboratory; it is now published on a trial basis.
 - **Anytime, anywhere**: it is meant to be used not only on Windows PCs but also on Macs, tablets and smartphones. You
   only open it in a browser, and once opened it also works offline. Figures stay in the browser; nothing is sent to a
   server.
-- **Anyone**: it is designed with operation by screen reader in mind, so that blind and visually impaired people can use it.
-  Figures can also be drawn with a scripting language based on JavaScript.
+- **Anyone**: it is designed with screen reader operation in mind, so that blind and visually impaired people can use
+  it. In addition, figures can be drawn with a scripting language based on JavaScript.
 
-The drawing aids are designed first of all to make tactile graphics that are clear to me. They draw
-heavily on 『[まねて覚える点図入門―エーデルがひらく図形点訳の世界](https://d-kobo.jp/products/detail/5)』 (Hiroshi Nagao and
-Shigemi Hatanaka, Dokusho Kobo, 2015), which gives detailed guidelines for making tactile graphics on the ESA721.
+The drawing aids are designed first of all to make tactile graphics that are clear to me, but they draw heavily on
+『[まねて覚える点図入門―エーデルがひらく図形点訳の世界](https://d-kobo.jp/products/detail/5)』 (Hiroshi Nagao and Shigemi Hatanaka,
+Dokusho Kobo, 2015), which gives detailed guidelines for making tactile graphics on the ESA721.
 The following guidelines are also taken into account:
 
 - BANA (Braille Authority of North America), [Guidelines and Standards for Tactile Graphics](https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics) (2022)
@@ -67,13 +67,13 @@ Each menu is described in the app's Help (the same documents as in `docs/`). The
 - **Filled areas**: 19 patterns such as dot grids, staggered dots, horizontal lines, hatching and bricks.
 - **Efficient drawing**: layers, groups and parts, as in ordinary paint and drawing programs.
 - **Checks**: dots too close together, crowded dots, dots the ESA721 cannot emboss, the gap between braille and lines,
-  and support for the measures of tactile graphics guidelines.
+  and support for the measures in tactile graphics guidelines.
 - **Richer tactile graphics**: active support for landscape braille paper, splitting a figure over two sheets and
   back-side dots (duplex).
 - **Charts**: a wizard that makes bar, line, scatter and pie charts from a table.
 - **Files**: tenzoo's basic formats are its own (`.tenzoo`, `.tenzooproj`) and files in its own tactile graphics
-  language (`.tzs`). It also reads and writes Edel's files and writes data to send
-  straight to the ESA721 (`.esa`) and SVG, PNG and PDF for checking.
+  language (`.tzs`). It also reads and writes Edel's files, and writes data to send straight to the ESA721 (`.esa`) and
+  SVG, PNG and PDF for checking.
 - **Printing on the ESA721**: in desktop Chrome or Edge, figures go straight to the ESA721 over Web Serial (menu
   ファイル → 「ESA721 に送る…」; [details](docs/tenzoo-web-serial.en.md)).
 - **Braille input**: kana, letters and digits become Japanese braille (number sign, foreign-letter sign, connector,
@@ -85,8 +85,8 @@ tenzoo is developed so that as much as possible can be done with a screen reader
 out, and drawing can be done from the keyboard.
 
 For serious drawing it also has its own tactile graphics language. It is implemented as a DSL in JavaScript, so
-syntax such as variable assignment, arrays, conditionals and loops, and JavaScript's rich library of functions can be
-used. This extensibility also means a security risk: do not run untrusted `.tzs` files. See the
+syntax such as variable assignment, arrays, conditionals and loops, and JavaScript's rich set of functions can be used.
+This extensibility also means a security risk: do not run untrusted `.tzs` files. See the
 [quick start](docs/tenzoo-script-quickstart.en.md), the [function reference](docs/tenzoo-script-reference.en.md) and the
 [specification](docs/tenzoo-script.en.md). Example scripts are in `examples/` and can also be opened from the app's
 script screen (J key).
@@ -122,9 +122,9 @@ none.
 
 ##### On the command line
 
-Files can also be converted in batches without a browser (Node.js 20 or later is required; run in the tenzoo repository folder). It
-converts between `.tzs`, `.tenzoo` and `.edl`, and writes `.esa` and `.svg`. Note that a `.tzs` converted from
-`.tenzoo` or `.edl` tends to be less readable and less reusable as a script.
+Files can also be converted in batches without a browser (Node.js 20 or later is required; run in the tenzoo repository
+folder). It converts between `.tzs`, `.tenzoo` and `.edl`, and writes `.esa` and `.svg`. Note that a `.tzs` converted
+from `.tenzoo` or `.edl` tends to be less readable and less reusable as a script.
 
 ```bash
 node bin/tenzoo.mjs examples/hello.tzs -o hello.tenzoo
