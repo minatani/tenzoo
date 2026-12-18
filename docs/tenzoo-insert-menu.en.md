@@ -108,7 +108,7 @@ On paper that is not braille paper, the area is the paper inset by 10 mm.
 
 ## Screen reader
 
-- After placing, the result is announced (for example "Placed the title 'ちず の れい' on line 2 from cell 13 (8
+- After placing, the result is announced (for example "Placed the title 'ちずの れい' on line 2 from cell 13 (7
   cells; 32 cells per line)").
 - "Reading-direction arrow" is a checkbox item (`menuitemcheckbox`) and reads whether the current page has one. On
   portrait paper it is dimmed, and pressing it says it works only on landscape paper.

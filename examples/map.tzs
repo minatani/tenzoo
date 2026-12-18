@@ -2,7 +2,7 @@
 // 道は「散在」のグループ、池は「領域」のグループ、公園の面は「表現」のグループとしてまとめる。
 
 paper('B5')
-title('こうえんの ちず')
+title('こーえんの ちず')
 
 // 自分の関数を作って、くり返し使える
 function road (points) {
@@ -35,9 +35,9 @@ function main () {
 
   // 文字（点字）は別のレイヤに。clear で、まわりの点を消して読みやすくする
   const labels = [
-    braille('こうえんの ちず', cellPos(3, 2)),
+    braille('こーえんの ちず', cellPos(3, 2)),
     braille('いけ', 76, 164, { clear: 2 }),
-    braille('こうえん', 80, 72, { clear: 2 }),
+    braille('こーえん', 80, 72, { clear: 2 }),
     braille('えき', 12, 191),
     marker('square', 14, 207)
   ]

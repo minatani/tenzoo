@@ -6,7 +6,7 @@
 //   dotsToMm(22)                      … 22 ドットを mm に（1 ドット 0.3454 mm）
 
 paper('B5')
-title('せんの ようと')
+title('せんの よーと')
 
 function getParameterDefinitions () {
   return [
@@ -32,7 +32,7 @@ function main (p) {
   const gap = dotsToMm(22)                // 文字と線の間：22 ドット（本の標準）
   const labelW = Math.max(...ROWS.map(r => brailleSize(r[1]).width))
   const x0 = a.x + labelW + gap           // 線を描き始める位置（点字の列をそろえる）
-  const out = [braille('せんの ようと', cellPos(3, 2))]
+  const out = [braille('せんの よーと', cellPos(3, 2))]
   for (const [i, [role, name]] of ROWS.entries()) {
     const y = top - i * rowH - rowH / 2   // この行の線の高さ（上から下へ並べる）
     const opts = { role, tighten: p.tighten }

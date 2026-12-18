@@ -691,7 +691,7 @@ cellPos(マス, 行)
 戻り値：`[x, y]`
 
 ```js
-draw(braille('だい 1', cellPos(3, 1)))
+draw(braille('だい1', cellPos(3, 1)))
 ```
 
 ## 記号・印
@@ -869,7 +869,7 @@ barChart(data, opts?)
 戻り値：グループ
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
 ```
 
 ### lineChart

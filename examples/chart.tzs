@@ -20,7 +20,7 @@ function main (p) {
   let chart
   if (p.kind === 'bar') {
     // 2 系列：凡例と、系列ごとに違う領域記号が付く
-    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })
+    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })
   } else if (p.kind === 'line') {
     chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })
   } else if (p.kind === 'scatter') {

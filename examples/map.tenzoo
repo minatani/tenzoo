@@ -2,10 +2,11 @@
  "format": "tenzoo",
  "version": 2,
  "meta": {
-  "title": "こうえんの ちず",
-  "created": "2026-12-07T15:53:45.860Z",
-  "modified": "2026-12-07T15:53:45.864Z",
-  "app": "tenzoo"
+  "title": "こーえんの ちず",
+  "created": "2026-12-18T04:26:29.079Z",
+  "modified": "2026-12-18T04:26:29.081Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.5"
  },
  "page": {
   "paper": "EB5",
@@ -267,7 +268,7 @@
      "type": "braille",
      "x": 10.362,
      "y": 13.089540749999998,
-     "text": "こうえんの ちず",
+     "text": "こーえんの ちず",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -301,7 +302,7 @@
      "type": "braille",
      "x": 80,
      "y": 182,
-     "text": "こうえん",
+     "text": "こーえん",
      "dot": "M",
      "style": {
       "stroke": true,
@@ -389,7 +390,7 @@
  ],
  "script": {
   "language": "tenzoo-script-2",
-  "source": "// 触地図の例：レイヤ・グループ・面・記号を使う。\n// 道は「散在」のグループ、池は「領域」のグループ、公園の面は「表現」のグループとしてまとめる。\n\npaper('B5')\ntitle('こうえんの ちず')\n\n// 自分の関数を作って、くり返し使える\nfunction road (points) {\n  return polyline(points, { dot: 'M', spacing: 2.2 })\n}\nfunction tree (x, y) {\n  return marker('triangle', x, y, { clear: 1.5 })\n}\n\nfunction main () {\n  const area = drawArea()        // 点を打てる範囲（B5 は幅 約165 mm、高さ 約229 mm。座標は用紙の左下から、y は上）\n  const right = area.w - 5\n\n  // 道（線）\n  const roads = [\n    road([[10, 199], [right, 199]]),\n    road([[45, 199], [45, 34]]),\n    road([[45, 119], [right, 119]]),\n    road([[120, 199], [120, 119]])\n  ]\n\n  // 池：輪郭は曲線、内側は波の面。輪郭の図形を、領域グループの範囲にする\n  const pondEdge = fill(curve([[65, 176], [100, 182], [106, 154], [84, 138], [60, 152]], { closed: true, dot: 'M' }), 'wave', { spacing: 5, dot: 'S' })\n  const pond = group('いけ', [pondEdge], { kind: 'region', area: pondEdge, auto: true })\n\n  // 公園：四角の中を粗い格子の面で塗り、木を並べる\n  const park = fill(rect(58, 46, 95, 60), 'grid', { spacing: 6, dot: 'S', inset: 3 })\n  const trees = []\n  for (let i = 0; i < 4; i++) trees.push(tree(72 + i * 22, 92))\n\n  // 文字（点字）は別のレイヤに。clear で、まわりの点を消して読みやすくする\n  const labels = [\n    braille('こうえんの ちず', cellPos(3, 2)),\n    braille('いけ', 76, 164, { clear: 2 }),\n    braille('こうえん', 80, 72, { clear: 2 }),\n    braille('えき', 12, 191),\n    marker('square', 14, 207)\n  ]\n\n  styleGroup('こまかい てんの めん', 'fill', { dot: 'S' })\n  return [\n    layer('ちず', [group('みち', roads), pond, park, trees]),\n    layer('もじ', labels)\n  ]\n}\n",
+  "source": "// 触地図の例：レイヤ・グループ・面・記号を使う。\n// 道は「散在」のグループ、池は「領域」のグループ、公園の面は「表現」のグループとしてまとめる。\n\npaper('B5')\ntitle('こーえんの ちず')\n\n// 自分の関数を作って、くり返し使える\nfunction road (points) {\n  return polyline(points, { dot: 'M', spacing: 2.2 })\n}\nfunction tree (x, y) {\n  return marker('triangle', x, y, { clear: 1.5 })\n}\n\nfunction main () {\n  const area = drawArea()        // 点を打てる範囲（B5 は幅 約165 mm、高さ 約229 mm。座標は用紙の左下から、y は上）\n  const right = area.w - 5\n\n  // 道（線）\n  const roads = [\n    road([[10, 199], [right, 199]]),\n    road([[45, 199], [45, 34]]),\n    road([[45, 119], [right, 119]]),\n    road([[120, 199], [120, 119]])\n  ]\n\n  // 池：輪郭は曲線、内側は波の面。輪郭の図形を、領域グループの範囲にする\n  const pondEdge = fill(curve([[65, 176], [100, 182], [106, 154], [84, 138], [60, 152]], { closed: true, dot: 'M' }), 'wave', { spacing: 5, dot: 'S' })\n  const pond = group('いけ', [pondEdge], { kind: 'region', area: pondEdge, auto: true })\n\n  // 公園：四角の中を粗い格子の面で塗り、木を並べる\n  const park = fill(rect(58, 46, 95, 60), 'grid', { spacing: 6, dot: 'S', inset: 3 })\n  const trees = []\n  for (let i = 0; i < 4; i++) trees.push(tree(72 + i * 22, 92))\n\n  // 文字（点字）は別のレイヤに。clear で、まわりの点を消して読みやすくする\n  const labels = [\n    braille('こーえんの ちず', cellPos(3, 2)),\n    braille('いけ', 76, 164, { clear: 2 }),\n    braille('こーえん', 80, 72, { clear: 2 }),\n    braille('えき', 12, 191),\n    marker('square', 14, 207)\n  ]\n\n  styleGroup('こまかい てんの めん', 'fill', { dot: 'S' })\n  return [\n    layer('ちず', [group('みち', roads), pond, park, trees]),\n    layer('もじ', labels)\n  ]\n}\n",
   "params": {}
  }
 }

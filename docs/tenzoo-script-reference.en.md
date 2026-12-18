@@ -711,7 +711,7 @@ cellPos(col, row)
 Returns: `[x, y]`
 
 ```js
-draw(braille('だい 1', cellPos(3, 1)))
+draw(braille('だい1', cellPos(3, 1)))
 ```
 
 ## Symbols and marks
@@ -893,7 +893,7 @@ barChart(data, opts?)
 Returns: a group
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん' }))
 ```
 
 ### lineChart

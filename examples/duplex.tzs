@@ -30,7 +30,7 @@ function main () {
   const legend = [
     braille('かわ（うらから うつ）', L + 30 + gap, top - 8 + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど
     marker('square', L + 15, top - 28, { dot: 'L' }), braille('えき', L + 30 + gap, top - 28 + 2.5),
-    marker('circle', L + 15, top - 40, { dot: 'L' }), braille('がっこう', L + 30 + gap, top - 40 + 2.5)
+    marker('circle', L + 15, top - 40, { dot: 'L' }), braille('がっこー', L + 30 + gap, top - 40 + 2.5)
   ]
   return [
     braille('かわの ある ちず', cellPos(1, 1)),

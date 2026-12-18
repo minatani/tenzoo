@@ -1432,7 +1432,7 @@ async function roleTableDialog () {
 
 // ---- グラフのウィザード（棒・折れ線・散布図・円）。作った図形はグループにまとめ、入力をグループに残す（あとで作り直せる）
 const CHART_SAMPLES = {
-  bar: '項目, ひとくみ, ふたくみ\nりんご, 12, 8\nみかん, 7, 10\nぶどう, 5, 6',
+  bar: '項目, ひとくみ, ふたくみ\nりんご, 12, 8\nみかん, 7, 10\nぶどー, 5, 6',
   line: '月, とーきょー\n1, 6\n2, 7\n3, 10\n4, 15\n5, 20\n6, 23',
   scatter: 'x, y\n120, 25\n125, 27\n130, 30\n135, 31\n140, 36',
   pie: '項目, 割合\nとほ, 45\nじてんしゃ, 30\nばす, 15\nでんしゃ, 10'
@@ -4868,7 +4868,7 @@ function loadDemo () {
     { id: newId(), type: 'rect', x: 141, y: 139, w: 8, h: 31, rot: 0, style: st({ fill: { ...defaultFill(), pattern: 'vlines', spacing: 2.4, inset: 1.2 } }) }
   )
   const L3 = { id: newId('L'), name: '点字', visible: true, locked: false, color: '#7e22ce', objects: [] }
-  L3.objects.push({ id: newId(), type: 'braille', x: 40, y: 190, text: 'いえ と き', dot: 'M', style: st() })
+  L3.objects.push({ id: newId(), type: 'braille', x: 40, y: 190, text: 'いえと き', dot: 'M', style: st() })
   doc.layers.push(L2, L3)
   loadDocument(doc)
   fitPage()

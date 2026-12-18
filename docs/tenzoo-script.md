@@ -568,7 +568,7 @@ draw(plot(x => 2 * sind(x), { origin: [80, 114], unit: [0.2, 10], from: -360, to
 軸と交わる所の軸の点を消します（周りの点を消す余白 1.7mm）。方眼の点は、グラフ線から 7 ドット、点字から 17 ドット以上離します。
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'] }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'] }))
 ```
 
 ```js
@@ -595,8 +595,8 @@ draw(r)
 ```js
 braille('えき', cellPos(3, 2))                       // 3 マス目・2 行目
 braille('いけ', 60, 174, { clear: 2 })                // 位置を mm で。まわり 2 mm の点を消す
-const w = brailleSize('こうえん').width
-braille('こうえん', drawArea().cx - w / 2, 54)       // 左右の中央に
+const w = brailleSize('こーえん').width
+braille('こーえん', drawArea().cx - w / 2, 54)       // 左右の中央に
 brailleRaw(['1', '12', '14'], 20, 34)               // ⠁⠃⠉
 ```
 

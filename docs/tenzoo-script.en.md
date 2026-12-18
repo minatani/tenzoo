@@ -615,7 +615,7 @@ graph line) clears the axis dots where it crosses them (a 1.7 mm clearing margin
 line and 17 dots from braille.
 
 ```js
-draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどう', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'] }))
+draw(barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'] }))
 ```
 
 ```js
@@ -644,8 +644,8 @@ legends: left out of the check of the distance between braille and lines).
 ```js
 braille('えき', cellPos(3, 2))                       // cell 3, line 2
 braille('いけ', 60, 174, { clear: 2 })                // position in mm; dots within 2 mm are removed
-const w = brailleSize('こうえん').width
-braille('こうえん', drawArea().cx - w / 2, 54)       // centred
+const w = brailleSize('こーえん').width
+braille('こーえん', drawArea().cx - w / 2, 54)       // centred
 brailleRaw(['1', '12', '14'], 20, 34)               // ⠁⠃⠉
 ```
 
