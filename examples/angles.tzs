@@ -1,0 +1,63 @@
+// 角の印と円グラフの例：直角マーク（rightAngle）・角度マーク（angleMark）・角度を並べた回転複写（rotateCopies）。
+//   rightAngle(角, 線の上の点, もう1本の線の上の点)  … 直角マーク。角から 20 ドットの所に、長さ 15 ドットの L 字（第2輪郭線）
+//   angleMark(角, 線の上の点, もう1本の線の上の点, { radius })  … 角度マーク（円弧）
+//   rotateCopies(['40%', '75%'], 図形, 中心, { clockwise: true })  … 12 時から時計回りに、累積の割合だけ回した複製
+// 点字は、線から 22 ドット（約 7.6mm。本の標準）離して置く。点図の検査（I キー）で、文字と線の間を確かめられる。
+
+paper('B5')
+title('かくと えんぐらふ')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'shares', type: 'text', initial: '40, 35, 25', caption: '円グラフの割合（%。コンマで区切る）' },
+    { name: 'angleMark', type: 'checkbox', checked: true, caption: '鋭い角に角度マークを付ける' }
+  ]
+}
+
+const GAP = dotsToMm(22) // 文字と線の間
+
+// 点字を、点 p から向き（度）の方へ置く。点字の点の外側の縁が、p から GAP 離れるように
+function labelAt (text, p, deg) {
+  const [[x0, y0], [x1, y1]] = measureBoundingBox(braille(text, 0, 0)) // 点字の点が実際にある範囲
+  const hw = (x1 - x0) / 2; const hh = (y1 - y0) / 2
+  const reach = hw * Math.abs(cosd(deg)) + hh * Math.abs(sind(deg)) // その向きでの、中心から縁まで
+  const q = polar(GAP + reach, deg, p)
+  return braille(text, q[0] - (x0 + hw), q[1] - (y0 + hh))
+}
+
+function triangle (p) {
+  // 直角三角形 ABC（B が直角）
+  const A = [35, 204]; const B = [35, 139]; const C = [125, 139]
+  const out = [polygon([A, B, C], { role: 'outline1' }), rightAngle(B, A, C)]
+  if (p.angleMark) out.push(angleMark(C, B, A, { radius: 28 }))
+  out.push(labelAt('あ', A, 90), labelAt('い', B, 225), labelAt('う', C, 0))
+  return out
+}
+
+function pie (p) {
+  const shares = p.shares.split(',').map(Number).filter(v => v > 0)
+  const total = shares.reduce((a, b) => a + b, 0)
+  assert(shares.length >= 2 && Math.abs(total - 100) < 0.01, '割合は 2 つ以上で、合わせて 100 にしてください')
+  const c = [80, 69]; const r = 32
+  // 区切り線：中心から 12 時の向きへ、円周の 5 ドット手前まで。累積の割合だけ時計回りに回して複製する
+  const first = line(c, [c[0], c[1] + r - dotsToMm(5)], { role: 'outline2' })
+  const cum = []
+  let sum = 0
+  for (const v of shares.slice(0, -1)) { sum += v; cum.push(sum + '%') }
+  const out = [circle(c, r, { role: 'outline1' }), first, rotateCopies(cum, first, c, { clockwise: true })]
+  // 項目の名前（あ・い・う…）を、扇形のまん中の向きの、円の外に置く
+  const names = ['あ', 'い', 'う', 'え', 'お', 'か']
+  let start = 0
+  shares.forEach((v, i) => {
+    const mid = (start + v / 2) * 3.6 // 12 時から時計回りの角度
+    start += v
+    const deg = 90 - mid // スクリプトの角度（右が 0、反時計回り）に直す
+    out.push(labelAt(names[i % names.length], polar(r, deg, c), deg))
+  })
+  print(`円グラフ：${shares.join('・')}%、区切りは 12 時から時計回りに ${cum.join('・')}`)
+  return out
+}
+
+function main (p) {
+  return [braille('かくと えんぐらふ', cellPos(3, 2)), triangle(p), pie(p)]
+}

@@ -1,0 +1,391 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "かくと えんぐらふ",
+  "created": "2026-12-07T15:53:45.817Z",
+  "modified": "2026-12-07T15:53:45.821Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 13.089540749999998,
+     "text": "かくと えんぐらふ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       35,
+       50
+      ],
+      [
+       35,
+       115
+      ],
+      [
+       125,
+       115
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s2"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       41.908,
+       113.273
+      ],
+      [
+       41.908,
+       108.092
+      ],
+      [
+       36.727,
+       108.092
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "mark": {
+      "type": "right",
+      "corner": [
+       35,
+       115
+      ],
+      "toward": [
+       [
+        35,
+        50
+       ],
+       [
+        125,
+        115
+       ]
+      ],
+      "gap": 5,
+      "length": 15
+     },
+     "id": "s3"
+    },
+    {
+     "type": "arc",
+     "points": [
+      [
+       115.4825871156925,
+       113.28216373608618
+      ],
+      [
+       116.27865416101368,
+       110.82025883614837
+      ],
+      [
+       115.79791741638252,
+       112.02446886013878
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "mark": {
+      "type": "angle",
+      "corner": [
+       125,
+       115
+      ],
+      "toward": [
+       [
+        35,
+        115
+       ],
+       [
+        35,
+        50
+       ]
+      ],
+      "gap": 5,
+      "radius": 28
+     },
+     "id": "s4"
+    },
+    {
+     "type": "braille",
+     "x": 35,
+     "y": 42.40119999999999,
+     "text": "あ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s5"
+    },
+    {
+     "type": "braille",
+     "x": 29.08183699111966,
+     "y": 119.82816300888032,
+     "text": "い",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s6"
+    },
+    {
+     "type": "braille",
+     "x": 132.5988,
+     "y": 115,
+     "text": "う",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s7"
+    },
+    {
+     "type": "ellipse",
+     "cx": 80,
+     "cy": 185,
+     "rx": 32,
+     "ry": 32,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s8"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       80,
+       185
+      ],
+      [
+       80,
+       154.727
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s9"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       80,
+       185
+      ],
+      [
+       97.79402294265005,
+       209.49137147071278
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s10"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       79.99999999999999,
+       185
+      ],
+      [
+       49.72699999999999,
+       185
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s11"
+    },
+    {
+     "type": "braille",
+     "x": 117.66069677746853,
+     "y": 172.76329784314532,
+     "text": "あ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s12"
+    },
+    {
+     "type": "braille",
+     "x": 61.58160673697929,
+     "y": 220.05813211252973,
+     "text": "い",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s13"
+    },
+    {
+     "type": "braille",
+     "x": 50.44691999315014,
+     "y": 156.48191999315014,
+     "text": "う",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s14"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 角の印と円グラフの例：直角マーク（rightAngle）・角度マーク（angleMark）・角度を並べた回転複写（rotateCopies）。\n//   rightAngle(角, 線の上の点, もう1本の線の上の点)  … 直角マーク。角から 20 ドットの所に、長さ 15 ドットの L 字（第2輪郭線）\n//   angleMark(角, 線の上の点, もう1本の線の上の点, { radius })  … 角度マーク（円弧）\n//   rotateCopies(['40%', '75%'], 図形, 中心, { clockwise: true })  … 12 時から時計回りに、累積の割合だけ回した複製\n// 点字は、線から 22 ドット（約 7.6mm。本の標準）離して置く。点図の検査（I キー）で、文字と線の間を確かめられる。\n\npaper('B5')\ntitle('かくと えんぐらふ')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'shares', type: 'text', initial: '40, 35, 25', caption: '円グラフの割合（%。コンマで区切る）' },\n    { name: 'angleMark', type: 'checkbox', checked: true, caption: '鋭い角に角度マークを付ける' }\n  ]\n}\n\nconst GAP = dotsToMm(22) // 文字と線の間\n\n// 点字を、点 p から向き（度）の方へ置く。点字の点の外側の縁が、p から GAP 離れるように\nfunction labelAt (text, p, deg) {\n  const [[x0, y0], [x1, y1]] = measureBoundingBox(braille(text, 0, 0)) // 点字の点が実際にある範囲\n  const hw = (x1 - x0) / 2; const hh = (y1 - y0) / 2\n  const reach = hw * Math.abs(cosd(deg)) + hh * Math.abs(sind(deg)) // その向きでの、中心から縁まで\n  const q = polar(GAP + reach, deg, p)\n  return braille(text, q[0] - (x0 + hw), q[1] - (y0 + hh))\n}\n\nfunction triangle (p) {\n  // 直角三角形 ABC（B が直角）\n  const A = [35, 204]; const B = [35, 139]; const C = [125, 139]\n  const out = [polygon([A, B, C], { role: 'outline1' }), rightAngle(B, A, C)]\n  if (p.angleMark) out.push(angleMark(C, B, A, { radius: 28 }))\n  out.push(labelAt('あ', A, 90), labelAt('い', B, 225), labelAt('う', C, 0))\n  return out\n}\n\nfunction pie (p) {\n  const shares = p.shares.split(',').map(Number).filter(v => v > 0)\n  const total = shares.reduce((a, b) => a + b, 0)\n  assert(shares.length >= 2 && Math.abs(total - 100) < 0.01, '割合は 2 つ以上で、合わせて 100 にしてください')\n  const c = [80, 69]; const r = 32\n  // 区切り線：中心から 12 時の向きへ、円周の 5 ドット手前まで。累積の割合だけ時計回りに回して複製する\n  const first = line(c, [c[0], c[1] + r - dotsToMm(5)], { role: 'outline2' })\n  const cum = []\n  let sum = 0\n  for (const v of shares.slice(0, -1)) { sum += v; cum.push(sum + '%') }\n  const out = [circle(c, r, { role: 'outline1' }), first, rotateCopies(cum, first, c, { clockwise: true })]\n  // 項目の名前（あ・い・う…）を、扇形のまん中の向きの、円の外に置く\n  const names = ['あ', 'い', 'う', 'え', 'お', 'か']\n  let start = 0\n  shares.forEach((v, i) => {\n    const mid = (start + v / 2) * 3.6 // 12 時から時計回りの角度\n    start += v\n    const deg = 90 - mid // スクリプトの角度（右が 0、反時計回り）に直す\n    out.push(labelAt(names[i % names.length], polar(r, deg, c), deg))\n  })\n  print(`円グラフ：${shares.join('・')}%、区切りは 12 時から時計回りに ${cum.join('・')}`)\n  return out\n}\n\nfunction main (p) {\n  return [braille('かくと えんぐらふ', cellPos(3, 2)), triangle(p), pie(p)]\n}\n",
+  "params": {
+   "shares": "40, 35, 25",
+   "angleMark": true
+  }
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "ちょっかく 3かくけい",
+  "created": "2026-12-17T17:42:14.696Z",
+  "modified": "2026-12-17T17:42:14.698Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.9"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 2.6850340000000017,
+     "text": "ちょっかく 3かくけい",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       32.723299999999995,
+       154.61738887500002
+      ],
+      [
+       132.7233,
+       154.61738887500002
+      ],
+      [
+       32.723299999999995,
+       74.61738887500002
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s2"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       34.45029999999999,
+       147.70938887500003
+      ],
+      [
+       39.631299999999996,
+       147.70938887500003
+      ],
+      [
+       39.631299999999996,
+       152.890388875
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "mark": {
+      "type": "right",
+      "corner": [
+       32.723299999999995,
+       154.61738887500002
+      ],
+      "toward": [
+       [
+        132.7233,
+        154.61738887500002
+       ],
+       [
+        32.723299999999995,
+        74.61738887500002
+       ]
+      ],
+      "gap": 5,
+      "length": 15
+     },
+     "id": "s3"
+    },
+    {
+     "type": "braille",
+     "x": 25.124499999999994,
+     "y": 154.61738887500002,
+     "text": "あ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s4"
+    },
+    {
+     "type": "braille",
+     "x": 140.3221,
+     "y": 153.527388875,
+     "text": "い",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s5"
+    },
+    {
+     "type": "braille",
+     "x": 31.688299999999995,
+     "y": 67.018588875,
+     "text": "う",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s6"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// クイックスタートの完成例：直角三角形の教材図（docs/tenzoo-script-quickstart.md の「6. 全部をまとめる」）。\n// (1) 描画環境を設定する → (2) パラメータを決める → (3) main で図形を作る → (4) 図形を return する、の順に書いてある。\n// 長さの単位は mm、原点は用紙の左下（x は右、y は上が正。ふつうのグラフと同じ向き）。\n\n// (1) 描画環境：用紙と題名（ファイルの上から順に実行される）\npaper('B5')\ntitle('ちょっかく 3かくけい')\n\n// (2) パラメータ：アプリでは入力欄になり、コマンドでは -p base=120 のように変えられる\nfunction getParameterDefinitions () {\n  return [\n    { name: 'base', type: 'float', initial: 100, min: 40, max: 140, caption: '底辺の長さ（mm）' },\n    { name: 'height', type: 'float', initial: 80, min: 40, max: 150, caption: '高さ（mm）' }\n  ]\n}\n\n// (3)(4) main：図形を作って、配列にして返す\nfunction main (p) {\n  const a = drawArea()            // 点を打てる範囲（mm）。中央は a.cx, a.cy\n  const gap = dotsToMm(22)        // 点字と線の間（『まねて覚える点図入門』の標準 22 ドット）\n\n  // 頂点：A が直角（左下）、B が右下、C が上\n  const A = [a.cx - p.base / 2, a.cy - p.height / 2]\n  const B = [A[0] + p.base, A[1]]\n  const C = [A[0], A[1] + p.height]\n\n  const triangle = polygon([A, B, C], { role: 'outline1' })   // 第1輪郭線（中点・6 ドット）\n  const mark = rightAngle(A, B, C)                             // A の直角マーク\n\n  // 頂点の名前：点字の点がある範囲を測って（(0, 0) に置いたときの bounds）、線から 22 ドット離して置く\n  const label = (text, place) => {\n    const b = bounds(braille(text, 0, 0))\n    if (place === 'left') return braille(text, A[0] - gap - b.maxX, A[1] - b.cy)\n    if (place === 'right') return braille(text, B[0] + gap - b.minX, B[1] - b.cy)\n    return braille(text, C[0] - b.cx, C[1] + gap - b.minY) // 上：点字の点の下の端を C の 22 ドット上に\n  }\n  const labels = [label('あ', 'left'), label('い', 'right'), label('う', 'top')]\n\n  print(`底辺 ${p.base} mm、高さ ${p.height} mm、斜辺 ${dist(B, C).toFixed(1)} mm`)\n\n  // 返したものが図になる（配列は入れ子にしてよい）\n  return [\n    braille('ちょっかく 3かくけい', cellPos(1, 1)),\n    triangle,\n    mark,\n    labels\n  ]\n}\n",
+  "params": {
+   "base": 100,
+   "height": 80
+  }
+ }
+}

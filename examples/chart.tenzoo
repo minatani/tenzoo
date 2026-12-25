@@ -1,0 +1,1383 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "ぐらふの れい",
+  "created": "2026-12-18T04:26:29.165Z",
+  "modified": "2026-12-18T04:26:29.167Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.9"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 13.089540749999998,
+     "text": "ぐらふの れい",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 23.4940475,
+     "text": "すきな くだもの",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "checkSpacing": false,
+     "id": "s2"
+    },
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 33.632847500000004,
+     "w": 10,
+     "h": 8,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "grid",
+       "spacing": 3.1086,
+       "pitch": 1.6,
+       "angle": 0,
+       "dot": "S",
+       "inset": 2.4177999999999997
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s3"
+    },
+    {
+     "type": "braille",
+     "x": 17.5988,
+     "y": 35.452847500000004,
+     "text": "ひとくみ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s4"
+    },
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 43.9928475,
+     "w": 10,
+     "h": 8,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hlines",
+       "spacing": 4.1448,
+       "pitch": 2.0724,
+       "angle": 0,
+       "dot": "S",
+       "inset": 2.4177999999999997
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s5"
+    },
+    {
+     "type": "braille",
+     "x": 17.5988,
+     "y": 45.812847500000004,
+     "text": "ふたくみ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s6"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       59.27439882352941,
+       189.64397774999998
+      ],
+      [
+       66.27179647058823,
+       189.64397774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s7"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       91.86999999999999,
+       189.64397774999998
+      ],
+      [
+       99.1234,
+       189.64397774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s8"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       124.75004823529409,
+       189.64397774999998
+      ],
+      [
+       131.7474458823529,
+       189.64397774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s9"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       157.73777999999996,
+       189.64397774999998
+      ],
+      [
+       161.98619999999997,
+       189.64397774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s10"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       59.27439882352941,
+       162.01197774999997
+      ],
+      [
+       66.27179647058823,
+       162.01197774999997
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s11"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       91.86999999999999,
+       162.01197774999997
+      ],
+      [
+       99.1234,
+       162.01197774999997
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s12"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       124.75004823529409,
+       162.01197774999997
+      ],
+      [
+       131.7474458823529,
+       162.01197774999997
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s13"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       145.40699999999998,
+       162.01197774999997
+      ],
+      [
+       161.98619999999997,
+       162.01197774999997
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s14"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       59.27439882352941,
+       134.37997775
+      ],
+      [
+       78.26733529411763,
+       134.37997775
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s15"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       91.86999999999999,
+       134.37997775
+      ],
+      [
+       131.7474458823529,
+       134.37997775
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s16"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       145.40699999999998,
+       134.37997775
+      ],
+      [
+       161.98619999999997,
+       134.37997775
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s17"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       46.967999999999996,
+       106.74797774999999
+      ],
+      [
+       78.26733529411763,
+       106.74797774999999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s18"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       91.86999999999999,
+       106.74797774999999
+      ],
+      [
+       161.98619999999997,
+       106.74797774999999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s19"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       34.5336,
+       79.11597774999998
+      ],
+      [
+       161.98619999999997,
+       79.11597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 3.454,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "aux",
+      "spacingDiagonal": 3.1086,
+      "spacingCurve": 3.1086
+     },
+     "id": "s20"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       30.734199999999998,
+       217.27597774999998
+      ],
+      [
+       30.734199999999998,
+       79.11597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s21"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       30.734199999999998,
+       217.27597774999998
+      ],
+      [
+       161.98619999999997,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline2",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816
+     },
+     "id": "s22"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       28.6618,
+       189.64397774999998,
+       "M"
+      ],
+      [
+       28.6618,
+       162.01197774999997,
+       "M"
+      ],
+      [
+       28.6618,
+       134.37997775,
+       "M"
+      ],
+      [
+       28.6618,
+       106.74797774999999,
+       "M"
+      ],
+      [
+       28.6618,
+       79.11597774999998,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s23"
+    },
+    {
+     "type": "braille",
+     "x": 27.109199999999998,
+     "y": 67.15717774999999,
+     "text": "にん",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s24"
+    },
+    {
+     "type": "braille",
+     "x": 15.54,
+     "y": 215.09597774999997,
+     "text": "0",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s25"
+    },
+    {
+     "type": "braille",
+     "x": 5.18,
+     "y": 187.46397774999997,
+     "text": "2.5",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s26"
+    },
+    {
+     "type": "braille",
+     "x": 15.54,
+     "y": 159.83197774999996,
+     "text": "5",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s27"
+    },
+    {
+     "type": "braille",
+     "x": 5.18,
+     "y": 132.19997775,
+     "text": "7.5",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s28"
+    },
+    {
+     "type": "braille",
+     "x": 10.36,
+     "y": 104.56797774999998,
+     "text": "10",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s29"
+    },
+    {
+     "type": "braille",
+     "x": 0,
+     "y": 76.93597774999998,
+     "text": "12.5",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s30"
+    },
+    {
+     "type": "braille",
+     "x": 38.335699999999996,
+     "y": 224.87477775,
+     "text": "りんご",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s31"
+    },
+    {
+     "type": "braille",
+     "x": 73.7387,
+     "y": 224.87477775,
+     "text": "みかん",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s32"
+    },
+    {
+     "type": "braille",
+     "x": 101.37169999999999,
+     "y": 224.87477775,
+     "text": "ぶどー",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s33"
+    },
+    {
+     "type": "braille",
+     "x": 141.95469999999997,
+     "y": 224.87477775,
+     "text": "もも",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s34"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       35.9152,
+       217.27597774999998
+      ],
+      [
+       35.9152,
+       84.64237775000001
+      ],
+      [
+       44.5502,
+       84.64237775000001
+      ],
+      [
+       44.5502,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s35"
+    },
+    {
+     "type": "rect",
+     "x": 38.333,
+     "y": 87.06017775000001,
+     "w": 3.7994000000000003,
+     "h": 127.79799999999997,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "grid",
+       "spacing": 3.1086,
+       "pitch": 1.6,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s36"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       48.0042,
+       217.27597774999998
+      ],
+      [
+       48.0042,
+       128.85357775
+      ],
+      [
+       56.639199999999995,
+       128.85357775
+      ],
+      [
+       56.639199999999995,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s37"
+    },
+    {
+     "type": "rect",
+     "x": 50.422,
+     "y": 131.27137775,
+     "w": 3.7994000000000003,
+     "h": 83.5868,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hlines",
+       "spacing": 4.1448,
+       "pitch": 2.0724,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s38"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       68.72819999999999,
+       217.27597774999998
+      ],
+      [
+       68.72819999999999,
+       139.90637775
+      ],
+      [
+       77.36319999999999,
+       139.90637775
+      ],
+      [
+       77.36319999999999,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s39"
+    },
+    {
+     "type": "rect",
+     "x": 71.14599999999999,
+     "y": 142.32417775,
+     "w": 3.7994000000000003,
+     "h": 72.53399999999999,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "grid",
+       "spacing": 3.1086,
+       "pitch": 1.6,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s40"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       80.81719999999999,
+       217.27597774999998
+      ],
+      [
+       80.81719999999999,
+       106.74797774999999
+      ],
+      [
+       89.45219999999999,
+       106.74797774999999
+      ],
+      [
+       89.45219999999999,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s41"
+    },
+    {
+     "type": "rect",
+     "x": 83.23499999999999,
+     "y": 109.16577774999999,
+     "w": 3.7994000000000003,
+     "h": 105.69239999999999,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hlines",
+       "spacing": 4.1448,
+       "pitch": 2.0724,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s42"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       101.54119999999999,
+       217.27597774999998
+      ],
+      [
+       101.54119999999999,
+       162.01197774999997
+      ],
+      [
+       110.1762,
+       162.01197774999997
+      ],
+      [
+       110.1762,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s43"
+    },
+    {
+     "type": "rect",
+     "x": 103.95899999999999,
+     "y": 164.42977774999997,
+     "w": 3.7994000000000003,
+     "h": 50.428399999999996,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "grid",
+       "spacing": 3.1086,
+       "pitch": 1.6,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s44"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       113.63019999999999,
+       217.27597774999998
+      ],
+      [
+       113.63019999999999,
+       150.95917774999998
+      ],
+      [
+       122.2652,
+       150.95917774999998
+      ],
+      [
+       122.2652,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s45"
+    },
+    {
+     "type": "rect",
+     "x": 116.04799999999999,
+     "y": 153.37697774999998,
+     "w": 3.7994000000000003,
+     "h": 61.48119999999999,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hlines",
+       "spacing": 4.1448,
+       "pitch": 2.0724,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s46"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       134.3542,
+       217.27597774999998
+      ],
+      [
+       134.3542,
+       117.80077774999998
+      ],
+      [
+       142.98919999999998,
+       117.80077774999998
+      ],
+      [
+       142.98919999999998,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s47"
+    },
+    {
+     "type": "rect",
+     "x": 136.772,
+     "y": 120.21857774999998,
+     "w": 3.7994000000000003,
+     "h": 94.6396,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "grid",
+       "spacing": 3.1086,
+       "pitch": 1.6,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s48"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       146.4432,
+       217.27597774999998
+      ],
+      [
+       146.4432,
+       184.11757774999998
+      ],
+      [
+       155.07819999999998,
+       184.11757774999998
+      ],
+      [
+       155.07819999999998,
+       217.27597774999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s49"
+    },
+    {
+     "type": "rect",
+     "x": 148.861,
+     "y": 186.53537774999998,
+     "w": 3.7994000000000003,
+     "h": 28.322799999999994,
+     "rot": 0,
+     "style": {
+      "stroke": false,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": {
+       "pattern": "hlines",
+       "spacing": 4.1448,
+       "pitch": 2.0724,
+       "angle": 0,
+       "dot": "S",
+       "inset": 0
+      },
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s50"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [
+  {
+   "id": "sg1",
+   "name": "すきな くだもの",
+   "kind": "set",
+   "members": [
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42",
+    "s43",
+    "s44",
+    "s45",
+    "s46",
+    "s47",
+    "s48",
+    "s49",
+    "s50"
+   ],
+   "chart": {
+    "type": "bar",
+    "box": {
+     "x": 0,
+     "y": 23.4940475,
+     "w": 165.4466,
+     "h": 205.74073025
+    },
+    "categories": [
+     "りんご",
+     "みかん",
+     "ぶどー",
+     "もも"
+    ],
+    "series": [
+     {
+      "name": "ひとくみ",
+      "values": [
+       12,
+       7,
+       5,
+       9
+      ]
+     },
+     {
+      "name": "ふたくみ",
+      "values": [
+       8,
+       10,
+       6,
+       3
+      ]
+     }
+    ],
+    "title": "すきな くだもの",
+    "yLabel": "にん",
+    "guide": "hlines",
+    "sig": "8emgvb:49"
+   }
+  }
+ ],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// グラフの例：棒グラフ・折れ線グラフ・散布図・円グラフ（barChart・lineChart・scatterChart・pieChart）。\n// 目盛りの幅（軸の点の間隔の倍数）、目盛り点（軸から 6 ドット）、数字の右ぞろえ、点字と線の間（22 ドット前後）、\n// 円グラフの区切り（12 時から時計回り）は、関数が『まねて覚える点図入門』の決まりで決める。\n// 方眼・補助線（guide）は、グラフの種類ごとのおすすめが既定。散布図に格子点方眼（'grid'）を選ぶと、\n// データの点と見分けられなくなるので「注意」が出る（パラメータで試せる）。\n\npaper('B5')\ntitle('ぐらふの れい')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'kind', type: 'choice', values: ['bar', 'line', 'scatter', 'pie', 'function'], captions: ['棒グラフ', '折れ線グラフ', '散布図', '円グラフ', '関数のグラフ'], initial: 'bar', caption: 'グラフの種類' },\n    { name: 'guide', type: 'choice', values: ['auto', 'none', 'grid', 'hlines', 'vlines', 'both', 'back'], captions: ['おすすめ（種類ごと）', 'なし', '格子点方眼', '横の補助線', '縦の補助線', '縦と横の補助線', '凹線方眼（裏）'], initial: 'auto', caption: '方眼・補助線' }\n  ]\n}\n\nfunction main (p) {\n  if (p.guide === 'back') duplex() // 凹線方眼は裏から打つので、裏点使用モード（ESA721 では紙を裏返して裏も打つ）\n  const opts = p.guide === 'auto' ? {} : { guide: p.guide }\n  let chart\n  if (p.kind === 'bar') {\n    // 2 系列：凡例と、系列ごとに違う領域記号が付く\n    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })\n  } else if (p.kind === 'line') {\n    chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })\n  } else if (p.kind === 'scatter') {\n    // 目盛りは、データの少し手前（120・20 など）から始まる\n    chart = scatterChart([[120, 25], [125, 27], [130, 30], [135, 31], [140, 36], [128, 26]], { title: 'しんちょーと たいじゅー', ticks: 4, ...opts })\n  } else if (p.kind === 'function') {\n    // 関数のグラフ（本の第4章）：「x」「y」「O」は線から 22 ドット。目盛りの数字は両端だけ\n    chart = functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yMin: -4, yMax: 4, ...opts })\n  } else {\n    chart = pieChart({ とほ: 35, じてんしゃ: 25, ばす: 20, でんしゃ: 20 }, { title: 'つーがくの しかた', ...opts }) // 狭い扇形（約 55° 未満）は、中心の近くで区切り線の点が近くなる\n  }\n  print(`点 ${measureDots(chart).count} 個`)\n  return [braille('ぐらふの れい', cellPos(3, 2)), chart]\n}\n",
+  "params": {
+   "kind": "bar",
+   "guide": "auto"
+  }
+ }
+}

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ja" data-design="fancy">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' blob: 'unsafe-eval'; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>tenzoo 点図エディタ</title>
+<meta name="description" content="ブラウザで動く点図（触図）エディタ。エーデル形式（.edl）の読み書き、レイヤ、ベクトル図形、多彩な面表現。">
+<meta name="theme-color" content="#7c3aed">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-select" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z" fill="currentColor"/></symbol>
+    <symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="currentColor"/></symbol>
+    <symbol id="i-line" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="5" cy="19" r="1.6"/><circle cx="9.7" cy="14.3" r="1.6"/><circle cx="14.3" cy="9.7" r="1.6"/><circle cx="19" cy="5" r="1.6"/></g></symbol>
+    <symbol id="i-polyline" viewBox="0 0 24 24"><path d="M3 18l6-10 6 7 6-11" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-curve" viewBox="0 0 24 24"><path d="M3 18C7 2 13 22 21 6" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-arc" viewBox="0 0 24 24"><path d="M4 18A9 9 0 0 1 20 18" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-freehand" viewBox="0 0 24 24"><path d="M3 15c3-6 5 4 8-2s4-6 6-2 2 4 4 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-rect" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-ellipse" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="8" ry="6" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-fill" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="currentColor"><circle cx="8" cy="9.5" r="1"/><circle cx="12" cy="9.5" r="1"/><circle cx="16" cy="9.5" r="1"/><circle cx="8" cy="14.5" r="1"/><circle cx="12" cy="14.5" r="1"/><circle cx="16" cy="14.5" r="1"/></g></symbol>
+    <symbol id="i-lasso" viewBox="0 0 24 24"><path d="M6 17c-4-3-2-11 6-11s9 6 5 9-8 2-9 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2 2"/><g fill="currentColor"><circle cx="10" cy="10" r="1"/><circle cx="14" cy="10" r="1"/><circle cx="12" cy="13" r="1"/></g></symbol>
+    <symbol id="i-bucket" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7-7 7z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M19 14c1.5 2 1.5 3.5 0 4.5s-2.5-1-1.5-2.5z" fill="currentColor"/><g fill="currentColor"><circle cx="12" cy="9" r="1"/><circle cx="9.5" cy="11.5" r="1"/><circle cx="14.5" cy="11.5" r="1"/><circle cx="12" cy="14" r="1"/></g></symbol>
+    <symbol id="i-braille" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="8" cy="6" r="2"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></g><g fill="none" stroke="currentColor"><circle cx="16" cy="12" r="1.6"/><circle cx="8" cy="18" r="1.6"/></g></symbol>
+    <symbol id="i-marker" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="4" r="2"/><circle cx="20" cy="10" r="2"/><circle cx="17" cy="19" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="4" cy="10" r="2"/></g></symbol>
+    <symbol id="i-polygon" viewBox="0 0 24 24"><path d="M12 3l8 5.5v7L12 21l-8-5.5v-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 3" stroke-linecap="round"/></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 12h18M9 5v14M15 5v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="1 2.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M4 16l9-9 6 6-6 6H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 11l5 5" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-pan" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M12 2l-3 3M12 2l3 3M12 22l-3-3M12 22l3-3M2 12l3-3M2 12l3 3M22 12l-3-3M22 12l-3 3" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5M4 12h11a5 5 0 010 10h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -3)"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><use href="#i-undo" transform="matrix(-1 0 0 1 24 0)"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8" opacity=".4"/><path d="M4 4l16 16" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1.5" fill="currentColor"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-unlock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 017.5-2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 4v16" stroke="currentColor" stroke-width="1.8"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#canvas">用紙（描画領域）へ移動</a>
+<a class="skip-link" href="#panel">設定パネルへ移動</a>
+<div id="sr-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<div id="app">
+  <header class="topbar">
+    <button class="icon-btn" id="btn-menu" aria-label="メニュー" aria-haspopup="true" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+    <h1 class="brand"><span class="logo" aria-hidden="true">⠞</span>tenzoo</h1>
+    <span class="doc-title" id="doc-title" title="名前（ファイル名の元。クリックで変更）" role="button" tabindex="0">無題</span>
+    <span class="doc-file" id="doc-file" aria-live="off"></span>
+    <div class="spacer"></div>
+    <div class="group">
+      <button class="icon-btn" id="btn-undo" aria-label="元に戻す (Ctrl+Z)" title="元に戻す (Ctrl+Z)"><svg><use href="#i-undo"/></svg></button>
+      <button class="icon-btn" id="btn-redo" aria-label="やり直す (Ctrl+Y)" title="やり直す (Ctrl+Y)"><svg><use href="#i-redo"/></svg></button>
+    </div>
+    <div class="group zoom-group">
+      <button class="icon-btn txt" id="btn-zoom-out" aria-label="縮小" title="縮小 (-)">−</button>
+      <button class="txt-btn" id="btn-zoom-fit" title="用紙全体を表示 (0)">100%</button>
+      <button class="icon-btn txt" id="btn-zoom-in" aria-label="拡大" title="拡大 (+)">＋</button>
+    </div>
+    <select id="sel-display" class="compact" title="表示のしかた" aria-label="表示のしかた">
+      <option value="dots">点で表示</option>
+      <option value="both">点＋図形の線</option>
+      <option value="vector">図形の線だけ</option>
+      <option value="tactile">触る面のイメージ</option>
+    </select>
+    <button class="primary-btn" id="btn-export">書き出し</button>
+    <button class="icon-btn" id="btn-panel" aria-label="パネルの表示切替" title="パネル"><svg><use href="#i-panel"/></svg></button>
+  </header>
+
+  <nav class="menu" id="menu" role="menu" aria-label="メニュー" hidden>
+    <div role="group" aria-labelledby="mh-file">
+    <div class="menu-head" id="mh-file" role="presentation">ファイル</div>
+    <button role="menuitem" tabindex="-1" data-cmd="new">新規作成…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="open">開く… <kbd>Ctrl+O</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="library">図の一覧（このブラウザに保管した図）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="recent" id="mi-recent">最近使ったファイル…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="save">上書き保存 <kbd>Ctrl+S</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="save-as">名前を付けて保存…（.tenzooproj / .tenzoo） <kbd>Ctrl+Shift+S</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="save-copy">コピーを保存…（今のファイルはそのまま）</button>
+    <button role="menuitem" tabindex="-1" data-cmd="revert">保存した状態に戻す…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="export">書き出し…（.tenzoo / .edl / .esa / PDF / SVG / PNG など） <kbd>Ctrl+E</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="export-again">前回と同じ設定でもう一度書き出す</button>
+    <button role="menuitem" tabindex="-1" data-cmd="save-edl">エーデル形式（.edl）ですぐ書き出す</button>
+    <button role="menuitem" tabindex="-1" data-cmd="send-esa721">ESA721 に送る…（ウェブシリアル・ネットワーク）</button>
+    <button role="menuitem" tabindex="-1" data-cmd="page-setup">用紙の設定…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="print">印刷（実寸）… <kbd>Ctrl+P</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="file-info">ファイルの情報…</button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-import">
+    <div class="menu-head" id="mh-import" role="presentation">取り込む（今の図に加える）</div>
+    <button role="menuitem" tabindex="-1" data-cmd="import-tenzoo">tenzoo の図（.tenzoo / .tenzooproj）をレイヤとして…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-library">図の一覧（このブラウザ）の図をレイヤとして…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-example">見本の図をレイヤとして…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-edel">エーデルのデータ（.edl / .ezi / .sebk）をレイヤとして…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-script">スクリプト（.tzs）の図を加える…</button>
+    </div>
+    <div role="group" aria-label="点字・表・地図">
+    <button role="menuitem" tabindex="-1" data-cmd="import-braille-file">点字の文のファイル（.txt / .bes / .brf）を点字として…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-braille-text">文を入れて点字として…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-csv">表のデータ（.csv）からグラフを作る…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-geojson">地図のデータ（.geojson）を図形として…</button>
+    </div>
+    <div role="group" aria-label="画像・SVG・下絵">
+    <button role="menuitem" tabindex="-1" data-cmd="import-svg">SVG を図形として…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-image">下絵の画像（なぞるための画像）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-image-dots">画像を取り込んで、自動で点図にする…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-text-underlay">文字を下絵にする…</button>
+    </div>
+    <div role="group" aria-label="記号と部品">
+    <button role="menuitem" tabindex="-1" data-cmd="import-tzk">エーデルの点図記号（.tzk）を記号のパレットに…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="import-parts">部品のファイル（tenzoo-parts.json）を読み込む…</button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-editmenu">
+    <div class="menu-head" id="mh-editmenu" role="presentation">編集</div>
+    <button role="menuitem" tabindex="-1" data-cmd="undo">元に戻す <kbd>Ctrl+Z</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="redo">やり直す <kbd>Ctrl+Y</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="cut">切り取り <kbd>Ctrl+X</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="copy">コピー <kbd>Ctrl+C</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="paste">貼り付け <kbd>Ctrl+V</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="paste-in-place">同じ位置に貼り付け <kbd>Ctrl+Shift+V</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="duplicate">複製 <kbd>Ctrl+D</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="delete">削除 <kbd>Delete</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="select-all">すべて選択（作業中のレイヤ） <kbd>Ctrl+A</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="select-none">選択を解除 <kbd>Esc</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="select-inverse">選択を反転 <kbd>Ctrl+I</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="order-front">いちばん手前へ <kbd>Ctrl+Shift+]</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="order-forward">1 つ手前へ <kbd>Ctrl+]</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="order-backward">1 つ奥へ <kbd>Ctrl+[</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="order-back">いちばん奥へ <kbd>Ctrl+Shift+[</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="flip-h">左右反転</button>
+    <button role="menuitem" tabindex="-1" data-cmd="flip-v">上下反転</button>
+    <button role="menuitem" tabindex="-1" data-cmd="rotate-r">右に 90° 回転</button>
+    <button role="menuitem" tabindex="-1" data-cmd="rotate-l">左に 90° 回転</button>
+    <button role="menuitem" tabindex="-1" data-cmd="align">そろえる・等間隔に並べる…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="group">グループにする… <kbd>Ctrl+G</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="ungroup">グループを解除 <kbd>Ctrl+Shift+G</kbd></button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-view">
+    <div class="menu-head" id="mh-view" role="presentation">表示</div>
+    <button role="menuitem" tabindex="-1" data-cmd="zoom-in">拡大 <kbd>+</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="zoom-out">縮小 <kbd>-</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-fit-page">用紙全体を表示 <kbd>0</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-actual">実寸（100%）で表示 <kbd>1</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-fit-selection">選んだ図形に合わせて表示 <kbd>2</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-fit-drawing">描いた図全体に合わせて表示 <kbd>3</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-zoom">倍率を指定…</button>
+    </div>
+    <div role="group" aria-label="表示のしかた（D で切り替え）">
+    <button role="menuitemradio" tabindex="-1" data-cmd="display-dots" aria-checked="true">点で表示</button>
+    <button role="menuitemradio" tabindex="-1" data-cmd="display-both" aria-checked="false">点＋図形の線</button>
+    <button role="menuitemradio" tabindex="-1" data-cmd="display-vector" aria-checked="false">図形の線だけ</button>
+    <button role="menuitemradio" tabindex="-1" data-cmd="display-tactile" aria-checked="false">触る面のイメージ</button>
+    </div>
+    <div role="group" aria-label="画面に重ねて出すもの">
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-ruler" aria-checked="false">定規（mm）</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-grid" aria-checked="false">方眼 <kbd>Ctrl+'</kbd></button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-center" aria-checked="false">中心線</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-cells" aria-checked="false">点字のマス目と番号</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-reading" aria-checked="false">点字の読み（墨字）</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-aux" aria-checked="true">補点</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-underlay" aria-checked="false">下絵 <kbd>U</kbd></button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-print-area" aria-checked="true">点を打てる範囲（ESA721）</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-guides" aria-checked="true">ガイド <kbd>Ctrl+;</kbd></button>
+    </div>
+    <div role="group" aria-label="ガイドと吸着">
+    <button role="menuitem" tabindex="-1" data-cmd="guides-dialog">ガイドを置く・直す…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="guides-clear">ガイドをすべて消す</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="lock-guides" aria-checked="false">ガイドをロック</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="snap-guides" aria-checked="true">ガイドに吸着</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="snap-grid" aria-checked="false">方眼に吸着</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="snap-dots" aria-checked="false">すでにある点に吸着</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="snap-cells" aria-checked="false">点字をマス目に合わせる</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="snap-length" aria-checked="false">長さを 1 ドットごとにそろえる</button>
+    </div>
+    <div role="group" aria-label="ページと画面">
+    <button role="menuitem" tabindex="-1" data-cmd="page-prev">前のページ <kbd>PageUp</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="page-next">次のページ <kbd>PageDown</kbd></button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-panel" aria-checked="true">設定パネル</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="view-fullscreen" aria-checked="false" id="mi-fullscreen">全画面</button>
+    </div>
+    <div role="group" aria-label="配色">
+    <button role="menuitemradio" tabindex="-1" data-cmd="theme-auto" aria-checked="true">配色：端末の設定に合わせる</button>
+    <button role="menuitemradio" tabindex="-1" data-cmd="theme-light" aria-checked="false">配色：ライト</button>
+    <button role="menuitemradio" tabindex="-1" data-cmd="theme-dark" aria-checked="false">配色：ダーク</button>
+    <button role="menuitem" tabindex="-1" data-cmd="view-design">画面のデザイン…</button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-insert">
+    <div class="menu-head" id="mh-insert" role="presentation">挿入</div>
+    <button role="menuitem" tabindex="-1" data-cmd="add-numeric">数値を指定して図形を追加… <kbd>N</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-braille">点字…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-marker">記号…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-table">枠線（表・方眼）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-parts">部品…</button>
+    </div>
+    <div role="group" aria-label="グラフ・図">
+    <button role="menuitem" tabindex="-1" data-cmd="graph">関数のグラフを追加…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="chart">グラフを作る（棒・折れ線・散布図・円）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-numberline">数直線…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="script">スクリプト（プログラムで描く）… <kbd>J</kbd></button>
+    </div>
+    <div role="group" aria-label="図の説明">
+    <button role="menuitem" tabindex="-1" data-cmd="insert-title">題（点字）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-page-number">ページ番号（点字）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-legend">凡例…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="insert-north">方位記号（北の矢印）…</button>
+    <button role="menuitemcheckbox" tabindex="-1" data-cmd="insert-reading-arrow" aria-checked="false">読む向きの矢印（横置き）</button>
+    </div>
+    <div role="group" aria-label="割り付けの目印（印刷しない）">
+    <button role="menuitem" tabindex="-1" data-cmd="aux-grid">補点の方眼を置く…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="aux-lines">割り付け線（補点）を置く…</button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-edit">
+    <div class="menu-head" id="mh-edit" role="presentation">図</div>
+    <button role="menuitem" tabindex="-1" data-cmd="figure-info">図の情報（題名・作者・説明・数）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="summary">図の概要を読み上げる <kbd>Q</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="check">点図の検査 <kbd>I</kbd></button>
+    </div>
+    <div role="group" aria-label="図全体（今のページ）">
+    <button role="menuitem" tabindex="-1" data-cmd="figure-center">図全体を中央に寄せる…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="figure-scale">図全体の大きさを変える…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="figure-outside">点を打てる範囲からはみ出した図形を選ぶ</button>
+    <button role="menuitem" tabindex="-1" data-cmd="split">2 枚に分ける（分図）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="figure-tidy">図を整理する（空のレイヤ・グループを消す）</button>
+    </div>
+    <div role="group" aria-label="選んだ図形">
+    <button role="menuitem" tabindex="-1" data-cmd="sel-scale">拡大・縮小…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="sel-rotate-copy">回転して複製…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="sel-mirror-x">左右対称に複製</button>
+    <button role="menuitem" tabindex="-1" data-cmd="sel-mirror-y">上下対称に複製</button>
+    <button role="menuitem" tabindex="-1" data-cmd="sel-point">点対称に複製</button>
+    <button role="menuitem" tabindex="-1" data-cmd="sel-round">角を丸める…</button>
+    </div>
+    <div role="group" aria-label="線の用途・比べる・履歴">
+    <button role="menuitem" tabindex="-1" data-cmd="role-table">線の用途の表…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="compare">別の図と比べる（違う点に印）…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="clear-marks">画面の印を消す</button>
+    <button role="menuitem" tabindex="-1" data-cmd="aux-clear">補点をすべて消す</button>
+    <button role="menuitem" tabindex="-1" data-cmd="history">変更履歴…</button>
+    </div>
+    <hr role="separator">
+    <div role="group" aria-labelledby="mh-help">
+    <div class="menu-head" id="mh-help" role="presentation">ヘルプ</div>
+    <button role="menuitem" tabindex="-1" data-cmd="command-search">コマンドを探す… <kbd>F1</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="help">使い方</button>
+    <button role="menuitem" tabindex="-1" data-cmd="shortcuts">キーボードショートカット一覧… <kbd>?</kbd></button>
+    <button role="menuitem" tabindex="-1" data-cmd="manuals">説明書（文書の一覧）…</button>
+    </div>
+    <div role="group" aria-label="学ぶ">
+    <button role="menuitem" tabindex="-1" data-cmd="guide">点図の約束（ガイド）</button>
+    <button role="menuitem" tabindex="-1" data-cmd="practice">まねて描く練習…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="examples">見本の図を開く…</button>
+    </div>
+    <div role="group" aria-label="この tenzoo について">
+    <button role="menuitem" tabindex="-1" data-cmd="changes">この版の変更点…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="check-update">新しい版を確かめる</button>
+    <button role="menuitem" tabindex="-1" data-cmd="storage-info">このブラウザに保存しているデータ…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="report-info">不具合・要望を伝えるための情報…</button>
+    <button role="menuitem" tabindex="-1" data-cmd="about">tenzoo について</button>
+    </div>
+  </nav>
+
+  <main class="workspace" aria-label="作業領域">
+    <div class="toolbar" id="toolbar" role="toolbar" aria-label="道具">
+      <button data-tool="select" title="選択・移動 (V)" aria-label="選択"><svg><use href="#i-select"/></svg><span>選択</span></button>
+      <button data-tool="pan" title="手のひら（表示の移動） (H / Space)" aria-label="表示の移動"><svg><use href="#i-pan"/></svg><span>移動</span></button>
+      <button data-tool="dot" title="点を打つ (P)" aria-label="点"><svg><use href="#i-dot"/></svg><span>点</span></button>
+      <button data-tool="line" title="直線 (L)" aria-label="直線"><svg><use href="#i-line"/></svg><span>直線</span></button>
+      <button data-tool="polyline" title="折れ線・多角形 (Y)" aria-label="折れ線"><svg><use href="#i-polyline"/></svg><span>折れ線</span></button>
+      <button data-tool="curve" title="曲線 (C)" aria-label="曲線"><svg><use href="#i-curve"/></svg><span>曲線</span></button>
+      <button data-tool="arc" title="円弧 (A)" aria-label="円弧"><svg><use href="#i-arc"/></svg><span>円弧</span></button>
+      <button data-tool="freehand" title="フリーハンド (F)" aria-label="フリーハンド"><svg><use href="#i-freehand"/></svg><span>手描き</span></button>
+      <button data-tool="rect" title="四角形 (R)" aria-label="四角形"><svg><use href="#i-rect"/></svg><span>四角</span></button>
+      <button data-tool="ellipse" title="円・楕円 (E)" aria-label="円"><svg><use href="#i-ellipse"/></svg><span>円</span></button>
+      <span class="tb-sep"></span>
+      <button data-tool="fillrect" title="範囲を塗る：四角 (Shift+R)" aria-label="四角の範囲を塗る"><svg><use href="#i-fill"/></svg><span>面□</span></button>
+      <button data-tool="fillellipse" title="範囲を塗る：楕円 (Shift+E)" aria-label="楕円の範囲を塗る"><svg><use href="#i-fill"/></svg><span>面○</span></button>
+      <button data-tool="filllasso" title="範囲を塗る：投げ縄 (Shift+F)" aria-label="投げ縄の範囲を塗る"><svg><use href="#i-lasso"/></svg><span>投げ縄</span></button>
+      <button data-tool="fillpoly" title="範囲を塗る：多角形 (Shift+Y)" aria-label="多角形の範囲を塗る"><svg><use href="#i-lasso"/></svg><span>面◇</span></button>
+      <button data-tool="bucket" title="囲まれた所を塗る (G)" aria-label="囲まれた所を塗る"><svg><use href="#i-bucket"/></svg><span>塗り</span></button>
+      <span class="tb-sep"></span>
+      <button data-tool="braille" title="点字 (B)" aria-label="点字"><svg><use href="#i-braille"/></svg><span>点字</span></button>
+      <button data-tool="marker" title="記号 (K)" aria-label="記号"><svg><use href="#i-marker"/></svg><span>記号</span></button>
+      <button data-tool="polygon" title="正多角形 (O)" aria-label="正多角形"><svg><use href="#i-polygon"/></svg><span>多角形</span></button>
+      <button data-tool="table" title="枠線（表・方眼） (T)" aria-label="枠線（表・方眼）"><svg><use href="#i-table"/></svg><span>表</span></button>
+      <button data-tool="eraser" title="消しゴム (X)" aria-label="消しゴム"><svg><use href="#i-eraser"/></svg><span>消す</span></button>
+    </div>
+
+    <div class="canvas-wrap" id="canvas-wrap">
+      <canvas id="canvas" tabindex="0" role="application" aria-roledescription="点図の用紙" aria-label="点図の用紙" aria-describedby="canvas-help"></canvas>
+      <p id="canvas-help" class="sr-only">矢印キーでカーソルを1ミリ動かします（Shift で5ミリ、Ctrl で10ミリ）。Enter かスペースで、選んでいる道具をカーソルの位置で使います。折れ線は Shift+Enter で終了、Ctrl+Enter で閉じて終了。Backspace で1つ取り消し、Escape で中止。W で現在位置、Q で図の概要、N で数値を指定して図形を追加。描いた図形は設定パネルの「一覧」で確認・選択できます。</p>
+      <div class="hint" id="hint" aria-hidden="true"></div>
+      <button type="button" class="marks-chip" id="marks-chip" hidden>画面の印を消す（Esc）</button>
+      <div class="status" id="status" aria-hidden="true"></div>
+    </div>
+
+    <aside class="panel" id="panel" aria-label="設定パネル" tabindex="-1">
+      <div class="tabs" role="tablist" aria-label="設定">
+        <button role="tab" id="tabbtn-style" aria-controls="tab-style" data-tab="style" aria-selected="true">図形</button>
+        <button role="tab" id="tabbtn-layers" aria-controls="tab-layers" data-tab="layers" aria-selected="false" tabindex="-1">レイヤ</button>
+        <button role="tab" id="tabbtn-list" aria-controls="tab-list" data-tab="list" aria-selected="false" tabindex="-1">一覧</button>
+        <button role="tab" id="tabbtn-parts" aria-controls="tab-parts" data-tab="parts" aria-selected="false" tabindex="-1">部品</button>
+        <button role="tab" id="tabbtn-underlay" aria-controls="tab-underlay" data-tab="underlay" aria-selected="false" tabindex="-1">下絵</button>
+        <button role="tab" id="tabbtn-page" aria-controls="tab-page" data-tab="page" aria-selected="false" tabindex="-1">出力</button>
+      </div>
+      <div class="tab-body" id="tab-style" role="tabpanel" aria-labelledby="tabbtn-style" tabindex="0"></div>
+      <div class="tab-body" id="tab-list" role="tabpanel" aria-labelledby="tabbtn-list" tabindex="0" hidden></div>
+      <div class="tab-body" id="tab-parts" role="tabpanel" aria-labelledby="tabbtn-parts" tabindex="0" hidden></div>
+      <div class="tab-body" id="tab-layers" role="tabpanel" aria-labelledby="tabbtn-layers" tabindex="0" hidden></div>
+      <div class="tab-body" id="tab-underlay" role="tabpanel" aria-labelledby="tabbtn-underlay" tabindex="0" hidden></div>
+      <div class="tab-body" id="tab-page" role="tabpanel" aria-labelledby="tabbtn-page" tabindex="0" hidden></div>
+    </aside>
+  </main>
+</div>
+
+<dialog id="dlg" aria-modal="true" aria-labelledby="dlg-title">
+  <form method="dialog" id="dlg-form" novalidate><!-- 数の欄は numRow が範囲に収めるので、ブラウザの検証（刻みの合わない値で閉じられない）はしない -->
+    <h2 id="dlg-title"></h2>
+    <div id="dlg-body"></div>
+    <div class="dlg-actions" id="dlg-actions"></div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" aria-hidden="true"></div>
+<input type="file" id="file-input" hidden aria-hidden="true">
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+// タートルグラフィックス（turtle）の例：「かめ」を進めたり曲げたりして線を描く。
+// 自分で作った関数を、自分の中から呼ぶ（再帰）と、くり返しの形が短く書ける。
+//   forward・back … 進む・下がる     left・right … 左・右に曲がる（度）
+//   penUp・penDown … ペンを上げる・下ろす（上げている間は線を引かない）
+//   shapes() … それまでに描いた線を、図形にして返す
+// 描いた図は、measureCenter・measureDimensions で測り、translate・scale で用紙の空いている所の中央に置く
+// （大きすぎるときは縮める）。かめの出発点を細かく計算しなくてよい。
+
+paper('B5')
+title('かめの おえかき')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'figure', type: 'choice', values: ['snowflake', 'tree', 'spiral', 'star'], captions: ['雪の結晶（コッホ曲線）', '木（枝分かれ）', 'うずまき', '星（一筆書き）'], initial: 'snowflake', caption: '描くもの' },
+    { name: 'depth', type: 'int', initial: 3, min: 0, max: 4, caption: 'くり返しの深さ（雪の結晶・木）' },
+    { name: 'size', type: 'float', initial: 120, min: 40, max: 150, step: 5, caption: '大きさ（mm）' }
+  ]
+}
+
+// コッホ曲線：線を 3 つに分け、まん中に三角の山を立てる。それを depth 回くり返す
+function koch (t, length, depth) {
+  if (depth === 0) { t.forward(length); return }
+  const l = length / 3
+  koch(t, l, depth - 1); t.left(60)
+  koch(t, l, depth - 1); t.right(120)
+  koch(t, l, depth - 1); t.left(60)
+  koch(t, l, depth - 1)
+}
+
+// 木：幹を描き、先で左右に枝分かれする。枝は少し短く。描いたら、ペンを上げて根元に戻る
+function tree (t, length, depth) {
+  t.forward(length)
+  if (depth > 0) {
+    t.left(30); tree(t, length * 0.68, depth - 1)
+    t.right(60); tree(t, length * 0.68, depth - 1)
+    t.left(30)
+  }
+  t.penUp(); t.back(length); t.penDown()
+}
+
+// 図を、点を打てる範囲のうち題の点字より下の所の中央に置く。入らなければ縮める
+function fit (shapes) {
+  const a = drawArea()
+  const top = cellPos(1, 4)[1] // 題（2 行目）の下
+  const box = { x: a.x + 5, y: a.y + 5, w: a.w - 10, h: top - a.y - 5 } // x, y は左下の角（a.y は点を打てる範囲の下の端）
+  const [w, h] = measureDimensions(shapes)
+  const k = Math.min(1, box.w / w, box.h / h)
+  if (k < 1) print(`大きすぎるので ${(k * 100).toFixed(0)}% に縮めます`)
+  const small = k < 1 ? scale(k, shapes) : shapes
+  const [cx, cy] = measureCenter(small)
+  return translate([box.x + box.w / 2 - cx, box.y + box.h / 2 - cy], small)
+}
+
+function main (p) {
+  const c = [0, 0] // かめの出発点の目安（最後に fit で用紙の中央に置く）
+  const s = p.size
+  let lines
+  let name
+
+  if (p.figure === 'snowflake') {
+    // 正三角形の 3 辺を、それぞれコッホ曲線にする。左上の角から右へ進み、右に 120 度ずつ曲がる（三角形は下にできる）。
+    // 山は進む向きの左側（三角形の外側）に立つ
+    const t = turtle(c[0] - s / 2, c[1], 0)
+    for (let i = 0; i < 3; i++) { koch(t, s, p.depth); t.right(120) }
+    lines = t.shapes({ dot: 'M', spacing: 2 })
+    name = 'ゆきの けっしょー'
+  } else if (p.figure === 'tree') {
+    // 下の中央から、上（90 度）へ向かって育てる
+    const trunk = s * 0.3
+    const t = turtle(c[0], c[1] - s * 0.5, 90)
+    tree(t, trunk, p.depth + 1)
+    lines = t.shapes({ dot: 'M', spacing: 2 })
+    name = 'き'
+  } else if (p.figure === 'spiral') {
+    // 1 回ごとに少し長く進み、90 度曲がる。線どうしの間は 6 mm（点図で線を区別できる間隔）
+    const t = turtle(c[0], c[1], 0)
+    const step = 6
+    for (let i = 1; i * step <= s; i++) t.forward(i * step).left(90)
+    lines = t.shapes({ dot: 'M', spacing: 2 })
+    name = 'うずまき'
+  } else {
+    // 星：144 度ずつ曲がりながら 5 回進むと、一筆書きの星になる
+    const t = turtle(c[0] - s / 2, c[1] + s * 0.15, 0)
+    for (let i = 0; i < 5; i++) t.forward(s).right(144)
+    lines = t.shapes({ dot: 'L', spacing: 3 })
+    name = 'ほし'
+  }
+
+  lines = fit(lines)
+  print(`${name}：線 ${lines.length} 本、長さ ${(measureLength(lines) / 10).toFixed(1)} cm、点 ${measureDots(lines).count} 個`)
+  return [braille(name, cellPos(3, 2)), lines]
+}

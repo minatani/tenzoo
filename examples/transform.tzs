@@ -1,0 +1,78 @@
+// 変形（translate・rotate・mirror・scale）の例：同じ形を、ずらす・回す・裏返す・大きくする。
+// 変形の関数は、元の図形を変えずに新しい図形を返すので、1 つの形から何個でも作れる。
+//   translate([dx, dy], 図形)        … ずらす（平行移動）
+//   rotate(角度, 図形, 中心)          … 回す（度、反時計回り）
+//   mirror('x' か 'y', 図形, 位置)    … 裏返す（'x' は左右、'y' は上下）
+//   scale(倍率, 図形, 中心)           … 大きく・小さくする（点の間隔は変わらない）
+// 「くらべる」：変形ごとに、元の形（小点の破線）と変形した形（中点）を並べて見せる、算数の線対称・点対称の教材。
+// 「もよう」：1 つの形を裏返して回し、万華鏡のような模様にする。
+
+paper('B5')
+title('かたちを うごかす')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'mode', type: 'choice', values: ['compare', 'pattern'], captions: ['変形をくらべる', '万華鏡の模様'], initial: 'compare', caption: '作るもの' },
+    { name: 'fold', type: 'int', initial: 6, min: 3, max: 8, caption: '模様のくり返し（模様のとき。多いと花びらが重なって分かりにくい）' }
+  ]
+}
+
+// もとの形：旗のような、向きが分かる形（左右・上下が対称でない）。(x, y) は左上の角で、旗ざおは下へ伸びる
+function flag (x, y, opts = {}) {
+  return polygon([[x, y], [x + 22, y], [x + 16, y - 7], [x + 22, y - 14], [x + 6, y - 14], [x + 6, y - 30], [x, y - 30]], opts)
+}
+
+function compare () {
+  const a = drawArea()
+  const out = [braille('かたちを うごかす', cellPos(3, 2))]
+  const ghost = { dot: 'S', line: 'dash2' } // 元の形
+  const moved = { dot: 'M' }                 // 変形した形
+  // 2 列 × 2 段のます。それぞれに、元の形・変形した形・名前の点字
+  const cellW = a.w / 2
+  const cellH = 95
+  const top = cellPos(1, 4)[1]
+  const panels = [
+    { name: 'ずらす', make: f => translate([24, -12], f) }, // 右へ 24 mm、下へ 12 mm
+    { name: 'まわす', make: (f, c) => rotate(180, f, [c[0] + 15, c[1]]), pivot: true }, // 180 度：点対称
+    { name: 'うらがえす', make: (f, c) => mirror('x', f, c[0] + 18), axis: true },
+    { name: 'おおきく', make: (f, c) => scale(1.6, f, c) }
+  ]
+  panels.forEach((pn, i) => {
+    const x0 = (i % 2) * cellW
+    const y0 = top - Math.floor(i / 2) * cellH // ますの上の端
+    const c = [x0 + cellW / 2 - 14, y0 - 40] // ますの中で、元の形を置く所
+    const f = flag(c[0] - 11, c[1] + 15, ghost)
+    const g = restyle(pn.make(f, c), moved)
+    out.push(f, g)
+    if (pn.axis) out.push(line(c[0] + 18, y0 - 12, c[0] + 18, y0 - 72, { dot: 'S', line: 'dotted' })) // 対称の軸
+    if (pn.pivot) out.push(marker('dot', c[0] + 15, c[1])) // 回す中心（対称の中心）
+    out.push(braille(pn.name, x0 + 6, y0 - cellH + 14))
+  })
+  return out
+}
+
+function pattern (n) {
+  const a = drawArea()
+  const c = [a.cx, 136]
+  // 1 枚の花びら：中心から右へ伸びる形。その上下を裏返した形と組にして、左右対称な 1 組を作る
+  const petal = polyline([[c[0] + 8, c[1]], [c[0] + 30, c[1] + 10], [c[0] + 55, c[1] + 4], [c[0] + 62, c[1]]], { dot: 'M' })
+  const pair = [petal, mirror('y', petal, c[1])]
+  // 1 組を 360 / n 度ずつ回して、n 回くり返す
+  const flower = range(n).map(i => rotate(i * 360 / n, pair, c))
+  // まん中に小さい正 n 角形、まわりに大きい円（点の間隔はどちらも同じ）
+  const center = regularPolygon(c, 8, n, { dot: 'L', spacing: 3 })
+  const ring = circle(c, 66, { dot: 'S', line: 'dash3' })
+  // 円の下に、全体を小さくしたもの（scale）を見本として置く。円と重ならない位置を measureBoundingBox で決める
+  const small = scale(0.25, [flower, center], c)
+  const gap = 4
+  const dy = (measureBoundingBox(ring)[0][1] - gap) - measureBoundingBox(small)[1][1] // 円の下の端の gap 下に、見本の上の端
+  const sample = translate([0, dy], small)
+  return [braille('もよー', cellPos(3, 2)), flower, center, ring, sample]
+}
+
+function main (p) {
+  const out = p.mode === 'compare' ? compare() : pattern(p.fold)
+  const [w, h] = measureDimensions(out)
+  print(`図形 ${out.flat(Infinity).length} 個、大きさ ${w.toFixed(0)} × ${h.toFixed(0)} mm、点 ${measureDots(out).count} 個`)
+  return out
+}

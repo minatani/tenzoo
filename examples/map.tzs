@@ -1,0 +1,50 @@
+// 触地図の例：レイヤ・グループ・面・記号を使う。
+// 道は「散在」のグループ、池は「領域」のグループ、公園の面は「表現」のグループとしてまとめる。
+
+paper('B5')
+title('こーえんの ちず')
+
+// 自分の関数を作って、くり返し使える
+function road (points) {
+  return polyline(points, { dot: 'M', spacing: 2.2 })
+}
+function tree (x, y) {
+  return marker('triangle', x, y, { clear: 1.5 })
+}
+
+function main () {
+  const area = drawArea()        // 点を打てる範囲（B5 は幅 約165 mm、高さ 約229 mm。座標は用紙の左下から、y は上）
+  const right = area.w - 5
+
+  // 道（線）
+  const roads = [
+    road([[10, 199], [right, 199]]),
+    road([[45, 199], [45, 34]]),
+    road([[45, 119], [right, 119]]),
+    road([[120, 199], [120, 119]])
+  ]
+
+  // 池：輪郭は曲線、内側は波の面。輪郭の図形を、領域グループの範囲にする
+  const pondEdge = fill(curve([[65, 176], [100, 182], [106, 154], [84, 138], [60, 152]], { closed: true, dot: 'M' }), 'wave', { spacing: 5, dot: 'S' })
+  const pond = group('いけ', [pondEdge], { kind: 'region', area: pondEdge, auto: true })
+
+  // 公園：四角の中を粗い格子の面で塗り、木を並べる
+  const park = fill(rect(58, 46, 95, 60), 'grid', { spacing: 6, dot: 'S', inset: 3 })
+  const trees = []
+  for (let i = 0; i < 4; i++) trees.push(tree(72 + i * 22, 92))
+
+  // 文字（点字）は別のレイヤに。clear で、まわりの点を消して読みやすくする
+  const labels = [
+    braille('こーえんの ちず', cellPos(3, 2)),
+    braille('いけ', 76, 164, { clear: 2 }),
+    braille('こーえん', 80, 72, { clear: 2 }),
+    braille('えき', 12, 191),
+    marker('square', 14, 207)
+  ]
+
+  styleGroup('こまかい てんの めん', 'fill', { dot: 'S' })
+  return [
+    layer('ちず', [group('みち', roads), pond, park, trees]),
+    layer('もじ', labels)
+  ]
+}

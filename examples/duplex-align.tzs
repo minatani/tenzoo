@@ -1,0 +1,42 @@
+// 表と裏の位置合わせ（裏点使用モード）。edlprt の examples/duplex_align.py と同じ考え方の図（線の組を、エーデルの作図領域に並べる）。
+// ESA721 では、裏を打つときの位置を、ペーパーフィーダをずらして手で合わせる。その調整用の両面の図。
+//
+// 点を打てる範囲の左端から右端まで、平行線の組を上・中・下に引く。各組の上の線が表、gap mm 下の線が裏。
+// 左右の端で、それぞれの線から相手の線に向かって、gap の半分ずつかぎ状に線を引き出す。
+// 表と裏が合っていれば、かぎの先どうしが左右の端で突き合わさる。
+//   ・横にずれていると、片方の端でかぎが行き過ぎ、もう片方で届かない（裏は左右反転して打つので、ずれは両端で同じ向きに出る）
+//   ・縦（紙送りの向き）にずれていると、かぎの先の間があくか重なる
+//   ・組によってずれ方が違えば、紙が斜めに入っているか、紙送りがずれている
+// かぎの先は、合えば表と裏の点が重なるように作ってある（点図の検査の「表の点に近い裏の点」は、この図では気にしなくてよい）。
+//
+//   node bin/tenzoo.mjs examples/duplex-align.tzs -o align.esa   → align-front.esa（表）と align-back.esa（裏）
+// そのまま印刷できるものを置いてある：duplex-align.tenzoo（B5）・duplex-align-a4.tenzoo（A4）と、エーデル用の表と裏
+// duplex-align-front.edl・duplex-align-back.edl（B5）、duplex-align-a4-front.edl・duplex-align-a4-back.edl（A4）
+//   表を打ち、紙を左右に裏返して差し直してから、裏を打つ。
+
+function getParameterDefinitions () {
+  return [
+    { name: 'paper', type: 'choice', values: ['B5', 'A4'], captions: ['点字用紙 B5', '点字用紙 A4'], initial: 'B5', caption: '用紙' },
+    { name: 'gap', type: 'float', initial: 20, min: 6, max: 60, caption: '表の線と裏の線の間（mm）' },
+    { name: 'pairs', type: 'int', initial: 3, min: 1, max: 6, caption: '線の組の数（上から下へ）' }
+  ]
+}
+
+function main (p) {
+  paper(p.paper, { duplex: true })
+  title('おもてと うらの いちあわせ')
+  const a = drawArea()
+  const hook = p.gap / 2
+  const st = { dot: 'M', spacing: dotsToMm(6) } // 中点・6 ドット（edlprt と同じ）
+  const top = a.y + a.h - 20 * 0.353 // edlprt：最初の表の線は、範囲の上から縦 20 目盛り（y は上が正）
+  const step = p.pairs > 1 ? (a.h - 20 * 0.353 - p.gap - 10) / (p.pairs - 1) : 0
+  const front = []; const back = []
+  for (let i = 0; i < p.pairs; i++) {
+    const y = top - i * step; const x0 = a.x; const x1 = a.x + a.w
+    // 表：両端で下へ、裏（表の線の gap mm 下）：両端で上へ。かぎの先は、表と裏の線のまん中
+    front.push(polyline([[x0, y - hook], [x0, y], [x1, y], [x1, y - hook]], st))
+    back.push(polyline([[x0, y - p.gap + hook], [x0, y - p.gap], [x1, y - p.gap], [x1, y - p.gap + hook]], st))
+  }
+  print(`線の組 ${p.pairs} つ、表と裏の間 ${p.gap} mm、かぎ ${hook} mm。表を打ち、紙を左右に裏返して差し直してから、裏を打ってください。`)
+  return [layer('表', front), layer('裏', back, { side: 'back' })]
+}

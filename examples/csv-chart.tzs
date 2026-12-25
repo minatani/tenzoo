@@ -1,0 +1,80 @@
+// CSV の表からグラフを作る（作り方の解説つきの見本）。数は作り物（ある学校の 2 つの組が、学期ごとに図書室で借りた本の冊数）。
+//
+// 流れ：① CSV の文 → ② 行と欄に分ける → ③ 見出しと中身に分ける → ④ 数に直す → ⑤ グラフの関数（barChart・lineChart）に渡す。
+// 解説は docs/tenzoo-csv-chart.md にあります。
+//
+// - アプリでは、メニューの「取り込む」→「表のデータ（.csv）からグラフを作る…」で、②〜⑤ を画面で行えます。
+// - コマンドラインでは、CSV のファイルを data に渡します（@ のあとにファイルの名前）：
+//     node bin/tenzoo.mjs examples/csv-chart.tzs -p data=@examples/csv-chart.csv -o csv-chart.edl
+// - data を空にすると、下の SAMPLE（examples/csv-chart.csv と同じ表）を使います。
+
+paper('B5')
+title('としょしつで かりた ほん')
+
+// ① CSV の文。1 行目は見出し（1 欄目は項目の見出し、2 欄目からは系列の名前）。2 行目からは「項目, 値, 値…」。
+// 見出しと項目は点字になるので、かなで書きます（長い音は「ー」）。
+const SAMPLE = `がっき,ひとくみ,ふたくみ
+1がっき,132,104
+2がっき,96,121
+3がっき,85,78`
+
+function getParameterDefinitions () {
+  return [
+    { name: 'kind', type: 'choice', values: ['bar', 'line'], captions: ['棒グラフ', '折れ線グラフ'], initial: 'bar', caption: 'グラフの種類' },
+    { name: 'data', type: 'text', initial: '', caption: 'CSV の表（空なら見本の表。1 行の欄では、行を / で区切ってもよい）' },
+    { name: 'title', type: 'text', initial: 'としょしつで かりた ほん', caption: 'グラフの題（点字。かなで）' },
+    { name: 'yLabel', type: 'text', initial: 'さつ', caption: '縦軸の名前・単位（点字）' },
+    { name: 'xLabel', type: 'text', initial: '', caption: '横軸の名前・単位（点字。項目がそのまま分かるなら空でよい）' }
+  ]
+}
+
+// ② 行と欄に分ける。区切りは , かタブ（1 行目で決める）。"…" で囲んだ欄の中の , と "" も読む。
+function csvRows (text) {
+  let s = String(text).normalize('NFKC').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim()
+  if (!s.includes('\n')) s = s.replace(/\s*\/\s*/g, '\n') // 1 行の欄に入れたとき：行を / で区切る
+  const first = s.split('\n', 1)[0]
+  const sep = (first.match(/\t/g) || []).length > (first.match(/,/g) || []).length ? '\t' : ','
+  const rows = []
+  let row = []; let cell = ''; let quoted = false
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i]
+    if (quoted) {
+      if (c === '"') { if (s[i + 1] === '"') { cell += '"'; i++ } else quoted = false } else cell += c
+    } else if (c === '"' && cell.trim() === '') { cell = ''; quoted = true }
+    else if (c === sep) { row.push(cell.trim()); cell = '' }
+    else if (c === '\n') { row.push(cell.trim()); rows.push(row); row = []; cell = '' }
+    else cell += c
+  }
+  row.push(cell.trim()); rows.push(row)
+  return rows.filter(r => r.some(c => c !== '')) // 空の行は飛ばす
+}
+
+// ④ 欄の文字を数に直す。桁区切り（1,234）と空白は取る。数でなければ null。
+function toNumber (cell) {
+  const t = String(cell).replace(/[,\s]/g, '')
+  return t !== '' && Number.isFinite(+t) ? +t : null
+}
+
+function main (p) {
+  const rows = csvRows(String(p.data).trim() ? p.data : SAMPLE)
+  if (rows.length < 2) throw new Error('表は、見出しの行と、1 行以上の中身が要ります。')
+
+  // ③ 見出しと中身に分ける
+  const [head, ...body] = rows
+  const series = head.slice(1) // 系列の名前（凡例になる）
+  print(`② 表：見出しのほかに ${body.length} 行、系列 ${series.length} つ（${series.join('・')}）`)
+
+  // ④ 中身を [項目, 値, 値…] の配列にする。数でない欄があれば、どこかを知らせて止める
+  const data = body.map((r, i) => [r[0], ...series.map((name, j) => {
+    const n = toNumber(r[j + 1] ?? '')
+    if (n === null) throw new Error(`${i + 2} 行目「${r[0]}」の「${name}」の値「${r[j + 1] ?? ''}」が数ではありません。`)
+    return n
+  })])
+  print(`④ 数：${data.map(r => r.join(' ')).join(' / ')}`)
+
+  // ⑤ グラフの関数に渡す。目盛りの幅・目盛り点・数字の並べ方・凡例・領域記号は、関数が決める
+  const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel }
+  const chart = p.kind === 'line' ? lineChart(data, opts) : barChart(data, opts)
+  print(`⑤ ${p.kind === 'line' ? '折れ線グラフ' : '棒グラフ'}：点 ${measureDots(chart).count} 個`)
+  return [chart]
+}

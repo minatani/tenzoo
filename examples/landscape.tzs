@@ -1,0 +1,36 @@
+// 点字用紙の横置きの例：横に長い図（1 日の時間の数直線）。
+// paper('B5', { orientation: 'landscape' }) で横置きにする。drawArea()・cellPos() は横置きの向きで数える（44 マス × 16 行）。
+// エーデル形式（.edl）・ESA721 用に書き出すと、点を 90° 回した縦置きのデータになる（横置きの図の上が、紙の左。
+// topTo: 'right' で右）。点字も紙に対して正しい向きで打たれ、紙を横にして読める。
+
+paper('B5', { orientation: 'landscape' })
+title('いちにちの じかん')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'step', type: 'choice', values: ['3', '6'], captions: ['3 時間ごと', '6 時間ごと'], initial: '3', caption: '目盛り' },
+    { name: 'topTo', type: 'choice', values: ['left', 'right'], captions: ['紙の左', '紙の右'], initial: 'left', caption: '印刷するとき、図の上を' }
+  ]
+}
+
+function main (p) {
+  if (p.topTo === 'right') paper('B5', { orientation: 'landscape', topTo: 'right' })
+  const a = drawArea()
+  const G = dotsToMm(22)
+  const y = a.y + a.h / 2                        // 数直線の高さ
+  const x0 = a.x + 10; const x1 = a.x + a.w - 10  // 0 時と 24 時
+  const at = h => lerp(x0, x1, h / 24)
+  const out = [braille('いちにちの じかん', cellPos(3, 2)), line(x0, y, x1, y, { role: 'outline1' })]
+  const step = +p.step
+  for (let h = 0; h <= 24; h += step) {
+    out.push(dot(at(h), y - dotsToMm(6), 'M'))                                       // 目盛り点：線の下 6 ドット
+    const t = String(h)
+    out.push(braille(t, at(h) - brailleSize(t).width / 2, y - dotsToMm(6 + 17)))   // 時刻：目盛り点から 17 ドット下（(x, y) は点字の 1 の点）
+  }
+  // 学校にいる時間（8〜15 時）を、数直線の上に第1二重線で
+  const yb = y + G                               // 数直線の 22 ドット上
+  out.push(line(at(8), yb, at(15), yb, { role: 'double1' }))
+  out.push(braille('がっこー', at(8), yb + dotsToMm(5) + G + brailleSize('がっこー').height))
+  print(`横置き：点を打てる範囲 ${a.w.toFixed(1)} × ${a.h.toFixed(1)} mm、${a.cols} マス × ${a.rows} 行`)
+  return out
+}

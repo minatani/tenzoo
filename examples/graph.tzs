@@ -1,0 +1,38 @@
+// 関数のグラフ：座標軸と、選んだ関数。plot は、値が飛ぶ所（漸近線）で線を切る。
+
+paper('B5')
+title('関数のグラフ')
+
+const FUNCS = {
+  parabola: { label: 'y = x²', f: x => x * x },
+  cubic: { label: 'y = x³ − 3x', f: x => x ** 3 - 3 * x },
+  sin: { label: 'y = 2 sin x', f: x => 2 * Math.sin(x) },
+  hyperbola: { label: 'y = 2 / x', f: x => 2 / x }
+}
+
+function getParameterDefinitions () {
+  return [
+    { name: 'fn', type: 'choice', values: Object.keys(FUNCS), captions: Object.values(FUNCS).map(f => f.label), initial: 'parabola', caption: '関数' },
+    { name: 'unit', type: 'float', initial: 14, min: 5, max: 15, caption: '1 目盛りの長さ（mm）' },
+    { name: 'grid', type: 'checkbox', checked: false, caption: '方眼を付ける' }
+  ]
+}
+
+function main (p) {
+  const origin = [drawArea().cx, 119]      // 原点：点を打てる範囲の左右の中央、下から 119 mm
+  const x = [-5, 5]
+  const y = [-5, 5]
+  const out = []
+  if (p.grid) {
+    // 補点（印刷されない目印）の方眼ではなく、小点のまばらな格子
+    const pts = []
+    for (let i = x[0]; i <= x[1]; i++) for (let j = y[0]; j <= y[1]; j++) if (i !== 0 && j !== 0) pts.push([origin[0] + i * p.unit, origin[1] + j * p.unit])
+    out.push(dots(pts, { dot: 'S' }))
+  }
+  out.push(axes({ origin, unit: p.unit, x, y }))
+  out.push(plot(FUNCS[p.fn].f, { origin, unit: p.unit, from: x[0], to: x[1], ymin: y[0], ymax: y[1], dot: 'M', spacing: 2 }))
+  out.push(braille('x', origin[0] + x[1] * p.unit - 4, origin[1] - 5))   // x 軸の右端の下
+  out.push(braille('y', origin[0] + 5, origin[1] + y[1] * p.unit))       // y 軸の上端の右
+  out.push(braille('かんすーの ぐらふ', cellPos(3, 2)))
+  return out
+}

@@ -1,0 +1,51 @@
+// 線の用途（role）の見本：用途を選ぶと、点の大きさと間隔が『まねて覚える点図入門』の標準の値になる。
+// 1 行に 1 つの用途。左に名前の点字、続けて横線・斜めの線・円を、その用途で描く。
+// 斜めの線と円は、縦・横より 1 ドット詰めて打たれる（tighten: false にすると詰めない）。
+//   rect(..., { role: 'outline1' })   … 第1輪郭線（中点・縦横 6／斜め 5／曲線 5 ドット）
+//   style({ role: 'aux' })            … これから描く線をすべて補助線に
+//   dotsToMm(22)                      … 22 ドットを mm に（1 ドット 0.3454 mm）
+
+paper('B5')
+title('せんの よーと')
+
+function getParameterDefinitions () {
+  return [
+    { name: 'tighten', type: 'checkbox', checked: true, caption: '斜め・曲線を 1 ドット詰める' }
+  ]
+}
+
+const ROWS = [
+  ['outline1', 'りんかく1'],
+  ['outline2', 'りんかく2'],
+  ['arrowStrong', 'やじるし'],
+  ['aux', 'ほじょ'],
+  ['hidden', 'かくれ'],
+  ['graph3', 'ぐらふ3'],
+  ['double1', '2じゅー1'],
+  ['double2', '2じゅー2']
+]
+
+function main (p) {
+  const a = drawArea()
+  const top = cellPos(1, 4)[1]            // 題（2 行目）の下から
+  const rowH = (top - a.y) / ROWS.length  // a.y は点を打てる範囲の下の端（y は上が正）
+  const gap = dotsToMm(22)                // 文字と線の間：22 ドット（本の標準）
+  const labelW = Math.max(...ROWS.map(r => brailleSize(r[1]).width))
+  const x0 = a.x + labelW + gap           // 線を描き始める位置（点字の列をそろえる）
+  const out = [braille('せんの よーと', cellPos(3, 2))]
+  for (const [i, [role, name]] of ROWS.entries()) {
+    const y = top - i * rowH - rowH / 2   // この行の線の高さ（上から下へ並べる）
+    const opts = { role, tighten: p.tighten }
+    const shapes = [
+      line(x0, y, x0 + 40, y, opts),                         // 横
+      line(x0 + 50, y - 6, x0 + 72, y + 6, opts),            // 斜め
+      circle(x0 + 92, y, Math.min(9, rowH / 2 - 3), opts)    // 円
+    ]
+    // 点字は、1 の点の行が線より少し上になるように置く（点字の高さの半分だけ上げる）
+    out.push(braille(name, a.x, y + brailleSize(name).height / 2), ...shapes)
+    print(`${name}：点 ${measureDots(shapes).count} 個`)
+  }
+  const [[, , ], [x1]] = measureBoundingBox(out)
+  assert(x1 <= a.x + a.w, '右にはみ出しています')
+  return out
+}

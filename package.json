@@ -1,0 +1,14 @@
+{
+  "name": "tenzoo",
+  "version": "0.1.9",
+  "private": true,
+  "description": "tenzoo — 点図（触図）を作るウェブアプリ",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "tenzoo": "bin/tenzoo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

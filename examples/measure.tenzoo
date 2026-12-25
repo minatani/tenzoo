@@ -1,0 +1,261 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "めんせき くらべ",
+  "created": "2026-12-22T02:21:21.645Z",
+  "modified": "2026-12-22T02:21:21.645Z",
+  "app": "tenzoo",
+  "appVersion": "0.1.9"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 13.089540749999998,
+     "text": "めんせき くらべ",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 23.494047499999994,
+     "text": "すーじわ へいほー せんち",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s2"
+    },
+    {
+     "type": "ellipse",
+     "cx": 37.541355988916735,
+     "cy": 95,
+     "rx": 16,
+     "ry": 16,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s3"
+    },
+    {
+     "type": "braille",
+     "x": 33.916355988916735,
+     "y": 119,
+     "text": "まる\n8",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s4"
+    },
+    {
+     "type": "marker",
+     "x": 37.541355988916735,
+     "y": 95,
+     "shape": "dot",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s5"
+    },
+    {
+     "type": "rect",
+     "x": 65.54135598891673,
+     "y": 79,
+     "w": 32,
+     "h": 32,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s6"
+    },
+    {
+     "type": "braille",
+     "x": 75.32635598891673,
+     "y": 119,
+     "text": "しかく\n10",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s7"
+    },
+    {
+     "type": "marker",
+     "x": 81.54135598891673,
+     "y": 95,
+     "shape": "dot",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s8"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       126.7233,
+       80.12
+      ],
+      [
+       109.54135598891673,
+       109.88
+      ],
+      [
+       143.90524401108325,
+       109.88
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s9"
+    },
+    {
+     "type": "braille",
+     "x": 117.91829999999999,
+     "y": 119,
+     "text": "さんかく\n5",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s10"
+    },
+    {
+     "type": "marker",
+     "x": 126.72330000000011,
+     "y": 99.96000000000001,
+     "shape": "dot",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s11"
+    },
+    {
+     "type": "rect",
+     "x": 15.541355988916735,
+     "y": 73,
+     "w": 134.36388802216652,
+     "h": 66.76000000000002,
+     "rot": 0,
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dash3",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s12"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 大きさを測る関数（measure*）を使う例：面積くらべ。\n// 面積の違う図形を横に並べ、それぞれの面積を点字で下に書く。並べ方・中央へのそろえ方・はみ出したときの縮め方・\n// 枠の大きさ・点の数の確認に、測る関数を使う。\n//   measureDimensions … 幅を測って、左から順に並べる／全体の幅が用紙に入るかを確かめる\n//   measureCenter     … 中心を測って、上下をそろえる／全体を用紙の中央に置く\n//   measureArea       … 面積（mm²）を測って、cm² で点字に書く\n//   measureLength     … 周の長さを測って、print で確かめる\n//   measureCenterOfMass … 重心に 1 点を打つ（三角形は高さの 1/3 の所に来る）\n//   measureBoundingBox・measureBoundingCircle … 全体を囲む枠（長方形か円）\n//   measureDots       … 打つ点の数を確かめる\n\npaper('B5')\ntitle('めんせき くらべ')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'size', type: 'float', initial: 32, min: 15, max: 60, step: 1, caption: '図形の大きさ（mm）' },\n    { name: 'gap', type: 'float', initial: 12, min: 4, max: 30, step: 1, caption: '図形の間（mm）' },\n    { name: 'frame', type: 'choice', values: ['rect', 'circle', 'none'], captions: ['長方形の枠', '円の枠', '枠なし'], initial: 'rect', caption: '全体を囲む枠' },\n    { name: 'centroid', type: 'checkbox', checked: true, caption: '重心に点を打つ' }\n  ]\n}\n\nfunction main (p) {\n  const s = p.size\n  const margin = 6 // 枠と中身の間（mm）\n\n  // 1. 面積の違う 3 つの図形を、原点のまわりに作る（あとで並べる）\n  const items = [\n    { name: 'まる', shape: circle(0, 0, s / 2) },\n    { name: 'しかく', shape: rect(0, 0, s, s, { center: true }) },\n    { name: 'さんかく', shape: regularPolygon(0, 0, s * 0.62, 3) }\n  ]\n\n  // 2. 横に並べる：それぞれの幅と中心を測り、左から順に、上下の中心をそろえて置く\n  let x = 0\n  let row = items.map(item => {\n    const [w] = measureDimensions(item.shape)\n    const [cx, cy] = measureCenter(item.shape)\n    const moved = translate([x + w / 2 - cx, -cy], item.shape)\n    x += w + p.gap\n    return { ...item, shape: moved }\n  })\n\n  // 3. 全体の幅が、点を打てる範囲（枠の余白を除く）に入らなければ、縮める\n  const area = drawArea()\n  const room = area.w - 2 * (margin + 4)\n  const [rowW] = measureDimensions(row.map(i => i.shape))\n  if (rowW > room) {\n    const k = room / rowW\n    print(`はみ出すので ${(k * 100).toFixed(0)}% に縮めます（幅 ${rowW.toFixed(1)} mm → ${room.toFixed(1)} mm）`)\n    row = row.map(i => ({ ...i, shape: scale(k, i.shape, [0, 0]) }))\n  }\n\n  // 4. 全体を、点を打てる範囲の左右の中央、用紙の下から 159 mm（上から 95 mm）の所に置く\n  const [ax, ay] = measureCenter(row.map(i => i.shape))\n  row = row.map(i => ({ ...i, shape: translate([area.cx - ax, 159 - ay], i.shape) }))\n\n  // 5. 面積を測って、図形の下に点字で書く（名前と、cm² の数）。点字は図形の中央にそろえる\n  const out = [braille('めんせき くらべ', cellPos(3, 2)), braille('すーじわ へいほー せんち', cellPos(3, 3))]\n  const bottom = Math.min(...row.map(i => measureBoundingBox(i.shape)[0][1])) // いちばん下の図形の下の端（y は上が正）\n  for (const item of row) {\n    const a = measureArea(item.shape) // mm²\n    const label = `${item.name}\\n${Math.round(a / 100)}`\n    const [cx] = measureCenter(item.shape)\n    out.push(item.shape, braille(label, cx - brailleSize(label).width / 2, bottom - 8))   // 図形の 8 mm 下（(x, y) は点字の 1 の点）\n    if (p.centroid) out.push(marker('dot', ...measureCenterOfMass(item.shape)))\n    print(`${item.name}：面積 ${(a / 100).toFixed(1)} cm²、周 ${(measureLength(item.shape) / 10).toFixed(1)} cm`)\n  }\n\n  // 6. 全体を囲む枠（タイトルの点字は除く）\n  const body = out.slice(2)\n  if (p.frame === 'rect') {\n    const [[x0, y0], [x1, y1]] = measureBoundingBox(body)\n    out.push(rect(x0 - margin, y0 - margin, x1 - x0 + 2 * margin, y1 - y0 + 2 * margin, { dot: 'S', line: 'dash3' }))\n  } else if (p.frame === 'circle') {\n    const bc = measureBoundingCircle(body)\n    out.push(circle(bc.center, bc.radius + margin, { dot: 'S', line: 'dash3' }))\n  }\n\n  // 7. 打つ点の数を確かめる（多すぎると読みにくく、印刷にも時間がかかる）\n  const dots = measureDots(out)\n  print(`点 ${dots.count} 個（大 ${dots.L}・中 ${dots.M}・小 ${dots.S}）`)\n  assert(dots.count < 3000, '点が多すぎます。図形を小さくしてください')\n  return out\n}\n",
+  "params": {
+   "size": 32,
+   "gap": 12,
+   "frame": "rect",
+   "centroid": true
+  }
+ }
+}

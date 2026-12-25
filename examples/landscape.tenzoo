@@ -1,0 +1,459 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "いちにちの じかん",
+  "created": "2026-12-07T15:53:45.858Z",
+  "modified": "2026-12-07T15:53:45.858Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 254,
+  "height": 203.2,
+  "orientation": "landscape"
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 35.127222249999996,
+     "y": 13.089540749999998,
+     "text": "いちにちの じかん",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       34.765222249999994,
+       82.7233
+      ],
+      [
+       244,
+       82.7233
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2.0724,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "role": "outline1",
+      "spacingDiagonal": 1.727,
+      "spacingCurve": 1.727
+     },
+     "id": "s2"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       34.765222249999994,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s3"
+    },
+    {
+     "type": "braille",
+     "x": 31.140222249999994,
+     "y": 90.66749999999999,
+     "text": "0",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s4"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       60.91956946875,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s5"
+    },
+    {
+     "type": "braille",
+     "x": 57.29456946875,
+     "y": 90.66749999999999,
+     "text": "3",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s6"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       87.0739166875,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s7"
+    },
+    {
+     "type": "braille",
+     "x": 83.4489166875,
+     "y": 90.66749999999999,
+     "text": "6",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s8"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       113.22826390624999,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s9"
+    },
+    {
+     "type": "braille",
+     "x": 109.60326390624999,
+     "y": 90.66749999999999,
+     "text": "9",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s10"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       139.38261112499998,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s11"
+    },
+    {
+     "type": "braille",
+     "x": 133.16761112499998,
+     "y": 90.66749999999999,
+     "text": "12",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s12"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       165.53695834375,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s13"
+    },
+    {
+     "type": "braille",
+     "x": 159.32195834375,
+     "y": 90.66749999999999,
+     "text": "15",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s14"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       191.6913055625,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s15"
+    },
+    {
+     "type": "braille",
+     "x": 185.4763055625,
+     "y": 90.66749999999999,
+     "text": "18",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s16"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       217.84565278125,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s17"
+    },
+    {
+     "type": "braille",
+     "x": 211.63065278125,
+     "y": 90.66749999999999,
+     "text": "21",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s18"
+    },
+    {
+     "type": "dots",
+     "points": [
+      [
+       244,
+       84.7957,
+       "M"
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s19"
+    },
+    {
+     "type": "braille",
+     "x": 237.785,
+     "y": 90.66749999999999,
+     "text": "24",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s20"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       104.51014816666665,
+       75.12449999999998
+      ],
+      [
+       165.53695834375,
+       75.12449999999998
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 1.727,
+      "line": "double",
+      "arrow": "none",
+      "fill": null,
+      "role": "double1",
+      "spacingDiagonal": 1.3816,
+      "spacingCurve": 1.3816,
+      "width": 3.454
+     },
+     "id": "s21"
+    },
+    {
+     "type": "braille",
+     "x": 104.51014816666665,
+     "y": 61.438699999999955,
+     "text": "がっこー",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s22"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 点字用紙の横置きの例：横に長い図（1 日の時間の数直線）。\n// paper('B5', { orientation: 'landscape' }) で横置きにする。drawArea()・cellPos() は横置きの向きで数える（44 マス × 16 行）。\n// エーデル形式（.edl）・ESA721 用に書き出すと、点を 90° 回した縦置きのデータになる（横置きの図の上が、紙の左。\n// topTo: 'right' で右）。点字も紙に対して正しい向きで打たれ、紙を横にして読める。\n\npaper('B5', { orientation: 'landscape' })\ntitle('いちにちの じかん')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'step', type: 'choice', values: ['3', '6'], captions: ['3 時間ごと', '6 時間ごと'], initial: '3', caption: '目盛り' },\n    { name: 'topTo', type: 'choice', values: ['left', 'right'], captions: ['紙の左', '紙の右'], initial: 'left', caption: '印刷するとき、図の上を' }\n  ]\n}\n\nfunction main (p) {\n  if (p.topTo === 'right') paper('B5', { orientation: 'landscape', topTo: 'right' })\n  const a = drawArea()\n  const G = dotsToMm(22)\n  const y = a.y + a.h / 2                        // 数直線の高さ\n  const x0 = a.x + 10; const x1 = a.x + a.w - 10  // 0 時と 24 時\n  const at = h => lerp(x0, x1, h / 24)\n  const out = [braille('いちにちの じかん', cellPos(3, 2)), line(x0, y, x1, y, { role: 'outline1' })]\n  const step = +p.step\n  for (let h = 0; h <= 24; h += step) {\n    out.push(dot(at(h), y - dotsToMm(6), 'M'))                                       // 目盛り点：線の下 6 ドット\n    const t = String(h)\n    out.push(braille(t, at(h) - brailleSize(t).width / 2, y - dotsToMm(6 + 17)))   // 時刻：目盛り点から 17 ドット下（(x, y) は点字の 1 の点）\n  }\n  // 学校にいる時間（8〜15 時）を、数直線の上に第1二重線で\n  const yb = y + G                               // 数直線の 22 ドット上\n  out.push(line(at(8), yb, at(15), yb, { role: 'double1' }))\n  out.push(braille('がっこー', at(8), yb + dotsToMm(5) + G + brailleSize('がっこー').height))\n  print(`横置き：点を打てる範囲 ${a.w.toFixed(1)} × ${a.h.toFixed(1)} mm、${a.cols} マス × ${a.rows} 行`)\n  return out\n}\n",
+  "params": {
+   "step": "3",
+   "topTo": "left"
+  }
+ }
+}

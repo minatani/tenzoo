@@ -1,0 +1,48 @@
+// クイックスタートの完成例：直角三角形の教材図（docs/tenzoo-script-quickstart.md の「6. 全部をまとめる」）。
+// (1) 描画環境を設定する → (2) パラメータを決める → (3) main で図形を作る → (4) 図形を return する、の順に書いてある。
+// 長さの単位は mm、原点は用紙の左下（x は右、y は上が正。ふつうのグラフと同じ向き）。
+
+// (1) 描画環境：用紙と題名（ファイルの上から順に実行される）
+paper('B5')
+title('ちょっかく 3かくけい')
+
+// (2) パラメータ：アプリでは入力欄になり、コマンドでは -p base=120 のように変えられる
+function getParameterDefinitions () {
+  return [
+    { name: 'base', type: 'float', initial: 100, min: 40, max: 140, caption: '底辺の長さ（mm）' },
+    { name: 'height', type: 'float', initial: 80, min: 40, max: 150, caption: '高さ（mm）' }
+  ]
+}
+
+// (3)(4) main：図形を作って、配列にして返す
+function main (p) {
+  const a = drawArea()            // 点を打てる範囲（mm）。中央は a.cx, a.cy
+  const gap = dotsToMm(22)        // 点字と線の間（『まねて覚える点図入門』の標準 22 ドット）
+
+  // 頂点：A が直角（左下）、B が右下、C が上
+  const A = [a.cx - p.base / 2, a.cy - p.height / 2]
+  const B = [A[0] + p.base, A[1]]
+  const C = [A[0], A[1] + p.height]
+
+  const triangle = polygon([A, B, C], { role: 'outline1' })   // 第1輪郭線（中点・6 ドット）
+  const mark = rightAngle(A, B, C)                             // A の直角マーク
+
+  // 頂点の名前：点字の点がある範囲を測って（(0, 0) に置いたときの bounds）、線から 22 ドット離して置く
+  const label = (text, place) => {
+    const b = bounds(braille(text, 0, 0))
+    if (place === 'left') return braille(text, A[0] - gap - b.maxX, A[1] - b.cy)
+    if (place === 'right') return braille(text, B[0] + gap - b.minX, B[1] - b.cy)
+    return braille(text, C[0] - b.cx, C[1] + gap - b.minY) // 上：点字の点の下の端を C の 22 ドット上に
+  }
+  const labels = [label('あ', 'left'), label('い', 'right'), label('う', 'top')]
+
+  print(`底辺 ${p.base} mm、高さ ${p.height} mm、斜辺 ${dist(B, C).toFixed(1)} mm`)
+
+  // 返したものが図になる（配列は入れ子にしてよい）
+  return [
+    braille('ちょっかく 3かくけい', cellPos(1, 1)),
+    triangle,
+    mark,
+    labels
+  ]
+}

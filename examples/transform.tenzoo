@@ -1,0 +1,515 @@
+{
+ "format": "tenzoo",
+ "version": 2,
+ "meta": {
+  "title": "かたちを うごかす",
+  "created": "2026-12-07T15:53:45.884Z",
+  "modified": "2026-12-07T15:53:45.886Z",
+  "app": "tenzoo"
+ },
+ "page": {
+  "paper": "EB5",
+  "width": 203.2,
+  "height": 254
+ },
+ "profile": "esa721",
+ "settings": {
+  "minDist": null,
+  "braille": {
+   "dotPitchX": 2.07,
+   "dotPitchY": 2.18,
+   "cellPitch": 5.18,
+   "linePitch": 10.4
+  }
+ },
+ "layers": [
+  {
+   "id": "SL1",
+   "name": "レイヤ 1",
+   "visible": true,
+   "locked": false,
+   "side": "front",
+   "color": "#1d4ed8",
+   "objects": [
+    {
+     "type": "braille",
+     "x": 10.362,
+     "y": 13.089540749999998,
+     "text": "かたちを うごかす",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s1"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       16.361649999999997,
+       58.89855424999999
+      ],
+      [
+       38.36165,
+       58.89855424999999
+      ],
+      [
+       32.36165,
+       65.89855424999999
+      ],
+      [
+       38.36165,
+       72.89855424999999
+      ],
+      [
+       22.361649999999997,
+       72.89855424999999
+      ],
+      [
+       22.361649999999997,
+       88.89855424999999
+      ],
+      [
+       16.361649999999997,
+       88.89855424999999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s2"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       40.36165,
+       70.89855424999999
+      ],
+      [
+       62.36165,
+       70.89855424999999
+      ],
+      [
+       56.36165,
+       77.89855424999999
+      ],
+      [
+       62.36165,
+       84.89855424999999
+      ],
+      [
+       46.36165,
+       84.89855424999999
+      ],
+      [
+       46.36165,
+       100.89855424999999
+      ],
+      [
+       40.36165,
+       100.89855424999999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s3"
+    },
+    {
+     "type": "braille",
+     "x": 6,
+     "y": 114.89855424999999,
+     "text": "ずらす",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s4"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       99.08494999999999,
+       58.89855424999999
+      ],
+      [
+       121.08494999999999,
+       58.89855424999999
+      ],
+      [
+       115.08494999999999,
+       65.89855424999999
+      ],
+      [
+       121.08494999999999,
+       72.89855424999999
+      ],
+      [
+       105.08494999999999,
+       72.89855424999999
+      ],
+      [
+       105.08494999999999,
+       88.89855424999999
+      ],
+      [
+       99.08494999999999,
+       88.89855424999999
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s5"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       151.08495,
+       88.89855425000005
+      ],
+      [
+       129.08495,
+       88.89855425000002
+      ],
+      [
+       135.08495,
+       81.89855425000005
+      ],
+      [
+       129.08495,
+       74.89855425000002
+      ],
+      [
+       145.08495,
+       74.89855425000005
+      ],
+      [
+       145.08495,
+       58.898554250000046
+      ],
+      [
+       151.08495,
+       58.898554250000046
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s6"
+    },
+    {
+     "type": "marker",
+     "x": 125.08494999999999,
+     "y": 73.89855424999999,
+     "shape": "dot",
+     "style": {
+      "stroke": true,
+      "dot": "L",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s7"
+    },
+    {
+     "type": "braille",
+     "x": 88.7233,
+     "y": 114.89855424999999,
+     "text": "まわす",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s8"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       16.361649999999997,
+       153.89855425
+      ],
+      [
+       38.36165,
+       153.89855425
+      ],
+      [
+       32.36165,
+       160.89855425
+      ],
+      [
+       38.36165,
+       167.89855425
+      ],
+      [
+       22.361649999999997,
+       167.89855425
+      ],
+      [
+       22.361649999999997,
+       183.89855425
+      ],
+      [
+       16.361649999999997,
+       183.89855425
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s9"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       74.36165,
+       153.89855425
+      ],
+      [
+       52.36165,
+       153.89855425
+      ],
+      [
+       58.36165,
+       160.89855425
+      ],
+      [
+       52.36165,
+       167.89855425
+      ],
+      [
+       68.36165,
+       167.89855425
+      ],
+      [
+       68.36165,
+       183.89855425
+      ],
+      [
+       74.36165,
+       183.89855425
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s10"
+    },
+    {
+     "type": "path",
+     "closed": false,
+     "points": [
+      [
+       45.36165,
+       140.89855425
+      ],
+      [
+       45.36165,
+       200.89855425
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dotted",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s11"
+    },
+    {
+     "type": "braille",
+     "x": 6,
+     "y": 209.89855425,
+     "text": "うらがえす",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s12"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       99.08494999999999,
+       153.89855425
+      ],
+      [
+       121.08494999999999,
+       153.89855425
+      ],
+      [
+       115.08494999999999,
+       160.89855425
+      ],
+      [
+       121.08494999999999,
+       167.89855425
+      ],
+      [
+       105.08494999999999,
+       167.89855425
+      ],
+      [
+       105.08494999999999,
+       183.89855425
+      ],
+      [
+       99.08494999999999,
+       183.89855425
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "S",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s13"
+    },
+    {
+     "type": "path",
+     "closed": true,
+     "points": [
+      [
+       92.48495,
+       144.89855425
+      ],
+      [
+       127.68494999999999,
+       144.89855425
+      ],
+      [
+       118.08494999999999,
+       156.09855425
+      ],
+      [
+       127.68494999999999,
+       167.29855425
+      ],
+      [
+       102.08494999999999,
+       167.29855425
+      ],
+      [
+       102.08494999999999,
+       192.89855425
+      ],
+      [
+       92.48495,
+       192.89855425
+      ]
+     ],
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "dash2",
+      "arrow": "none",
+      "fill": null
+     },
+     "id": "s14"
+    },
+    {
+     "type": "braille",
+     "x": 88.7233,
+     "y": 209.89855425,
+     "text": "おおきく",
+     "dot": "M",
+     "style": {
+      "stroke": true,
+      "dot": "M",
+      "spacing": 2,
+      "line": "solid",
+      "arrow": "none",
+      "fill": null,
+      "clear": 0
+     },
+     "id": "s15"
+    }
+   ]
+  }
+ ],
+ "activeLayer": "SL1",
+ "groups": [],
+ "script": {
+  "language": "tenzoo-script-2",
+  "source": "// 変形（translate・rotate・mirror・scale）の例：同じ形を、ずらす・回す・裏返す・大きくする。\n// 変形の関数は、元の図形を変えずに新しい図形を返すので、1 つの形から何個でも作れる。\n//   translate([dx, dy], 図形)        … ずらす（平行移動）\n//   rotate(角度, 図形, 中心)          … 回す（度、反時計回り）\n//   mirror('x' か 'y', 図形, 位置)    … 裏返す（'x' は左右、'y' は上下）\n//   scale(倍率, 図形, 中心)           … 大きく・小さくする（点の間隔は変わらない）\n// 「くらべる」：変形ごとに、元の形（小点の破線）と変形した形（中点）を並べて見せる、算数の線対称・点対称の教材。\n// 「もよう」：1 つの形を裏返して回し、万華鏡のような模様にする。\n\npaper('B5')\ntitle('かたちを うごかす')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'mode', type: 'choice', values: ['compare', 'pattern'], captions: ['変形をくらべる', '万華鏡の模様'], initial: 'compare', caption: '作るもの' },\n    { name: 'fold', type: 'int', initial: 6, min: 3, max: 8, caption: '模様のくり返し（模様のとき。多いと花びらが重なって分かりにくい）' }\n  ]\n}\n\n// もとの形：旗のような、向きが分かる形（左右・上下が対称でない）。(x, y) は左上の角で、旗ざおは下へ伸びる\nfunction flag (x, y, opts = {}) {\n  return polygon([[x, y], [x + 22, y], [x + 16, y - 7], [x + 22, y - 14], [x + 6, y - 14], [x + 6, y - 30], [x, y - 30]], opts)\n}\n\nfunction compare () {\n  const a = drawArea()\n  const out = [braille('かたちを うごかす', cellPos(3, 2))]\n  const ghost = { dot: 'S', line: 'dash2' } // 元の形\n  const moved = { dot: 'M' }                 // 変形した形\n  // 2 列 × 2 段のます。それぞれに、元の形・変形した形・名前の点字\n  const cellW = a.w / 2\n  const cellH = 95\n  const top = cellPos(1, 4)[1]\n  const panels = [\n    { name: 'ずらす', make: f => translate([24, -12], f) }, // 右へ 24 mm、下へ 12 mm\n    { name: 'まわす', make: (f, c) => rotate(180, f, [c[0] + 15, c[1]]), pivot: true }, // 180 度：点対称\n    { name: 'うらがえす', make: (f, c) => mirror('x', f, c[0] + 18), axis: true },\n    { name: 'おおきく', make: (f, c) => scale(1.6, f, c) }\n  ]\n  panels.forEach((pn, i) => {\n    const x0 = (i % 2) * cellW\n    const y0 = top - Math.floor(i / 2) * cellH // ますの上の端\n    const c = [x0 + cellW / 2 - 14, y0 - 40] // ますの中で、元の形を置く所\n    const f = flag(c[0] - 11, c[1] + 15, ghost)\n    const g = restyle(pn.make(f, c), moved)\n    out.push(f, g)\n    if (pn.axis) out.push(line(c[0] + 18, y0 - 12, c[0] + 18, y0 - 72, { dot: 'S', line: 'dotted' })) // 対称の軸\n    if (pn.pivot) out.push(marker('dot', c[0] + 15, c[1])) // 回す中心（対称の中心）\n    out.push(braille(pn.name, x0 + 6, y0 - cellH + 14))\n  })\n  return out\n}\n\nfunction pattern (n) {\n  const a = drawArea()\n  const c = [a.cx, 136]\n  // 1 枚の花びら：中心から右へ伸びる形。その上下を裏返した形と組にして、左右対称な 1 組を作る\n  const petal = polyline([[c[0] + 8, c[1]], [c[0] + 30, c[1] + 10], [c[0] + 55, c[1] + 4], [c[0] + 62, c[1]]], { dot: 'M' })\n  const pair = [petal, mirror('y', petal, c[1])]\n  // 1 組を 360 / n 度ずつ回して、n 回くり返す\n  const flower = range(n).map(i => rotate(i * 360 / n, pair, c))\n  // まん中に小さい正 n 角形、まわりに大きい円（点の間隔はどちらも同じ）\n  const center = regularPolygon(c, 8, n, { dot: 'L', spacing: 3 })\n  const ring = circle(c, 66, { dot: 'S', line: 'dash3' })\n  // 円の下に、全体を小さくしたもの（scale）を見本として置く。円と重ならない位置を measureBoundingBox で決める\n  const small = scale(0.25, [flower, center], c)\n  const gap = 4\n  const dy = (measureBoundingBox(ring)[0][1] - gap) - measureBoundingBox(small)[1][1] // 円の下の端の gap 下に、見本の上の端\n  const sample = translate([0, dy], small)\n  return [braille('もよー', cellPos(3, 2)), flower, center, ring, sample]\n}\n\nfunction main (p) {\n  const out = p.mode === 'compare' ? compare() : pattern(p.fold)\n  const [w, h] = measureDimensions(out)\n  print(`図形 ${out.flat(Infinity).length} 個、大きさ ${w.toFixed(0)} × ${h.toFixed(0)} mm、点 ${measureDots(out).count} 個`)\n  return out\n}\n",
+  "params": {
+   "mode": "compare",
+   "fold": 6
+  }
+ }
+}
