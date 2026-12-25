@@ -3,11 +3,11 @@
 // - 形は少なく、はっきりと：木と幹は 1 本の閉じた線（第1輪郭線）。段を重ねた形でも、線を重ねずに外側だけをなぞる。
 // - 種類ごとに違う触り心地：木＝線、飾りの玉＝大点、モール＝補助線（小点のまばらな線）、星と幹＝面（領域記号）。
 // - 間をあける：玉は輪郭線から 5mm 以上、モールは玉と輪郭線から 3mm 以上離す（近いと 1 つの形に感じる）。
-// - 凡例：記号の意味を、下に点字で書く（題は 2 行目、凡例は下の 2 行）。面の見本は 13mm 角より小さいと模様が分からないので、
-//   幹（位置で分かる）は凡例に入れない。
-// - 別の図形の点どうしを 1.6mm より近づけない：幹は木の輪郭に含め（線が重ならない）、幹の模様は輪郭から 2mm 内側に、
-//   リボンは箱の辺の手前で止める。面は 13mm 角より大きく（幹の模様は 16×14mm）。
-// パラメータで、段の数・玉・モール・プレゼントの箱・凡例を変えられます。
+// - 凡例：記号の意味を、下に点字で書く（題は 2 行目、凡例は下）。凡例の行の間は 1 行あけて、
+//   上下の行を読み違えないようにする。面の見本は 13mm 角より小さいと模様が分からないので、幹（位置で分かる）は凡例に入れない。
+// - 別の図形の点どうしを 1.6mm より近づけない：幹は木の輪郭に含め（線が重ならない）、幹の模様は輪郭から 2mm 内側に置く。
+//   面は 13mm 角より大きく（幹の模様は 16×14mm）。
+// パラメータで、段の数・玉・モール・凡例を変えられます。
 
 paper('B5')
 title('くりすます つりー')
@@ -17,8 +17,7 @@ function getParameterDefinitions () {
     { name: 'tiers', type: 'int', initial: 3, min: 2, max: 4, caption: '木の段の数' },
     { name: 'balls', type: 'checkbox', initial: true, caption: '飾りの玉（大点）' },
     { name: 'garland', type: 'checkbox', initial: true, caption: 'モール（補助線）' },
-    { name: 'gift', type: 'checkbox', initial: true, caption: 'プレゼントの箱' },
-    { name: 'legend', type: 'checkbox', initial: true, caption: '凡例（下の 2 行）' }
+    { name: 'legend', type: 'checkbox', initial: true, caption: '凡例（下）' }
   ]
 }
 
@@ -27,9 +26,9 @@ function main (p) {
   const cx = a.cx // 用紙の横のまん中
   const out = [braille('くりすます つりー', cellPos(3, 2), { checkSpacing: false })]
 
-  // ---- 木の大きさ：題（2 行目）の下から、凡例（下の 2 行）の上まで
+  // ---- 木の大きさ：題（2 行目）の下から、凡例（下の 3 行：2 行と、間の 1 行）の上まで
   const top = cellPos(1, 4)[1] // 4 行目の高さ。ここより下に描く
-  const bottom = p.legend ? cellPos(1, a.rows - 2)[1] + 6 : a.y + 8 // 凡例の上の行より少し上
+  const bottom = p.legend ? cellPos(1, a.rows - 3)[1] + 6 : a.y + 8 // 凡例の上の行より少し上
   const starR = 9 // 星の外側の半径
   const trunkH = 18 // 幹の高さ
   const trunkW = 10 // 幹の半分の幅
@@ -39,7 +38,7 @@ function main (p) {
 
   // ---- ① 木の輪郭：段ごとに、上の幅 top と下の幅 bottom の台形（いちばん上は三角）を重ねた形の外側だけを、1 本の線で
   // 右の辺を上から下へ、左の辺を下から上へたどる。段の下の角で、次の段の上の幅まで内側へ 8mm 入る（指で段が分かる）。
-  // 下の幅は、段の数によらず 26mm から 50mm（いちばん下の段）まで広げる（右にプレゼントの箱が入るように）
+  // 下の幅は、段の数によらず 26mm から 50mm（いちばん下の段）まで広げる
   const halfBottom = i => 26 + (p.tiers > 1 ? 24 * i / (p.tiers - 1) : 24)
   const half = (i, at) => at === 'top' ? (i === 0 ? 0 : halfBottom(i - 1) - 8) : halfBottom(i) // 段 i の半分の幅（mm）
   const yTop = i => apex - tierH * i // 段 i の上の端
@@ -84,21 +83,9 @@ function main (p) {
     }
   }
 
-  // ---- ⑥ プレゼントの箱：木の右下に、十字のリボンをかけた箱（リボンは第2輪郭線：小点の線。箱と区別する）。
-  // 木のいちばん下の角から 5mm 以上離す
-  if (p.gift) {
-    const bw = 20; const bh = 14
-    const bx = cx + half(p.tiers - 1, 'bottom') + 5
-    out.push(rect(bx, bottom, bw, bh, { role: 'outline1' }))
-    out.push(line(bx + bw / 2, bottom + 2, bx + bw / 2, bottom + bh - 2, { role: 'outline2' })) // 箱の辺の 2mm 手前で止める
-    // 横のリボンは、縦のリボンとの交わりの 2mm 手前で左右に分ける（交わる所で点がくっつかないように）
-    out.push(line(bx + 2, bottom + bh / 2, bx + bw / 2 - 2, bottom + bh / 2, { role: 'outline2' }))
-    out.push(line(bx + bw / 2 + 2, bottom + bh / 2, bx + bw - 2, bottom + bh / 2, { role: 'outline2' }))
-  }
-
-  // ---- ⑦ 凡例：下の 2 行。左に記号の見本、右に点字
+  // ---- ⑥ 凡例：左に記号の見本、右に点字。1 行おきに置く（行の間をふつうの 2 倍にする）
   if (p.legend) {
-    const rows = [a.rows - 1, a.rows]
+    const rows = [a.rows - 2, a.rows]
     const label = (r, text) => braille(text, cellPos(8, r), { checkSpacing: false })
     const mid = r => cellPos(1, r)[1] - 2.2 // その行の点字の高さのまん中
     out.push(dot(cellPos(3, rows[0])[0] + 4, mid(rows[0]), 'L'), label(rows[0], 'たま'))

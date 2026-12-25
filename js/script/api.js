@@ -701,6 +701,7 @@ export function createApi (ctx) {
     for (const k of ['ticks', 'yMax', 'yMin', 'yStep', 'xMax', 'xMin', 'xStep', 'step']) if (opts[k] !== undefined) spec[k] = num(fn, opts[k], k)
     if (opts.arrows !== undefined) spec.arrows = !!opts.arrows
     if (opts.legend !== undefined) spec.legend = !!opts.legend
+    if (opts.legendSpacing !== undefined) spec.legendSpacing = num(fn, opts.legendSpacing, 'legendSpacing')
     if (opts.volume !== undefined) { if (!Array.isArray(opts.volume)) fail(fn, 'volume は、項目ごとの出来高の配列にしてください'); spec.volume = opts.volume.map((/** @type {any} */ v) => num(fn, v, 'volume')) }
     if (opts.volumeLabel !== undefined) spec.volumeLabel = String(opts.volumeLabel)
     if (opts.volumeTicks !== undefined) spec.volumeTicks = num(fn, opts.volumeTicks, 'volumeTicks')

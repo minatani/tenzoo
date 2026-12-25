@@ -72,8 +72,9 @@ function main (p) {
   })])
   print(`④ 数：${data.map(r => r.join(' ')).join(' / ')}`)
 
-  // ⑤ グラフの関数に渡す。目盛りの幅・目盛り点・数字の並べ方・凡例・領域記号は、関数が決める
-  const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel }
+  // ⑤ グラフの関数に渡す。目盛りの幅・目盛り点・数字の並べ方・凡例・領域記号は、関数が決める。
+  // legendSpacing: 2 は、凡例の行の間を 2 倍にする（上下の行を読み違えないように）
+  const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel, legendSpacing: 2 }
   const chart = p.kind === 'line' ? lineChart(data, opts) : barChart(data, opts)
   print(`⑤ ${p.kind === 'line' ? '折れ線グラフ' : '棒グラフ'}：点 ${measureDots(chart).count} 個`)
   return [chart]

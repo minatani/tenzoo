@@ -216,6 +216,11 @@ export function normalizeChart (spec) {
     if (!Array.isArray(s.lineRoles) || s.lineRoles.length < s.series.length || !s.lineRoles.every(r => ROLES[r])) throw new Error(`roles は系列の数だけ、線の用途の名前を並べてください（${Object.keys(ROLES).join('・')}）`)
     s.lineRoles = s.lineRoles.slice(0, s.series.length)
   }
+  // 凡例の行送りの倍率（既定 1。2 で 1 行おき）
+  if (s.legendSpacing !== undefined) {
+    if (!(+s.legendSpacing >= 1 && +s.legendSpacing <= 3)) throw new Error('legendSpacing（凡例の行の間の倍率）は 1 から 3 までの数にしてください')
+    s.legendSpacing = +s.legendSpacing
+  }
   s.ticks = Math.max(2, Math.min(12, Math.round(s.ticks || 5)))
   s.guide = GUIDE_CHOICES[s.type].includes(/** @type {string} */ (s.guide)) ? s.guide : GUIDE_CHOICES[s.type][0]
   return s
@@ -265,7 +270,7 @@ export function buildChart (spec, roles = ROLES) {
       else if (s.type === 'line') line([box.x, y], [box.x + 14, y], (s.lineRoles || LINE_ROLES)[i])
       else shapes.push(markerAt(SCATTER_MARKERS[i], box.x + 5, y))
       braille(se.name, box.x + (s.type === 'line' ? 14 : 10) + G - brailleExtent(se.name).x0, top) // 見本から、名前のいちばん左の点まで G
-      top += BH + 6
+      top += (BH + 6) * (i < s.series.length - 1 ? s.legendSpacing || 1 : 1) // 最後の行の下は広げない
     })
     top += G - 6
   }

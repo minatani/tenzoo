@@ -847,6 +847,7 @@ draw(functionChart('2x - 1', { title: '1じ かんすー', xMin: -4, xMax: 4, yM
 | `yMax`・`yMin`・`yStep` | 縦の目盛りの最大・始まり・刻み |
 | `xMax`・`xMin`・`xStep` | 散布図の横の目盛り |
 | `roles` | 折れ線の系列ごとの線の用途（既定 `['outline1', 'aux', 'graph3']`） |
+| `legendSpacing` | 凡例の行の間（行送り）の倍率（1〜3。既定 1。2 で 1 行おき）。系列が 2 つ以上のとき |
 | `quiet` | `true` で注意を出さない（大きさを比べるために試しに作るとき） |
 | `name` | グループの名前 |
 

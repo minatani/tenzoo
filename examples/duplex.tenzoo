@@ -3,10 +3,10 @@
  "version": 2,
  "meta": {
   "title": "かわの ある ちず",
-  "created": "2026-12-18T04:26:29.031Z",
-  "modified": "2026-12-18T04:26:29.032Z",
+  "created": "2026-12-25T04:59:50.923Z",
+  "modified": "2026-12-25T04:59:50.930Z",
   "app": "tenzoo",
-  "appVersion": "0.1.9"
+  "appVersion": "0.1.10"
  },
  "page": {
   "paper": "EB5",
@@ -190,7 +190,7 @@
     {
      "type": "marker",
      "x": 15,
-     "y": 180,
+     "y": 180.8090135,
      "shape": "square",
      "style": {
       "stroke": true,
@@ -206,7 +206,7 @@
     {
      "type": "braille",
      "x": 37.5988,
-     "y": 177.5,
+     "y": 178.3090135,
      "text": "えき",
      "dot": "M",
      "style": {
@@ -223,7 +223,7 @@
     {
      "type": "marker",
      "x": 15,
-     "y": 192,
+     "y": 201.61802699999998,
      "shape": "circle",
      "style": {
       "stroke": true,
@@ -239,7 +239,7 @@
     {
      "type": "braille",
      "x": 37.5988,
-     "y": 189.5,
+     "y": 199.11802699999998,
      "text": "がっこー",
      "dot": "M",
      "style": {
@@ -364,7 +364,7 @@
  "groups": [],
  "script": {
   "language": "tenzoo-script-2",
-  "source": "// 裏点の使い方の例：川の面を裏から打つ地図（裏点使用モード）。\n// 裏から打った点は、表から触るとへこみになる。表の道・記号・点字と触り分けたい面（川・池・海など）に向く。\n// 裏には、川の岸（第2輪郭線）と、川の面（面の用途「裏の大点の面」：大点を約 1 cm の三角格子）だけを置く。\n// 点字・道・記号は表に置き、裏の点は表の点から離す（点図の検査で確かめられる）。edlprt の両面の地図（ポルト）と同じ考え方。\n// 裏点のもう一つの使い道、グラフの凹線方眼は examples/chart.tzs（方眼・補助線を「凹線方眼（裏）」に）。\n//\n//   node bin/tenzoo.mjs examples/duplex.tzs -o river.esa   → river-front.esa（表）と river-back.esa（裏、左右反転）\n//   表を打ち、紙を左右に裏返して差し直してから、裏を打つ。位置は examples/duplex-align.tzs の図で合わせておく。\n\npaper('B5', { duplex: true })\ntitle('かわの ある ちず')\n\nfunction main () {\n  const a = drawArea()\n  const L = a.x; const R = a.x + a.w\n  const gap = dotsToMm(22) // 点字と線の間\n  // 川：左上から右下へ流れる帯（表から見た向きで描く）\n  const north = [[L, 187], [40, 183], [80, 171], [120, 163], [R, 159]]\n  const south = [[R, 139], [120, 143], [80, 151], [40, 163], [L, 167]]\n  const river = polygon([...north, ...south], { role: 'outline2', fill: 'backDots' })\n  // 道（表）：川の北と南を、川から離して走る。駅と学校の記号\n  const road1 = polyline([[L, 209], [R, 209]], { role: 'outline1' })\n  const road2 = polyline([[L, 119], [R, 119]], { role: 'outline1' })\n  const road3 = polyline([[60, 209], [60, 195]], { role: 'outline1' }) // 川の手前で止まる道\n  const station = marker('square', 130, 209, { dot: 'L', clear: 1.7 })\n  const school = marker('circle', 100, 119, { dot: 'L', clear: 1.7 })\n  // 凡例：見本（川の見本は裏）と名前（表）\n  const top = 102 // 凡例の上の端\n  const sample = rect(L, top - 16, 30, 16, { role: 'outline2', fill: 'backDots' }) // x, y は左下の角\n  const legend = [\n    braille('かわ（うらから うつ）', L + 30 + gap, top - 8 + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど\n    marker('square', L + 15, top - 28, { dot: 'L' }), braille('えき', L + 30 + gap, top - 28 + 2.5),\n    marker('circle', L + 15, top - 40, { dot: 'L' }), braille('がっこー', L + 30 + gap, top - 40 + 2.5)\n  ]\n  return [\n    braille('かわの ある ちず', cellPos(1, 1)),\n    layer('表', [road1, road2, road3, station, school, ...legend]),\n    layer('裏（川）', [river, sample], { side: 'back' })\n  ]\n}\n",
+  "source": "// 裏点の使い方の例：川の面を裏から打つ地図（裏点使用モード）。\n// 裏から打った点は、表から触るとへこみになる。表の道・記号・点字と触り分けたい面（川・池・海など）に向く。\n// 裏には、川の岸（第2輪郭線）と、川の面（面の用途「裏の大点の面」：大点を約 1 cm の三角格子）だけを置く。\n// 点字・道・記号は表に置き、裏の点は表の点から離す（点図の検査で確かめられる）。edlprt の両面の地図（ポルト）と同じ考え方。\n// 裏点のもう一つの使い道、グラフの凹線方眼は examples/chart.tzs（方眼・補助線を「凹線方眼（裏）」に）。\n//\n//   node bin/tenzoo.mjs examples/duplex.tzs -o river.esa   → river-front.esa（表）と river-back.esa（裏、左右反転）\n//   表を打ち、紙を左右に裏返して差し直してから、裏を打つ。位置は examples/duplex-align.tzs の図で合わせておく。\n\npaper('B5', { duplex: true })\ntitle('かわの ある ちず')\n\nfunction main () {\n  const a = drawArea()\n  const L = a.x; const R = a.x + a.w\n  const gap = dotsToMm(22) // 点字と線の間\n  // 川：左上から右下へ流れる帯（表から見た向きで描く）\n  const north = [[L, 187], [40, 183], [80, 171], [120, 163], [R, 159]]\n  const south = [[R, 139], [120, 143], [80, 151], [40, 163], [L, 167]]\n  const river = polygon([...north, ...south], { role: 'outline2', fill: 'backDots' })\n  // 道（表）：川の北と南を、川から離して走る。駅と学校の記号\n  const road1 = polyline([[L, 209], [R, 209]], { role: 'outline1' })\n  const road2 = polyline([[L, 119], [R, 119]], { role: 'outline1' })\n  const road3 = polyline([[60, 209], [60, 195]], { role: 'outline1' }) // 川の手前で止まる道\n  const station = marker('square', 130, 209, { dot: 'L', clear: 1.7 })\n  const school = marker('circle', 100, 119, { dot: 'L', clear: 1.7 })\n  // 凡例：見本（川の見本は裏）と名前（表）。1 行おきに置く（行の間を点字のふつうの行の 2 倍にする）\n  const pitch = 2 * (cellPos(1, 1)[1] - cellPos(1, 2)[1])\n  const top = 102 // 凡例の上の端\n  const sample = rect(L, top - 16, 30, 16, { role: 'outline2', fill: 'backDots' }) // x, y は左下の角\n  const row = i => top - 8 - i * pitch // i 行目の見本の高さの中ほど\n  const legend = [\n    braille('かわ（うらから うつ）', L + 30 + gap, row(0) + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど\n    marker('square', L + 15, row(1), { dot: 'L' }), braille('えき', L + 30 + gap, row(1) + 2.5),\n    marker('circle', L + 15, row(2), { dot: 'L' }), braille('がっこー', L + 30 + gap, row(2) + 2.5)\n  ]\n  return [\n    braille('かわの ある ちず', cellPos(1, 1)),\n    layer('表', [road1, road2, road3, station, school, ...legend]),\n    layer('裏（川）', [river, sample], { side: 'back' })\n  ]\n}\n",
   "params": {}
  }
 }

@@ -24,13 +24,15 @@ function main () {
   const road3 = polyline([[60, 209], [60, 195]], { role: 'outline1' }) // 川の手前で止まる道
   const station = marker('square', 130, 209, { dot: 'L', clear: 1.7 })
   const school = marker('circle', 100, 119, { dot: 'L', clear: 1.7 })
-  // 凡例：見本（川の見本は裏）と名前（表）
+  // 凡例：見本（川の見本は裏）と名前（表）。1 行おきに置く（行の間を点字のふつうの行の 2 倍にする）
+  const pitch = 2 * (cellPos(1, 1)[1] - cellPos(1, 2)[1])
   const top = 102 // 凡例の上の端
   const sample = rect(L, top - 16, 30, 16, { role: 'outline2', fill: 'backDots' }) // x, y は左下の角
+  const row = i => top - 8 - i * pitch // i 行目の見本の高さの中ほど
   const legend = [
-    braille('かわ（うらから うつ）', L + 30 + gap, top - 8 + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど
-    marker('square', L + 15, top - 28, { dot: 'L' }), braille('えき', L + 30 + gap, top - 28 + 2.5),
-    marker('circle', L + 15, top - 40, { dot: 'L' }), braille('がっこー', L + 30 + gap, top - 40 + 2.5)
+    braille('かわ（うらから うつ）', L + 30 + gap, row(0) + 2.5), // (x, y) は点字の 1 の点。見本の高さの中ほど
+    marker('square', L + 15, row(1), { dot: 'L' }), braille('えき', L + 30 + gap, row(1) + 2.5),
+    marker('circle', L + 15, row(2), { dot: 'L' }), braille('がっこー', L + 30 + gap, row(2) + 2.5)
   ]
   return [
     braille('かわの ある ちず', cellPos(1, 1)),

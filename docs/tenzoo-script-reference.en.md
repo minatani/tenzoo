@@ -870,6 +870,7 @@ Common to `barChart`, `lineChart`, `scatterChart`, `pieChart` and `functionChart
 | `yMax`, `yMin`, `yStep` | Top, start and step of the vertical scale |
 | `xMax`, `xMin`, `xStep` | Horizontal scale of scatter plots |
 | `roles` | Line role per series of a line chart (default `['outline1', 'aux', 'graph3']`) |
+| `legendSpacing` | Line spacing of the legend as a multiple (1–3, default 1; 2 leaves a line empty between entries), for two or more series |
 | `quiet` | `true`: no notes (for trial charts built only to compare sizes) |
 | `name` | Name of the group |
 

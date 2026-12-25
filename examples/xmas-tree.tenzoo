@@ -3,10 +3,10 @@
  "version": 2,
  "meta": {
   "title": "くりすます つりー",
-  "created": "2026-12-24T18:54:24.739Z",
-  "modified": "2026-12-24T18:54:24.744Z",
+  "created": "2026-12-25T04:59:50.467Z",
+  "modified": "2026-12-25T04:59:50.472Z",
   "app": "tenzoo",
-  "appVersion": "0.1.9"
+  "appVersion": "0.1.10"
  },
  "page": {
   "paper": "EB5",
@@ -60,59 +60,59 @@
       ],
       [
        108.7233,
-       95.38925691666665
+       91.921088
       ],
       [
        100.7233,
-       95.38925691666665
+       91.921088
       ],
       [
        120.7233,
-       135.87995958333332
+       128.94362174999998
       ],
       [
        112.7233,
-       135.87995958333332
+       128.94362174999998
       ],
       [
        132.7233,
-       176.37066224999998
+       165.96615549999999
       ],
       [
        92.7233,
-       176.37066224999998
+       165.96615549999999
       ],
       [
        92.7233,
-       194.37066224999998
+       183.96615549999999
       ],
       [
        72.7233,
-       194.37066224999998
+       183.96615549999999
       ],
       [
        72.7233,
-       176.37066224999998
+       165.96615549999999
       ],
       [
        32.723299999999995,
-       176.37066224999998
+       165.96615549999999
       ],
       [
        52.723299999999995,
-       135.87995958333332
+       128.94362174999998
       ],
       [
        44.723299999999995,
-       135.87995958333332
+       128.94362174999998
       ],
       [
        64.7233,
-       95.38925691666665
+       91.921088
       ],
       [
        56.723299999999995,
-       95.38925691666665
+       91.921088
       ],
       [
        82.7233,
@@ -201,7 +201,7 @@
     {
      "type": "rect",
      "x": 74.7233,
-     "y": 178.37066224999998,
+     "y": 167.96615549999999,
      "w": 16,
      "h": 14,
      "rot": 0,
@@ -228,7 +228,7 @@
      "points": [
       [
        68.7233,
-       88.38925691666665,
+       84.921088,
        "L"
       ]
      ],
@@ -247,7 +247,7 @@
      "points": [
       [
        82.7233,
-       88.38925691666665,
+       84.921088,
        "L"
       ]
      ],
@@ -266,7 +266,7 @@
      "points": [
       [
        96.7233,
-       88.38925691666665,
+       84.921088,
        "L"
       ]
      ],
@@ -285,7 +285,7 @@
      "points": [
       [
        54.723299999999995,
-       128.87995958333332,
+       121.94362174999998,
        "L"
       ]
      ],
@@ -304,7 +304,7 @@
      "points": [
       [
        68.7233,
-       128.87995958333332,
+       121.94362174999998,
        "L"
       ]
      ],
@@ -323,7 +323,7 @@
      "points": [
       [
        82.7233,
-       128.87995958333332,
+       121.94362174999998,
        "L"
       ]
      ],
@@ -342,7 +342,7 @@
      "points": [
       [
        96.7233,
-       128.87995958333332,
+       121.94362174999998,
        "L"
       ]
      ],
@@ -361,7 +361,7 @@
      "points": [
       [
        110.7233,
-       128.87995958333332,
+       121.94362174999998,
        "L"
       ]
      ],
@@ -379,8 +379,8 @@
      "type": "dots",
      "points": [
       [
-       42.18088385949801,
-       169.37066224999998,
+       42.50478078533388,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -398,8 +398,8 @@
      "type": "dots",
      "points": [
       [
-       55.69502257299867,
-       169.37066224999998,
+       55.91095385688925,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -417,8 +417,8 @@
      "type": "dots",
      "points": [
       [
-       69.20916128649934,
-       169.37066224999998,
+       69.31712692844462,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -437,7 +437,7 @@
      "points": [
       [
        82.7233,
-       169.37066224999998,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -455,8 +455,8 @@
      "type": "dots",
      "points": [
       [
-       96.23743871350065,
-       169.37066224999998,
+       96.12947307155537,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -474,8 +474,8 @@
      "type": "dots",
      "points": [
       [
-       109.75157742700132,
-       169.37066224999998,
+       109.53564614311074,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -493,8 +493,8 @@
      "type": "dots",
      "points": [
       [
-       123.26571614050198,
-       169.37066224999998,
+       122.94181921466611,
+       158.96615549999999,
        "L"
       ]
      ],
@@ -513,24 +513,24 @@
      "closed": false,
      "points": [
       [
-       60.123299999999986,
-       110.77572393
+       60.1233,
+       105.98965082499998
       ],
       [
        71.4233,
-       114.77572393
+       109.98965082499998
       ],
       [
        82.7233,
-       116.27572393
+       111.48965082499998
       ],
       [
        94.02329999999999,
-       114.77572393
+       109.98965082499998
       ],
       [
-       105.3233,
-       110.77572393
+       105.32329999999999,
+       105.98965082499998
       ]
      ],
      "style": {
@@ -552,23 +552,23 @@
      "points": [
       [
        48.12329999999999,
-       151.26642659666663
+       143.012184575
       ],
       [
        65.4233,
-       155.26642659666663
+       147.012184575
       ],
       [
        82.7233,
-       156.76642659666663
+       148.512184575
       ],
       [
        100.02329999999999,
-       155.26642659666663
+       147.012184575
       ],
       [
        117.32329999999999,
-       151.26642659666663
+       143.012184575
       ]
      ],
      "style": {
@@ -585,109 +585,11 @@
      "id": "s21"
     },
     {
-     "type": "rect",
-     "x": 137.7233,
-     "y": 180.37066224999998,
-     "w": 20,
-     "h": 14,
-     "rot": 0,
-     "style": {
-      "stroke": true,
-      "dot": "M",
-      "spacing": 2.0724,
-      "line": "solid",
-      "arrow": "none",
-      "fill": null,
-      "role": "outline1",
-      "spacingDiagonal": 1.727,
-      "spacingCurve": 1.727
-     },
-     "id": "s22"
-    },
-    {
-     "type": "path",
-     "closed": false,
-     "points": [
-      [
-       147.7233,
-       192.37066224999998
-      ],
-      [
-       147.7233,
-       182.37066224999998
-      ]
-     ],
-     "style": {
-      "stroke": true,
-      "dot": "S",
-      "spacing": 1.727,
-      "line": "solid",
-      "arrow": "none",
-      "fill": null,
-      "role": "outline2",
-      "spacingDiagonal": 1.3816,
-      "spacingCurve": 1.3816
-     },
-     "id": "s23"
-    },
-    {
-     "type": "path",
-     "closed": false,
-     "points": [
-      [
-       139.7233,
-       187.37066224999998
-      ],
-      [
-       145.7233,
-       187.37066224999998
-      ]
-     ],
-     "style": {
-      "stroke": true,
-      "dot": "S",
-      "spacing": 1.727,
-      "line": "solid",
-      "arrow": "none",
-      "fill": null,
-      "role": "outline2",
-      "spacingDiagonal": 1.3816,
-      "spacingCurve": 1.3816
-     },
-     "id": "s24"
-    },
-    {
-     "type": "path",
-     "closed": false,
-     "points": [
-      [
-       149.7233,
-       187.37066224999998
-      ],
-      [
-       155.7233,
-       187.37066224999998
-      ]
-     ],
-     "style": {
-      "stroke": true,
-      "dot": "S",
-      "spacing": 1.727,
-      "line": "solid",
-      "arrow": "none",
-      "fill": null,
-      "role": "outline2",
-      "spacingDiagonal": 1.3816,
-      "spacingCurve": 1.3816
-     },
-     "id": "s25"
-    },
-    {
      "type": "dots",
      "points": [
       [
        14.362,
-       212.975169,
+       202.57066225,
        "L"
       ]
      ],
@@ -699,12 +601,12 @@
       "arrow": "none",
       "fill": null
      },
-     "id": "s26"
+     "id": "s22"
     },
     {
      "type": "braille",
      "x": 36.266999999999996,
-     "y": 210.775169,
+     "y": 200.37066224999998,
      "text": "たま",
      "dot": "M",
      "style": {
@@ -717,7 +619,7 @@
       "clear": 0
      },
      "checkSpacing": false,
-     "id": "s27"
+     "id": "s23"
     },
     {
      "type": "path",
@@ -743,7 +645,7 @@
       "spacingDiagonal": 3.1086,
       "spacingCurve": 3.1086
      },
-     "id": "s28"
+     "id": "s24"
     },
     {
      "type": "braille",
@@ -761,7 +663,7 @@
       "clear": 0
      },
      "checkSpacing": false,
-     "id": "s29"
+     "id": "s25"
     }
    ]
   }
@@ -770,12 +672,11 @@
  "groups": [],
  "script": {
   "language": "tenzoo-script-2",
-  "source": "// クリスマスツリーの点図（見本）。指で読みやすい点図にするための工夫を、コメントで説明しています。\n//\n// - 形は少なく、はっきりと：木と幹は 1 本の閉じた線（第1輪郭線）。段を重ねた形でも、線を重ねずに外側だけをなぞる。\n// - 種類ごとに違う触り心地：木＝線、飾りの玉＝大点、モール＝補助線（小点のまばらな線）、星と幹＝面（領域記号）。\n// - 間をあける：玉は輪郭線から 5mm 以上、モールは玉と輪郭線から 3mm 以上離す（近いと 1 つの形に感じる）。\n// - 凡例：記号の意味を、下に点字で書く（題は 2 行目、凡例は下の 2 行）。面の見本は 13mm 角より小さいと模様が分からないので、\n//   幹（位置で分かる）は凡例に入れない。\n// - 別の図形の点どうしを 1.6mm より近づけない：幹は木の輪郭に含め（線が重ならない）、幹の模様は輪郭から 2mm 内側に、\n//   リボンは箱の辺の手前で止める。面は 13mm 角より大きく（幹の模様は 16×14mm）。\n// パラメータで、段の数・玉・モール・プレゼントの箱・凡例を変えられます。\n\npaper('B5')\ntitle('くりすます つりー')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'tiers', type: 'int', initial: 3, min: 2, max: 4, caption: '木の段の数' },\n    { name: 'balls', type: 'checkbox', initial: true, caption: '飾りの玉（大点）' },\n    { name: 'garland', type: 'checkbox', initial: true, caption: 'モール（補助線）' },\n    { name: 'gift', type: 'checkbox', initial: true, caption: 'プレゼントの箱' },\n    { name: 'legend', type: 'checkbox', initial: true, caption: '凡例（下の 2 行）' }\n  ]\n}\n\nfunction main (p) {\n  const a = drawArea()\n  const cx = a.cx // 用紙の横のまん中\n  const out = [braille('くりすます つりー', cellPos(3, 2), { checkSpacing: false })]\n\n  // ---- 木の大きさ：題（2 行目）の下から、凡例（下の 2 行）の上まで\n  const top = cellPos(1, 4)[1] // 4 行目の高さ。ここより下に描く\n  const bottom = p.legend ? cellPos(1, a.rows - 2)[1] + 6 : a.y + 8 // 凡例の上の行より少し上\n  const starR = 9 // 星の外側の半径\n  const trunkH = 18 // 幹の高さ\n  const trunkW = 10 // 幹の半分の幅\n  const apex = top - 3 - starR * 2 // 木のてっぺん（星の下の先から 3mm 以上あける）\n  const base = bottom + trunkH // 木の下の端（幹の上の端）\n  const tierH = (apex - base) / p.tiers // 1 段の高さ\n\n  // ---- ① 木の輪郭：段ごとに、上の幅 top と下の幅 bottom の台形（いちばん上は三角）を重ねた形の外側だけを、1 本の線で\n  // 右の辺を上から下へ、左の辺を下から上へたどる。段の下の角で、次の段の上の幅まで内側へ 8mm 入る（指で段が分かる）。\n  // 下の幅は、段の数によらず 26mm から 50mm（いちばん下の段）まで広げる（右にプレゼントの箱が入るように）\n  const halfBottom = i => 26 + (p.tiers > 1 ? 24 * i / (p.tiers - 1) : 24)\n  const half = (i, at) => at === 'top' ? (i === 0 ? 0 : halfBottom(i - 1) - 8) : halfBottom(i) // 段 i の半分の幅（mm）\n  const yTop = i => apex - tierH * i // 段 i の上の端\n  const yBot = i => apex - tierH * (i + 1) // 段 i の下の端\n  const right = []\n  for (let i = 0; i < p.tiers; i++) {\n    right.push([cx + half(i, 'top'), yTop(i)])\n    right.push([cx + half(i, 'bottom'), yBot(i)])\n  }\n  right.push([cx + trunkW, base], [cx + trunkW, bottom]) // いちばん下の段の下の辺から、幹の右の辺を下りる\n  const left = right.slice().reverse().map(([x, y]) => [2 * cx - x, y])\n  const outline = [...right, ...left].filter((pt, i, arr) => i === 0 || pt[0] !== arr[i - 1][0] || pt[1] !== arr[i - 1][1])\n  out.push(polygon(outline, { role: 'outline1' }))\n\n  // 段 i の高さ y での、輪郭の内側の半分の幅（台形の斜めの辺の上）\n  const halfAt = (i, y) => { const t = (yTop(i) - y) / tierH; return half(i, 'top') + (half(i, 'bottom') - half(i, 'top')) * t }\n\n  // ---- ② 星：てっぺんの上に、中を第1領域記号（小点のベタ）で塗った星\n  out.push(star(cx, apex + 3 + starR * Math.cos(Math.PI / 5), starR, starR * 0.45, 5, { role: 'outline1', fill: 'region1' }))\n\n  // ---- ③ 幹の模様：輪郭（①に含めた）の 2mm 内側を、第3領域記号（V 字千鳥）で塗る。線のない面だけの長方形\n  out.push(rect(cx - trunkW + 2, bottom + 2, trunkW * 2 - 4, trunkH - 4, { stroke: false, fill: { role: 'region3' } }))\n\n  // ---- ④ 飾りの玉：段ごとに、下の辺から 7mm 上に、大点を 12mm 以上の間をあけて並べる。斜めの辺からは 6mm 以上内側\n  if (p.balls) {\n    for (let i = 0; i < p.tiers; i++) {\n      const y = yBot(i) + 7\n      const room = halfAt(i, y) - 6 // 玉を置ける半分の幅\n      const n = Math.max(1, Math.floor((room * 2) / 12) + 1)\n      const step = n > 1 ? Math.min(14, (room * 2) / (n - 1)) : 0\n      for (let k = 0; k < n; k++) out.push(dot(cx + (k - (n - 1) / 2) * step, y, 'L'))\n    }\n  }\n\n  // ---- ⑤ モール：段の中ほどに、左から右へ垂れ下がる曲線（補助線）。輪郭線から 3mm 内側で止める\n  if (p.garland) {\n    for (let i = 0; i < p.tiers; i++) {\n      const y = yBot(i) + tierH * 0.62\n      const w = halfAt(i, y) - 3\n      if (w < 8) continue\n      out.push(curve([[cx - w, y], [cx - w / 2, y - 4], [cx, y - 5.5], [cx + w / 2, y - 4], [cx + w, y]], { role: 'aux' }))\n    }\n  }\n\n  // ---- ⑥ プレゼントの箱：木の右下に、十字のリボンをかけた箱（リボンは第2輪郭線：小点の線。箱と区別する）。\n  // 木のいちばん下の角から 5mm 以上離す\n  if (p.gift) {\n    const bw = 20; const bh = 14\n    const bx = cx + half(p.tiers - 1, 'bottom') + 5\n    out.push(rect(bx, bottom, bw, bh, { role: 'outline1' }))\n    out.push(line(bx + bw / 2, bottom + 2, bx + bw / 2, bottom + bh - 2, { role: 'outline2' })) // 箱の辺の 2mm 手前で止める\n    // 横のリボンは、縦のリボンとの交わりの 2mm 手前で左右に分ける（交わる所で点がくっつかないように）\n    out.push(line(bx + 2, bottom + bh / 2, bx + bw / 2 - 2, bottom + bh / 2, { role: 'outline2' }))\n    out.push(line(bx + bw / 2 + 2, bottom + bh / 2, bx + bw - 2, bottom + bh / 2, { role: 'outline2' }))\n  }\n\n  // ---- ⑦ 凡例：下の 2 行。左に記号の見本、右に点字\n  if (p.legend) {\n    const rows = [a.rows - 1, a.rows]\n    const label = (r, text) => braille(text, cellPos(8, r), { checkSpacing: false })\n    const mid = r => cellPos(1, r)[1] - 2.2 // その行の点字の高さのまん中\n    out.push(dot(cellPos(3, rows[0])[0] + 4, mid(rows[0]), 'L'), label(rows[0], 'たま'))\n    out.push(line(cellPos(2, rows[1])[0], mid(rows[1]), cellPos(6, rows[1])[0], mid(rows[1]), { role: 'aux' }), label(rows[1], 'もーる'))\n  }\n\n  print(`段 ${p.tiers}、点 ${measureDots(out).count} 個`)\n  return out\n}\n",
+  "source": "// クリスマスツリーの点図（見本）。指で読みやすい点図にするための工夫を、コメントで説明しています。\n//\n// - 形は少なく、はっきりと：木と幹は 1 本の閉じた線（第1輪郭線）。段を重ねた形でも、線を重ねずに外側だけをなぞる。\n// - 種類ごとに違う触り心地：木＝線、飾りの玉＝大点、モール＝補助線（小点のまばらな線）、星と幹＝面（領域記号）。\n// - 間をあける：玉は輪郭線から 5mm 以上、モールは玉と輪郭線から 3mm 以上離す（近いと 1 つの形に感じる）。\n// - 凡例：記号の意味を、下に点字で書く（題は 2 行目、凡例は下）。凡例の行の間は 1 行あけて、\n//   上下の行を読み違えないようにする。面の見本は 13mm 角より小さいと模様が分からないので、幹（位置で分かる）は凡例に入れない。\n// - 別の図形の点どうしを 1.6mm より近づけない：幹は木の輪郭に含め（線が重ならない）、幹の模様は輪郭から 2mm 内側に置く。\n//   面は 13mm 角より大きく（幹の模様は 16×14mm）。\n// パラメータで、段の数・玉・モール・凡例を変えられます。\n\npaper('B5')\ntitle('くりすます つりー')\n\nfunction getParameterDefinitions () {\n  return [\n    { name: 'tiers', type: 'int', initial: 3, min: 2, max: 4, caption: '木の段の数' },\n    { name: 'balls', type: 'checkbox', initial: true, caption: '飾りの玉（大点）' },\n    { name: 'garland', type: 'checkbox', initial: true, caption: 'モール（補助線）' },\n    { name: 'legend', type: 'checkbox', initial: true, caption: '凡例（下）' }\n  ]\n}\n\nfunction main (p) {\n  const a = drawArea()\n  const cx = a.cx // 用紙の横のまん中\n  const out = [braille('くりすます つりー', cellPos(3, 2), { checkSpacing: false })]\n\n  // ---- 木の大きさ：題（2 行目）の下から、凡例（下の 3 行：2 行と、間の 1 行）の上まで\n  const top = cellPos(1, 4)[1] // 4 行目の高さ。ここより下に描く\n  const bottom = p.legend ? cellPos(1, a.rows - 3)[1] + 6 : a.y + 8 // 凡例の上の行より少し上\n  const starR = 9 // 星の外側の半径\n  const trunkH = 18 // 幹の高さ\n  const trunkW = 10 // 幹の半分の幅\n  const apex = top - 3 - starR * 2 // 木のてっぺん（星の下の先から 3mm 以上あける）\n  const base = bottom + trunkH // 木の下の端（幹の上の端）\n  const tierH = (apex - base) / p.tiers // 1 段の高さ\n\n  // ---- ① 木の輪郭：段ごとに、上の幅 top と下の幅 bottom の台形（いちばん上は三角）を重ねた形の外側だけを、1 本の線で\n  // 右の辺を上から下へ、左の辺を下から上へたどる。段の下の角で、次の段の上の幅まで内側へ 8mm 入る（指で段が分かる）。\n  // 下の幅は、段の数によらず 26mm から 50mm（いちばん下の段）まで広げる\n  const halfBottom = i => 26 + (p.tiers > 1 ? 24 * i / (p.tiers - 1) : 24)\n  const half = (i, at) => at === 'top' ? (i === 0 ? 0 : halfBottom(i - 1) - 8) : halfBottom(i) // 段 i の半分の幅（mm）\n  const yTop = i => apex - tierH * i // 段 i の上の端\n  const yBot = i => apex - tierH * (i + 1) // 段 i の下の端\n  const right = []\n  for (let i = 0; i < p.tiers; i++) {\n    right.push([cx + half(i, 'top'), yTop(i)])\n    right.push([cx + half(i, 'bottom'), yBot(i)])\n  }\n  right.push([cx + trunkW, base], [cx + trunkW, bottom]) // いちばん下の段の下の辺から、幹の右の辺を下りる\n  const left = right.slice().reverse().map(([x, y]) => [2 * cx - x, y])\n  const outline = [...right, ...left].filter((pt, i, arr) => i === 0 || pt[0] !== arr[i - 1][0] || pt[1] !== arr[i - 1][1])\n  out.push(polygon(outline, { role: 'outline1' }))\n\n  // 段 i の高さ y での、輪郭の内側の半分の幅（台形の斜めの辺の上）\n  const halfAt = (i, y) => { const t = (yTop(i) - y) / tierH; return half(i, 'top') + (half(i, 'bottom') - half(i, 'top')) * t }\n\n  // ---- ② 星：てっぺんの上に、中を第1領域記号（小点のベタ）で塗った星\n  out.push(star(cx, apex + 3 + starR * Math.cos(Math.PI / 5), starR, starR * 0.45, 5, { role: 'outline1', fill: 'region1' }))\n\n  // ---- ③ 幹の模様：輪郭（①に含めた）の 2mm 内側を、第3領域記号（V 字千鳥）で塗る。線のない面だけの長方形\n  out.push(rect(cx - trunkW + 2, bottom + 2, trunkW * 2 - 4, trunkH - 4, { stroke: false, fill: { role: 'region3' } }))\n\n  // ---- ④ 飾りの玉：段ごとに、下の辺から 7mm 上に、大点を 12mm 以上の間をあけて並べる。斜めの辺からは 6mm 以上内側\n  if (p.balls) {\n    for (let i = 0; i < p.tiers; i++) {\n      const y = yBot(i) + 7\n      const room = halfAt(i, y) - 6 // 玉を置ける半分の幅\n      const n = Math.max(1, Math.floor((room * 2) / 12) + 1)\n      const step = n > 1 ? Math.min(14, (room * 2) / (n - 1)) : 0\n      for (let k = 0; k < n; k++) out.push(dot(cx + (k - (n - 1) / 2) * step, y, 'L'))\n    }\n  }\n\n  // ---- ⑤ モール：段の中ほどに、左から右へ垂れ下がる曲線（補助線）。輪郭線から 3mm 内側で止める\n  if (p.garland) {\n    for (let i = 0; i < p.tiers; i++) {\n      const y = yBot(i) + tierH * 0.62\n      const w = halfAt(i, y) - 3\n      if (w < 8) continue\n      out.push(curve([[cx - w, y], [cx - w / 2, y - 4], [cx, y - 5.5], [cx + w / 2, y - 4], [cx + w, y]], { role: 'aux' }))\n    }\n  }\n\n  // ---- ⑥ 凡例：左に記号の見本、右に点字。1 行おきに置く（行の間をふつうの 2 倍にする）\n  if (p.legend) {\n    const rows = [a.rows - 2, a.rows]\n    const label = (r, text) => braille(text, cellPos(8, r), { checkSpacing: false })\n    const mid = r => cellPos(1, r)[1] - 2.2 // その行の点字の高さのまん中\n    out.push(dot(cellPos(3, rows[0])[0] + 4, mid(rows[0]), 'L'), label(rows[0], 'たま'))\n    out.push(line(cellPos(2, rows[1])[0], mid(rows[1]), cellPos(6, rows[1])[0], mid(rows[1]), { role: 'aux' }), label(rows[1], 'もーる'))\n  }\n\n  print(`段 ${p.tiers}、点 ${measureDots(out).count} 個`)\n  return out\n}\n",
   "params": {
    "tiers": 3,
    "balls": true,
    "garland": true,
-   "gift": true,
    "legend": true
   }
  }

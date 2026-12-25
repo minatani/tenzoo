@@ -19,8 +19,8 @@ function main (p) {
   const opts = p.guide === 'auto' ? {} : { guide: p.guide }
   let chart
   if (p.kind === 'bar') {
-    // 2 系列：凡例と、系列ごとに違う領域記号が付く
-    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', ...opts })
+    // 2 系列：凡例と、系列ごとに違う領域記号が付く。legendSpacing: 2 で、凡例の行の間を 2 倍にする
+    chart = barChart([['りんご', 12, 8], ['みかん', 7, 10], ['ぶどー', 5, 6], ['もも', 9, 3]], { title: 'すきな くだもの', series: ['ひとくみ', 'ふたくみ'], yLabel: 'にん', legendSpacing: 2, ...opts })
   } else if (p.kind === 'line') {
     chart = lineChart([['1', 6], ['2', 7], ['3', 10], ['4', 15], ['5', 20], ['6', 23]], { title: 'つきごとの きおん', yLabel: 'ど', xLabel: 'がつ', ...opts })
   } else if (p.kind === 'scatter') {

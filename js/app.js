@@ -1491,6 +1491,7 @@ async function chartDialog (group = null, preset = null) {
     if (v.yLabel.trim() && v.type !== 'pie') spec.yLabel = v.yLabel.trim()
     if (v.xLabel.trim() && v.type !== 'pie') spec.xLabel = v.xLabel.trim()
     if (v.yMax > 0) spec.yMax = v.yMax
+    if (old && old.legendSpacing) spec.legendSpacing = old.legendSpacing // スクリプトで決めた凡例の行の間は、そのまま
     return spec
   }
   const body = h('div', { class: 'chart-wizard' })

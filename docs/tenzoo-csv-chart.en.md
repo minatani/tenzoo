@@ -112,10 +112,11 @@ const data = body.map((r, i) => [r[0], ...series.map((name, j) => toNumber(r[j +
 
 **⑤ Pass to a chart function**: give `barChart` (bar chart) or `lineChart` (line chart) the `[item, value, value…]`
 arrays together with the title, series names and axis labels. The functions decide the tick width, tick dots, number
-alignment, legend and area patterns by the rules of 『まねて覚える点図入門』.
+alignment, legend and area patterns by the rules of 『まねて覚える点図入門』. `legendSpacing: 2` doubles the line
+spacing of the legend so that neighbouring lines are not confused (charts made with Import in the app use 1).
 
 ```js
-const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel }
+const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel, legendSpacing: 2 }
 const chart = p.kind === 'line' ? lineChart(data, opts) : barChart(data, opts)
 return [chart]
 ```
@@ -125,7 +126,7 @@ Running it prints the intermediate results:
 ```
 ② 表：見出しのほかに 3 行、系列 2 つ（ひとくみ・ふたくみ）
 ④ 数：1がっき 132 104 / 2がっき 96 121 / 3がっき 85 78
-⑤ 棒グラフ：点 1661 個
+⑤ 棒グラフ：点 1565 個
 ```
 
 Parameters (change them and run again from the 「スクリプト」 menu):

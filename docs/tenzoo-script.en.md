@@ -580,6 +580,7 @@ Fields of `opts`:
 | `series` | Names of the series (shown in the legend) |
 | `quiet` | `true` hides the notes (crowded labels and so on); for trial charts built only to compare sizes |
 | `roles` | Line role of each series of a line chart (default `['outline1', 'aux', 'graph3']`). Use `'hidden'` instead of `'graph3'`, for example, when large dots mark something else |
+| `legendSpacing` | Line spacing of the legend as a multiple (1–3, default 1; 2 leaves a line empty between entries), for two or more series |
 | `guide` | Grid and guide lines: `'none'`, `'grid'` (grid dots at the tick crossings), `'hlines'` (horizontal guide lines), `'vlines'`, `'both'`, `'back'` (recessed grid: lines punched from the back, medium dots 6 dots apart; only in back-dot mode; goes to a back layer "…（凹線方眼・裏）"). Default: the recommended one for the chart type (table below; `'back'` in back-dot mode) |
 | `ticks` | Rough number of ticks (2–12, default 5) |
 | `yMax`, `yMin`, `yStep` | Top, start and step of the vertical scale (automatic when left out) |
@@ -1094,7 +1095,7 @@ moving, rotating, mirroring and scaling, and a kaleidoscope pattern), `roles.tzs
 and a pie chart whose dividers are turned with `rotateCopies`; braille is 22 dots away from the lines) and `chart.tzs`
 (`barChart`, `lineChart`, `scatterChart`, `pieChart`; a parameter changes the grid to show when warnings appear) and
 `xmas-tree.tzs` (a Christmas tree: the tiered tree traced as one outline, the star and trunk as areas, the ornaments
-as large dots, a garland as an auxiliary line, a gift box and a legend; comments explain how it is made easy to read by
+as large dots, a garland as an auxiliary line and a legend; comments explain how it is made easy to read by
 touch, such as keeping dots of different shapes apart and making areas larger than 13 mm square; the number of tiers
 and so on are parameters) and
 `csv-chart.tzs` (a chart from a CSV table: splitting into rows and cells, turning cells into numbers and passing them to

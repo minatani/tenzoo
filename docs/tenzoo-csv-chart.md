@@ -94,9 +94,10 @@ const data = body.map((r, i) => [r[0], ...series.map((name, j) => toNumber(r[j +
 
 **⑤ グラフの関数に渡す**：`barChart`（棒グラフ）か `lineChart`（折れ線グラフ）に、`[項目, 値, 値…]` の配列と、題・系列の名前・軸の名前を渡します。
 目盛りの幅・目盛り点・数字の並べ方・凡例・領域記号は、関数が『まねて覚える点図入門』の決まりで決めます。
+`legendSpacing: 2` は、凡例の行の間を 2 倍にします（上下の行を読み違えないように。アプリの「取り込む」で作るグラフは 1 倍です）。
 
 ```js
-const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel }
+const opts = { title: p.title, series, yLabel: p.yLabel, xLabel: p.xLabel, legendSpacing: 2 }
 const chart = p.kind === 'line' ? lineChart(data, opts) : barChart(data, opts)
 return [chart]
 ```
@@ -106,7 +107,7 @@ return [chart]
 ```
 ② 表：見出しのほかに 3 行、系列 2 つ（ひとくみ・ふたくみ）
 ④ 数：1がっき 132 104 / 2がっき 96 121 / 3がっき 85 78
-⑤ 棒グラフ：点 1661 個
+⑤ 棒グラフ：点 1565 個
 ```
 
 パラメータ（メニューの「スクリプト」で変えて実行し直せます）：
